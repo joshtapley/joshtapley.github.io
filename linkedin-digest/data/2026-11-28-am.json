@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-28-am",
+  "label": "Nov 28, 2026 (morning)",
+  "title": "LinkedIn Digest — Nov 28, 2026 (AM)",
+  "source": "Quiet holiday-weekend feed: two new Tableau Data Apps (Fathima Nazimudeen, Celia Fryar and Kirk Munroe), a Power BI data-bar trick, Copilot Studio agents on Power BI, and Matt Meier's Gemini-built HTML dashboard.",
+  "items": [
+    {
+      "author": "Fathima Nazimudeen, Nov 28, 3h ago",
+      "summary": "Built her first Tableau Data App with Tableau Studio (Superstore Sales Performance with KPI cards, trend and state map) and reports going from hours to minutes. 5 reactions, 3 comments.",
+      "url": "https://lnkd.in/p/gNSmrrMx",
+      "image": "images/2026-11-28-am/fathima-first-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Celia Fryar (with Kirk Munroe), Nov 28, 5h ago",
+      "summary": "Christine + Claude built a polished dark Superstore Market Basket Analysis Data App (loss leaders, discount cliff) now on Tableau Public. Linked viz/file: [https://lnkd.in/gvzAP3TY](https://lnkd.in/gvzAP3TY). 6 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/gx2KER4S",
+      "image": "images/2026-11-28-am/fryar-munroe-claude-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Timothy Osborn, Nov 28, 6h ago",
+      "summary": "4-step technique: duplicate a % measure, show data bars 'bar only' with fixed 0-1 min/max so you get number and bar side by side; diverging bars bonus; free PBIX linked. Linked viz/file: [https://lnkd.in/gcAJKUpA](https://lnkd.in/gcAJKUpA). 19 reactions, 2 comments, 1 repost.",
+      "url": "https://lnkd.in/p/gF-CWZ7d",
+      "image": "images/2026-11-28-am/osborn-powerbi-bar-only-data-bars.png",
+      "category": "Dashboards, BI and AI",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Renato Romao de Souza, Nov 27, 1d ago",
+      "summary": "Summarizes Microsoft's new architecture guide: Fabric data agent vs Copilot Studio + Power BI connector; recommends option 4 where the agent writes DAX with RLS respected. 32 reactions, 6 comments, 3 reposts.",
+      "url": "https://lnkd.in/p/gh6QzSmp",
+      "image": "images/2026-11-28-am/romao-copilot-studio-powerbi-agents.png",
+      "category": "Dashboards, BI and AI",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Matt Meier, Nov 27, 13h ago",
+      "summary": "Rebuilt his comprehensive Tableau film-log dashboard as a live HTML/GitHub dashboard with daily updates, built in a couple of hours with Gemini over five versions. Linked viz/file: [https://lnkd.in/gkJ2RMSy](https://lnkd.in/gkJ2RMSy). 5 reactions.",
+      "url": "https://lnkd.in/p/g2qsif2S",
+      "image": "images/2026-11-28-am/meier-film-log-html-dashboard.png",
+      "category": "Dashboards, BI and AI",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Avalara",
+      "summary": "Sr. Director, Value Creation Insights — Avalara, Remote (United States), reposted 12 minutes ago (2026-11-28). $294K–$367K. Senior Director; Software / tax compliance SaaS. Needs 10+ (4+ mgmt) years. Tools: Snowflake; dbt; Fivetran; SQL; Omni Analytics; Hex; Power BI (legacy, migrating off); Salesforce; Gong; Marketo; ZoomInfo; Cognism; D&B; Clay; LLM/AI agents.",
+      "bullets": [
+        "Key requirements: Lead ~30-person onshore/offshore analytics org; revenue forecasting models and FP&A partnership; demand-gen reporting platform as source of truth; predictive scoring/propensity/ICP/customer health models; analytics engineering (Fivetran, dbt, Snowflake); third-party data governance; metric definitions governance/OKR/MBO; AI roadmap, conversational analytics, AI agents in GTM/Finance/Sales workflows; migrate from Hex/Power BI to Omni semantic layer; build-vs-buy for AI tooling; exec communication to VP/C-suite; team performance mgmt, offshore hiring; 10+ yrs analytics/DS/DE with 4+ yrs people mgmt; Snowflake/SQL/dbt; LLM/conversational analytics; statistical modeling/ML; SaaS metrics (ARR, GRR, NRR, bookings, rev rec); Salesforce/marketing automation/CRM analytics"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4471689934/",
+      "image": "images/2026-11-28-am/job-avalara-sr-dir-value-creation-insights.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Toast",
+      "summary": "Director, Global People Analytics — Toast, Remote (United States), reposted 3 hours ago (2026-11-28). $152K–$312K (varies by geographic pay zone). Director; Software / restaurant tech. Needs 10+ (4+ mgmt) years. Tools: Snowflake; self-service dashboards; AI-enabled insights.",
+      "bullets": [
+        "Key requirements: People analytics vision/roadmap; People data and reporting strategy; metric definitions, governance, data trust; partner with AI/data teams; stakeholder partnership with business leaders; program impact measurement with Finance/ROI; run self-service-first service model and intake/prioritization; exec/board-level workforce analysis; lead distributed team (data engineering, analytics, data science, employee listening; US and India); privacy/legal/People tech partnerships; storytelling; 10+ yrs people/workforce/business analytics with 4+ yrs leading teams"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4488402769/",
+      "image": "images/2026-11-28-am/job-toast-dir-people-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Jazz Pharmaceuticals",
+      "summary": "Senior Director, Analytics and Insights - Oncology (Customer Analytics & Insights) — Jazz Pharmaceuticals, Remote (listed San Francisco, CA), 1 day ago (2026-11-27). Salary not listed. Senior Director; Pharma / biotech. Needs 12+ (6-8 mgmt) years. Tools: AI/automation/agentic workflows; Agile product teams.",
+      "bullets": [
+        "Key requirements: Lead Customer Analytics & Insights and Global Performance Reporting teams; integrated HCP/patient/payer insights, market research, segmentation, patient journey; budget and resource allocation; vendor management; strategy/vision; matrix alignment with franchises/regions; AI/automation for enterprise analytics and performance reporting; storytelling; 12+ yrs customer analytics/market research (5 in pharma); 6-8 yrs leading people; MBA preferred; 20-30% travel"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4493815903/",
+      "image": "images/2026-11-28-am/job-jazz-sr-dir-analytics-insights.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Ollie's Bargain Outlet, Inc.",
+      "summary": "Sr. Director, Business Intelligence, Insights & Reporting — Ollie's Bargain Outlet, Inc., Harrisburg, PA (On-site), 3 days ago (2026-11-25). Salary not listed. Senior Director; Retail. Needs 10+ years. Tools: Enterprise data warehouse; ETL/ELT; SQL; dimensional modeling; semantic models; BI/visualization platforms (unnamed).",
+      "bullets": [
+        "Key requirements: Enterprise BI/insights/reporting strategy and roadmap; advise execs; partner with merchandising, stores, supply chain, finance, marketing, loss prevention; executive dashboards, operational reporting, self-service, scorecards; KPI definitions/data certification; EDW architecture/performance/security; ETL oversight; data quality, lineage, governance; lead BI dev/reporting/viz/data eng/analytics/support team; demand portfolio prioritization; adoption/training; 10+ yrs BI with leadership; retail experience; flexible schedule"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4493023822/",
+      "image": "images/2026-11-28-am/job-ollies-sr-dir-bi.png",
+      "category": "Jobs",
+      "tags": [
+        "Data eng"
+      ]
+    }
+  ]
+}
