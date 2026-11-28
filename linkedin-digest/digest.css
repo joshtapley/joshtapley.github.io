@@ -267,6 +267,16 @@ h1 {
   font-size: 15px;
 }
 
+.subpoints {
+  margin: -4px 0 12px;
+  padding-left: 1.25em;
+  font-size: 15px;
+}
+
+.subpoints li + li {
+  margin-top: 6px;
+}
+
 .card .link {
   margin-top: auto;
   font-size: 14px;

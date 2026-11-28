@@ -130,7 +130,8 @@ var ID_RE = /^\d{4}-\d{2}-\d{2}(-[a-z0-9]+)?$/;
     var labels = [];
     var i;
     for (i = 0; i < tags.length; i++) labels.push(tagLabel(tags[i]));
-    return [item.author, item.summary, item.category].concat(tags, labels).join(" ").toLowerCase();
+    var bullets = item.bullets || [];
+    return [item.author, item.summary, item.category].concat(bullets, tags, labels).join(" ").toLowerCase();
   }
 
   function matchesQuery(item, q) {
@@ -249,6 +250,17 @@ var ID_RE = /^\d{4}-\d{2}-\d{2}(-[a-z0-9]+)?$/;
     var summary = el("p", "summary");
     appendMarkdown(summary, item.summary || "");
     card.appendChild(summary);
+
+    var bullets = item.bullets || [];
+    if (bullets.length) {
+      var list = el("ul", "subpoints");
+      bullets.forEach(function (line) {
+        var li = el("li");
+        appendMarkdown(li, line);
+        list.appendChild(li);
+      });
+      card.appendChild(list);
+    }
 
     if (item.url) {
       var link = el("a", "link");
