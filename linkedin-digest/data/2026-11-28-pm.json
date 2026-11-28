@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-28-pm",
+  "label": "Nov 28, 2026 (evening)",
+  "title": "LinkedIn Digest — Nov 28, 2026 (PM)",
+  "source": "Light holiday-weekend feed: Kirk Munroe's 5-minute F1 travel Tableau Data App, governed Tableau vs custom HTML dashboards, Codex editing Tableau workbook XML, and owning AI-produced analysis. No new fitting jobs this run.",
+  "items": [
+    {
+      "author": "Kirk Munroe, Nov 28, 8h ago",
+      "summary": "Kirk built another Tableau Data App in ~5 minutes comparing where F1 teams actually travelled in 2025 vs the shortest possible route (same 24 races, 57% fewer kilometers), with a dark race-by-race animated calendar, map pair and cumulative km chart. 10 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/gRHtUf8g",
+      "image": "images/2026-11-28-pm/kirk-munroe-f1-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Anideep Basu, Nov 28, 15h ago",
+      "summary": "Built an HTML dashboard users loved, then weighed moving it to Tableau: Tableau gives governed access, managed refresh and audit trails; custom HTML earns its place only where it measurably beats a well-designed Tableau template, and metric logic should move to a governed data layer first. 8 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/gTFgEd2z",
+      "image": "images/2026-11-28-pm/anideep-basu-html-vs-tableau.png",
+      "category": "Dashboards, BI and AI",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Emmanuel Fakayode, Nov 27, 1d ago",
+      "summary": "Used OpenAI Codex to edit Tableau workbook XML so 3 recurring metrics across ~30 sheets switch dynamically between millions, thousands and units, saving 4+ hours of manual field and table-calc work. 6 reactions, 6 comments, 1 repost.",
+      "url": "https://lnkd.in/p/gTsTe-fv",
+      "image": "images/2026-11-28-pm/emmanuel-fakayode-codex-tableau.png",
+      "category": "Dashboards, BI and AI",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Shane Butler, Nov 28, 3h ago",
+      "summary": "Argues scaling AI analytics is solved by accountability: no one says 'SQL analyzed the data', so an analyst should own and stand behind AI-produced analysis rather than attributing it to Claude/Codex. 9 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/g3huFraF",
+      "image": "images/2026-11-28-pm/shane-butler-ban-claude-said.png",
+      "category": "Dashboards, BI and AI",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Job openings",
+      "summary": "No new fitting Director-to-VP BI/analytics roles this run.",
+      "category": "Jobs",
+      "tags": []
+    }
+  ]
+}
