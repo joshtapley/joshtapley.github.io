@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-29-am",
+  "label": "Nov 29, 2026 (morning)",
+  "title": "LinkedIn Digest — Nov 29, 2026 (AM)",
+  "source": "Quiet Sunday-morning feed, all about Tableau Data Apps: a polished Superstore Data App embedded on Tableau Public, a Tableau Community Leader Explorer built with Codex's Data App skills, and Tableau Bites #360. No new jobs that fit this run.",
+  "items": [
+    {
+      "author": "Hiroaki Morita, Nov 29, 4h ago",
+      "summary": "Built a polished dark Superstore sales dashboard as a Tableau Data App (MTD sales vs. the same period last year, KPI tiles, daily sales line with a year toggle) and embedded it on Tableau Public through a Web Page Object, which makes the app easy to share. 13 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/gaDnTDnX",
+      "image": "images/2026-11-29-am/hiroaki-morita.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Adam \"Skillz\" Mico, Nov 29, minutes ago",
+      "summary": "Launched the Tableau Community Leader Explorer, a directory app covering 381 DataFam community-leader profiles, built with the Codex Tableau plugin skills, including Data App Authoring. The shareable app link is in the pinned comment. 0 reactions, 1 comment (just posted).",
+      "url": "https://lnkd.in/p/gFiziH56",
+      "image": "images/2026-11-29-am/adam-mico.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tableau & AI Training, Nov 29, 5h ago",
+      "summary": "Tableau Bites 360th edition: a roundup linking Kirk Munroe's Claude-built Data App, Eric Summers' AI extension for finding unused fields, best practices for a performant semantic model in Tableau, and a TinyTableauTip on Google AI Studio as a Tableau design assistant. Counts not shown.",
+      "url": "https://lnkd.in/p/gM-uj5nM",
+      "image": "images/2026-11-29-am/tableau-ai-training.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Job openings",
+      "summary": "No new fitting Director-to-VP BI/analytics roles this run. Remote and Greater Philadelphia searches only turned up roles already covered: Avalara, Athena Global Advisors and CSC.",
+      "category": "Jobs",
+      "tags": []
+    }
+  ]
+}
