@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-29-pm",
+  "label": "Nov 29, 2026 (evening)",
+  "title": "LinkedIn Digest — Nov 29, 2026 (PM)",
+  "source": "Sunday evening: Tableau Data Apps design advice and a Kirk Munroe user-group session worth an hour, plus AI agents building and living inside Power BI reports, and one new remote Director of Analytics role.",
+  "items": [
+    {
+      "author": "John Whitmer, Nov 29, 3h ago",
+      "summary": "PSA for Tableau Data App builders: drop the accent-color bar along the top of your KPI cards. He says it \"SCREAMS Claude\" and is becoming the Data Apps version of the em dash, so spend five more minutes putting your own design stamp on the app. 8 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532878162955763712/",
+      "image": "images/2026-11-29-pm/john-whitmer.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Chris McClellan, Nov 25, 4d ago",
+      "summary": "Charleston Tableau User Group recording (Nov 19): Tableau Visionary Kirk Munroe on building Tableau Data Apps — how a data app differs from a dashboard, design and build patterns, a live demo and Q&A. Andy Holt reshared it (2d ago, [https://lnkd.in/p/gs9eAG3X](https://lnkd.in/p/gs9eAG3X)) calling it worth an hour for anyone using Data Apps in a business context. Session: [https://lnkd.in/gKyVW5ch](https://lnkd.in/gKyVW5ch). 7 reactions, 1 comment, 2 reposts.",
+      "url": "https://lnkd.in/p/gCRvnKvy",
+      "image": "images/2026-11-29-pm/chris-mcclellan-tug.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Pahola Diaz (resharing Erwin Romero), Nov 28, 1d ago",
+      "summary": "Recap (in Spanish) of last week's packed Salesforce customer event in Mexico City covering Tableau Knowledge, Proactive Intelligence, Tableau Studio and Tableau Data Apps in the agentic-AI era, following a similar event in Argentina. 9 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/gYjqEp2R",
+      "image": "images/2026-11-29-pm/pahola-diaz.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Rishikesh Devireddy, Nov 27, 2d ago",
+      "summary": "Carousel asking whether Power BI's native visuals and even Desktop are still needed: he writes requirements in plain English, an AI coding agent (Claude Code or Codex) generates HTML/CSS/JS wrapped in a DAX measure, builds the report files, publishes via the Fabric REST API, refreshes, runs a DAX check and screenshots the result. Caveat: native visuals still win on drill-through, accessibility and maintainability. 22 reactions, 2 comments, 1 repost.",
+      "url": "https://lnkd.in/p/gEYSNSHQ",
+      "image": "images/2026-11-29-pm/rishikesh-devireddy.png",
+      "category": "AI and Power BI",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Pankaj Namekar, Nov 28, 18h ago",
+      "summary": "Put an AI assistant inside a Power BI report with no Fabric, no Copilot and no installs: users ask questions like \"Where are we underperforming?\" and it answers from the filtered data and refuses to invent numbers. Architecture write-up and live demo: [https://lnkd.in/dS6-zqNC](https://lnkd.in/dS6-zqNC). 54 reactions, 1 comment, 4 reposts.",
+      "url": "https://lnkd.in/p/gdj9Ss86",
+      "image": "images/2026-11-29-pm/pankaj-namekar.png",
+      "category": "AI and Power BI",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Aanor Le Gouic, Nov 29, 1h ago",
+      "summary": "(In French) Tests November's new Power BI card-visual trends: a native card can now show a line, bars, columns or a shape map with conditional formatting, and one card visual can hold many trend cards — no SVG or stacked-visual tricks needed. 6 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/gaDzs5cK",
+      "image": "images/2026-11-29-pm/aanor-le-gouic.png",
+      "category": "AI and Power BI",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Remote Hunter",
+      "summary": "Director, Analytics — Remote Hunter (recruiter listing for an unnamed healthcare-for-seniors client) · United States (Remote) · posted Nov 29 (~4h ago) · $149.9K–$224.8K/yr",
+      "bullets": [
+        "Seniority: not shown (Director). Industry: healthcare. Tools: SQL, Power BI, Tableau, Looker (BI platforms named as \"Power BI, Tableau or Looker\"); preferred Python, R, SAS.",
+        "Requirements: 12+ years in analytics/BI/reporting/data products; 5+ years people leadership; roadmaps and analytics portfolio delivery with measurable outcomes; advanced SQL; complex analytics, solution design, data validation, executive reporting; large complex data sources; portfolio management, prioritization, estimation, risk/dependency management; executive communication and influence; KPI design, visualization, root-cause analysis, data quality management; privacy/security/regulatory/audit awareness; Bachelor's or equivalent. Preferred: healthcare/regulated industry, modern data platforms, analytics engineering, workflow automation and report scheduling, data quality tools, product-based delivery, Medicare/Medicaid, data governance/MDM, advanced degree or certification."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4495627023/",
+      "image": "images/2026-11-29-pm/job-remotehunter.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "Data eng"
+      ]
+    }
+  ]
+}
