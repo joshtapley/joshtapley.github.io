@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-30-pm",
+  "label": "Nov 30, 2026 (evening)",
+  "title": "LinkedIn Digest — Nov 30, 2026 (PM)",
+  "source": "Monday evening: a quiet feed, but three new Tableau Data Apps items (a polished Sankey data app, a partner explainer, and a Dec 8 \"vibe coding\" user-group session) plus two new remote Director-level data roles.",
+  "items": [
+    {
+      "author": "Satyabrata Majhi, Nov 30, 4h ago",
+      "summary": "The Tableau Ambassador published a new Tableau Data App, \"Bank Revenue Dollar Data Art,\" in the Community Data Apps gallery. It's a dark-themed Sankey that traces each $1 of net revenue down to the 17.2¢ that reaches net income, with time-window and branch filters. App: [https://lnkd.in/dZWk67aE](https://lnkd.in/dZWk67aE). 6 reactions.",
+      "url": "https://lnkd.in/p/g4_NQ8cf",
+      "image": "images/2026-11-30-pm/satyabrata-majhi-bank-revenue-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Atrium, Nov 30, 4h ago",
+      "summary": "A Tableau partner's first look at Data Apps. AI builds the app on governed data, row-level security still applies, and visuals go beyond the standard chart library. It warns about a new round of dashboard sprawl and says apps are only as good as the data under them. Blog: [https://lnkd.in/e3bSmPpw](https://lnkd.in/e3bSmPpw). 1 reaction.",
+      "url": "https://lnkd.in/p/gf3CYbFp",
+      "image": "images/2026-11-30-pm/atrium-what-are-tableau-data-apps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Will Sutton, Nov 30, 5h ago",
+      "summary": "\"Vibe Coding is the New Self Service for Analytics\" is a virtual AI + Tableau User Group session on Dec 8 at 12:00 PM ET. Tim Ngwena builds a Claude-made dashboard with Tableau from one prompt, and Joe Constantino (Tableau) shows how to build Tableau Data Apps from anywhere. 59 reactions, 5 comments, 8 reposts.",
+      "url": "https://lnkd.in/p/geCMVtkk",
+      "image": "images/2026-11-30-pm/will-sutton-ai-tableau-ug-dec8.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Prime Therapeutics",
+      "summary": "Sr Director Analytics (Remote): Prime Therapeutics · Remote (listed as Minneapolis, MN) · posted Nov 30 · $164K–$279K · Senior Director · Insurance / pharmacy benefit management. Requirements: 10 yrs in project management or business analysis, including managed care/PBM; 7 yrs of people leadership; pharmacy performance analytics; enterprise analytics strategy, new analytic products, ROI and benchmark modeling, vendor oversight. Preferred: MBA, PBM pricing, AI/ML deployment, HEDIS and Medicare Stars.",
+      "url": "https://www.linkedin.com/jobs/view/4496363852/",
+      "image": "images/2026-11-30-pm/job-prime.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Revelation Pharma",
+      "summary": "Director of Data & AI: Revelation Pharma · United States (Remote) · posted Nov 30 · $175K · Director · Pharmaceutical manufacturing. Requirements: 8+ yrs in data, analytics or governance (3+ leading people); DAMA-DMBOK governance; SQL and BI; ERP/NetSuite data; HIPAA; enterprise Claude rollout and AI policy; leads a team of 3. Preferred: Purview, Collibra, Atlan, NIST AI RMF, Python, AWS/Azure.",
+      "url": "https://www.linkedin.com/jobs/view/4496230364/",
+      "image": "images/2026-11-30-pm/job-revelation.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
