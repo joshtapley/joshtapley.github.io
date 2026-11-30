@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-30-am",
+  "label": "Nov 30, 2026 (morning)",
+  "title": "LinkedIn Digest — Nov 30, 2026 (AM)",
+  "source": "Monday morning: a Tableau Data App on Tableau Public, Kriebel on hexbin maps, and Microsoft's new agent-built Power BI apps (the direct rival to Data Apps), plus two new remote/hybrid senior data roles.",
+  "items": [
+    {
+      "author": "Tobiloba Babajide, Nov 28, 2d ago",
+      "summary": "He published his first Tableau Data App on Tableau Public. It rebuilds his NYC squirrel-sightings #MakeOverMonday viz as one street-map card per park, with fur-color markers, a ring showing each park's share of sightings, zoom/pan, highlighting and rich tooltips. He notes a GitHub workaround (credited to Iaroslava) was needed to publish it to Tableau Public. App: [https://lnkd.in/eJwdcTN7](https://lnkd.in/eJwdcTN7). 28 reactions, 5 comments, 1 repost.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532131136798408705/",
+      "image": "images/2026-11-30-am/tobiloba-squirrel-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Eric Summers, Nov 30, 4h ago",
+      "summary": "\"The build used to eat the week. Now the build is nearly free. So what's the week for? Explore. Discover. Deliver.\" He shares a Directed Analysis chart (\"We used to direct the tools. Now we direct the analysis\") and invites people to remake it and tag him. 6 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7533086267383664641/",
+      "image": "images/2026-11-30-am/eric-summers-directed-analysis.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Andy Kriebel, Nov 30, just posted",
+      "summary": "A 13-page carousel, \"9 Steps to Great Hexbin Maps\" in Tableau. It argues hexbins beat density maps for real geographic analysis because they condense big point datasets into hexagonal bins that surface hidden patterns. Counts not yet shown (minutes old).",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533139359391350785/",
+      "image": "images/2026-11-30-am/kriebel-hexbin-maps.png",
+      "category": "Tableau technique",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Abishek Nagendran, Nov 29, 10h ago",
+      "summary": "A video walkthrough of his first app in the new Power BI Desktop for Apps (public preview). You pick a published semantic model and describe the app in plain English. An agent builds KPI cards, trends, filters, cross-filtering and a light/dark toggle, and you then publish to Fabric. The trust angle: it reuses governed measures, checks its own queries, and shows \"Not available\" rather than inventing a number. This is Microsoft's direct answer to Tableau Data Apps. 97 reactions, 3 comments, 9 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533002939381133312/",
+      "image": "images/2026-11-30-am/abishek-pbi-apps-agent.png",
+      "category": "AI builds the report (Power BI)",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Dean Ismael, Nov 29, 15h ago",
+      "summary": "Over a weekend he used coding agents to build a custom Power BI matrix visual on NYC taxi data. It has drill-anywhere decomposition with saved paths, pinned rows, grouped headers, inline sparklines and KPIs, in-table search, and Top N with \"Others\". His point is that BI's \"workaround ceiling\" is disappearing. 17 reactions, 3 comments.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532932919594659842/",
+      "image": "images/2026-11-30-am/dean-ismael-pbi-matrix.png",
+      "category": "AI builds the report (Power BI)",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Injae Park, Nov 30, 3h ago",
+      "summary": "A polished, dense Power BI page built with AI using only native features: field parameters, a microchart KPI selector, SVGs with \"Others\" grouping, and bookmarks. It has no custom visuals, HTML or Deneb. He asks, \"Are your AI-PBI outputs this clean?\" 38 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7533102811274985474/",
+      "image": "images/2026-11-30-am/injae-park-ai-pbi-visuals.png",
+      "category": "AI builds the report (Power BI)",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Ladders",
+      "summary": "Executive Director, Global Data and Analytics: Ladders (for an unnamed pharma/biotech client) · United States (Remote) · posted Nov 30 (~1h ago) · $252K–$315K/yr · Executive Director · Pharmaceuticals & Biotech. Requirements: 15+ yrs in biotech/pharma/consulting; strong oncology experience (disease and customer analytics); healthcare data sources and analytical methods; a proven record building D&A talent and capabilities; data governance and partnering with technology teams; senior-leadership communication. Duties: global D&A strategy and roadmap, leading a distributed team, reusable methods, HCP customer analytics, portfolio assessments. No BI tools named.",
+      "url": "https://www.linkedin.com/jobs/view/4494525622/",
+      "image": "images/2026-11-30-am/job-ladders-global-da.png",
+      "category": "Jobs",
+      "tags": []
+    },
+    {
+      "author": "Hillview Consulting Solutions",
+      "summary": "Head of Data (Head of Data & Analytics): Hillview Consulting Solutions · NYC metro, hybrid (NYC/Dallas/Chicago) · reposted Nov 30 · $220K–$260K/yr + bonus · Head of (Director+) · staffing for an unnamed client. Requirements: 12+ yrs in data engineering/architecture/analytics/BI; enterprise data strategy and platform modernization; Databricks and/or Snowflake; lakes/warehouses/lakehouse on cloud; SQL, Python and pipelines; Oracle; BI/reporting/dataviz platforms; AI/ML initiatives; leading data-eng, analytics and BI teams. Preferred: AWS/Azure/GCP, Power BI or Tableau, ETL/ELT, governance/MDM, GenAI/LLM, legacy modernization.",
+      "url": "https://www.linkedin.com/jobs/view/4491421446/",
+      "image": "images/2026-11-30-am/job-hillview.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
