@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01-am",
+  "label": "Dec 1, 2026 (morning)",
+  "title": "LinkedIn Digest — Dec 1, 2026 (AM)",
+  "source": "Tuesday morning: two practical Tableau Data Apps items (saving app state and a first-app setup guide), two AI-built Power BI dashboards, a polished Makeover Monday viz, and two new remote senior analytics roles.",
+  "items": [
+    {
+      "author": "David Nguyen, Dec 1, 2h ago",
+      "summary": "Filters, drill-downs, chart swaps and theme changes made inside a Tableau Data App live in the app, not in Tableau, so Custom Views can't save them. He walks through a \"Save it. Open it.\" pattern on Tableau Cloud for keeping app state. 1 reaction.",
+      "url": "https://lnkd.in/p/g3FrUSH4",
+      "image": "images/2026-12-01-am/david-nguyen-data-app-saved-views.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Waqar Ahmed Shaikh, Dec 1, 7h ago",
+      "summary": "The Tableau Ambassador wrote a step-by-step Medium guide to setting up Tableau Cloud with Claude and publishing a first Data App in minutes. He notes Data Apps have been out for about a month. 13 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/gTXKRpcK",
+      "image": "images/2026-12-01-am/waqar-first-tableau-data-app-guide.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Marcin Galazka, Dec 1, 3h ago",
+      "summary": "Built a sticky-note task-board report in Power BI with Claude in about 2 hours, versus about 10 by hand. It uses SVG notes drawn with DAX, KPI cards that filter, and moving sample dates. It took 8 versions, and his tips are to mock it up first and add a QA check. 12 reactions, 9 comments, 1 repost.",
+      "url": "https://lnkd.in/p/gv3mEgdC",
+      "image": "images/2026-12-01-am/marcin-galazka-claude-powerbi-task-board.png",
+      "category": "AI-built dashboards and dataviz",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Omar Arrim, Dec 1, 4h ago",
+      "summary": "Launched ChartCraft MCP. An AI assistant drew a full Power BI page, a pollen front moving across Europe, from one prompt, including sample data and formulas. 10 reactions, 3 comments.",
+      "url": "https://lnkd.in/p/gXfpEEKK",
+      "image": "images/2026-12-01-am/omar-arrim-chartcraft-mcp-powerbi.png",
+      "category": "AI-built dashboards and dataviz",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Külli Esko, Dec 1, 25m ago",
+      "summary": "Makeover Monday week 48, \"The Highest Is Not the Deadliest,\" is a polished Tableau viz of Himalayan climbing risk. It has mountain-range silhouettes, a KPI strip, and scatter and bar detail panels. 7 reactions.",
+      "url": "https://lnkd.in/p/g2sdXzrx",
+      "image": "images/2026-12-01-am/kulli-esko-makeover-monday-wk48-himalaya.png",
+      "category": "AI-built dashboards and dataviz",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Eli Lilly and Company",
+      "summary": "Senior Director, Customer Insights and Analytics (CI&A), LillyDirect: Eli Lilly and Company · Remote (listed as Indiana; West Coast preferred) · posted Dec 1 · salary not listed · Senior Director · Pharma / direct-to-consumer healthcare. Leads the LillyDirect analytics org with a consumer-first, AI-first strategy covering customer journey, CAC/LTV, cohorts, media measurement, MMM and A/B testing. Needs 10+ yrs in analytics (5+ in DTC/e-commerce, 5+ leading teams), SQL and a BI tool (Tableau, Power BI or Looker), GA4/Adobe, Optimizely.",
+      "url": "https://www.linkedin.com/jobs/view/4496549089/",
+      "image": "images/2026-12-01-am/job-lilly.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Aegon",
+      "summary": "Director, Investment Data & Intelligence: Aegon · listed Remote, US (posting mentions hybrid Tue–Thu and 25–50% travel) · posted Dec 1 · $173K–$215K · Director · Asset management. Owns investment data, BI, reporting and visualization strategy on Power BI, plus Tableau and ThoughtSpot; leads data/analytics engineers and BI developers; governance, cloud data platforms (Snowflake, Databricks, Fabric) and GenAI for investment research. Needs 10–15 yrs and asset/wealth-management or capital-markets experience.",
+      "url": "https://www.linkedin.com/jobs/view/4494833528/",
+      "image": "images/2026-12-01-am/job-aegon.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
