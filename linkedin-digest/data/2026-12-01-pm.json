@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-01-pm",
+  "label": "Dec 1, 2026 (evening)",
+  "title": "LinkedIn Digest — Dec 1, 2026 (PM)",
+  "source": "Tuesday evening: three strong Tableau Data Apps items (a polished healthcare Data App rebuild, an AI-built Live Aid app, and a prompting lesson), Tableau technique and AI-for-BI posts, and four new remote or Philadelphia senior analytics roles.",
+  "footer": "Skipped: Jazz Pharmaceuticals Sr Director Analytics & Insights (Oncology), Dexcom, Acxiom and Atlassian roles (not BI), plus repeats. LinkedIn's search ignored the Greater Philadelphia filter this run, so local coverage is thin.",
+  "items": [
+    {
+      "author": "Angela Henderson, Dec 1, 6h ago",
+      "summary": "Rebuilt her healthcare revenue-cycle dashboard as a Tableau Cloud Data App, with a guided tour, department icon filters, a small inset chart (paid claims run 13x the top denial reason), \"what should leaders act on\" next steps, separate Leader and Ops views, and dark mode. It's a strong before-and-after example. 15 reactions, 9 comments, 1 repost.",
+      "url": "https://www.linkedin.com/posts/angelahenderson2_tableau-tableaudataapps-dataviz-ugcPost-7533559158302781441-mz0o/",
+      "image": "images/2026-12-01-pm/angela-henderson-revenue-cycle-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Adam \"Skillz\" Mico, Dec 1, 8h ago",
+      "summary": "Built \"Live Aid '85: Where Were You?\" (58 sets, two stadiums, a guided tour) as an interactive Tableau Data App. He used Codex with the Tableau Data App Authoring, Dashboard Advisor and Viz Critique skills, which are free in the Tableau plugins for Claude and Codex and also in Tableau Studio. The app is linked in his pinned comment. 10 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/posts/adammico_a-viz-41-years-in-the-making-ugcPost-7533495082839330816-qbKL/",
+      "image": "images/2026-12-01-pm/adam-mico-live-aid-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Eric Summers, Dec 1, 8h ago",
+      "summary": "A prompting lesson for Data Apps. A loose prompt that asked for the answer beat a Claude-written \"engineering ticket\" prompt, and surfaced that partners reply in 24 minutes at 4 PM versus 14.5 hours at 5 PM. His tip: say what you want to see, not how to build it. 6 reactions.",
+      "url": "https://www.linkedin.com/posts/ericsummers_i-asked-claude-to-write-a-better-prompt-than-share-7533447738080776193-LyVd/",
+      "image": "images/2026-12-01-pm/eric-summers-data-apps-prompting.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also in today's \"Tableau Data Apps\" search",
+      "summary": "Manuel Burke on Tableau Studio and Data Apps reaching general availability, Johan de Groot's meetup recap, Joy Victor's Dec 8 AI + Tableau User Group event, and Lisa Hitch's ongoing hands-on Tableau Studio test series (posted 3 to 5 days ago). These are logged in the engagement log, but I didn't capture their links.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Andy Kriebel, Dec 1, 8h ago",
+      "summary": "Build a KPI and its sparkline on one sheet by putting the KPI calculations in the sheet title. That halves the upkeep compared with separate sheets. A how-to video is linked. 12 reactions.",
+      "url": "https://www.linkedin.com/posts/andykriebel_you-dont-need-to-create-separate-sheets-share-7533140945484152833-01BB/",
+      "image": "images/2026-12-01-pm/andy-kriebel-kpi-sparkline-single-sheet.png",
+      "category": "Tableau techniques and AI for BI",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Tristan Guillevin, Dec 1, 7h ago",
+      "summary": "Day 1 of the LaDataViz advent calendar. In Summae (AI for Tableau), Claude builds a custom chart once, such as a radial bar, and you save it in \"My charts\" to reuse across sheets and workbooks without spending more AI credits. It's in beta. 8 reactions, 1 comment, 1 repost.",
+      "url": "https://www.linkedin.com/posts/ladataviz_day-1-of-our-advent-calendar-a-new-feature-share-7533537058670256128-k7FA/",
+      "image": "images/2026-12-01-pm/tristan-guillevin-summae-my-charts.png",
+      "category": "Tableau techniques and AI for BI",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tara Morton, Dec 1, 6h ago",
+      "summary": "The Tableau AI product director talks with Matt Christos Filbert on video about the design choices behind Tableau Studio and how it uses the Tableau MCP so new users can explore data sources. 42 reactions, 5 comments, 6 reposts.",
+      "url": "https://www.linkedin.com/posts/taramorton_datafam-tableau-salesforce-ugcPost-7533564478957740034-PXBu/",
+      "image": "images/2026-12-01-pm/tara-morton-tableau-studio-mcp.png",
+      "category": "Tableau techniques and AI for BI",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Paylocity",
+      "summary": "Senior Director, HR Data, Analytics, and Automation: Paylocity · Remote (Central or Eastern time preferred) · posted Dec 1 (~21h ago) · salary not listed · Senior Director · HR and payroll software (HCM SaaS). Requirements: lead a combined portfolio of HR applications, people analytics, HR operations, and AI and automation; portfolio governance, roadmaps, budgets and vendors; a people-analytics vision with scalable, predictive, self-service, AI-enabled analytics products; people-data governance, privacy, security and compliance; AI and automation governance and use-case review; executive influence in a matrixed org, leading managers and directors. Bachelor's (HR, Business, IS, Analytics or related), Master's preferred; 12+ yrs across People Ops, HR tech, people analytics, digital transformation and AI/automation; 7+ yrs leading managers or directors. Preferred: AI engineering or data science background. Tools: HCM/HR applications; generative, predictive and agentic AI; no BI tool named.",
+      "url": "https://www.linkedin.com/jobs/view/4496554795/",
+      "image": "images/2026-12-01-pm/job-paylocity.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Jobgether",
+      "summary": "Sr Director Analytics: Jobgether (for an unnamed healthcare/PBM partner company) · Remote, United States · posted Dec 1 (~4h ago) · salary not listed · Senior Director · Healthcare / pharmacy benefit management (aggregator listing). Requirements: enterprise analytics strategy and execution; lead teams that build analytic products, solutions and data sources; healthcare and PBM analytics (pharmacy performance, waste, specialty pharmacy, medical benefits); cost-benefit, ROI and financial models, product benchmarks; standardize analytics processes, governance, quality and reporting; vendor oversight and commercializing analytic products; strong BI and performance-measurement knowledge. Preferred: health-plan/PBM pricing, formulary and benefit-design analytics, gross-to-net, actuarial credentials, SaaS/PaaS product management. Bachelor's in Math, Statistics, Finance or related, Master's preferred; 10+ yrs in project management, quality improvement or business analysis including managed care or PBM; 7+ yrs leadership. Tools: none named.",
+      "url": "https://www.linkedin.com/jobs/view/4496655232/",
+      "image": "images/2026-12-01-pm/job-jobgether.png",
+      "category": "Jobs",
+      "tags": []
+    },
+    {
+      "author": "KeyBank",
+      "summary": "Director, Commercial Sales Performance Management: KeyBank · Remote (fully remote outside KeyBank's footprint; hybrid 3 days if inside it; Cleveland or Buffalo preferred; Eastern hours) · posted Dec 1 (~4h ago) · $128K–$268K · Director · Banking. Requirements: run the Commercial Bank's sales performance framework (scorecards, goals, incentives); sales reporting, performance insights, and pipeline and production review materials; data definitions, governance and controls for accurate reporting and forecasting; drive reporting automation and AI; lead a team of business analysts (sales performance, analytics, executive reporting); partner with Sales, Product, Finance, HR, Strategy and Commercial Analytics; commercial banking economics; Salesforce data-hygiene governance and executive business reviews. Bachelor's or equivalent; 10+ yrs in commercial banking, performance management, analytics, finance or strategy, with matrixed team leadership. Reports to the Commercial Bank COO. Tools: Salesforce, reporting automation, AI.",
+      "url": "https://www.linkedin.com/jobs/view/4496636534/",
+      "image": "images/2026-12-01-pm/job-keybank.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Transamerica (Aegon)",
+      "summary": "Director, Investment Data & Intelligence: Transamerica (Aegon) · Philadelphia, PA, hybrid (in office Tue–Thu), 25–50% travel · posted Dec 1 (~3h ago) · salary not listed · Director · Insurance and investment management. This is a Philadelphia listing of the Aegon role in this morning's digest. Requirements: vision, roadmap and operating model for investment data, BI, reporting and analytics; lead data engineers, analytics engineers, BI developers and the visualization team; enterprise reporting and visualization strategy with Power BI as the core platform; executive dashboards, scorecards, self-service, and semantic-model/KPI governance; data governance, quality, lineage and security; cloud lakehouse/warehouse architecture, pipelines and APIs; GenAI/ML for investment research and automating manual reporting; portfolio management, investment ops, risk, performance attribution and security-master domain knowledge. Bachelor's in CS, Engineering, IS, Finance or Math, Master's preferred; 10–15 yrs in data engineering, analytics or investment-tech leadership with asset/wealth management experience; CFA/CAIA/CIPM/FRM preferred. Tools: Power BI (semantic models, DAX), Tableau, ThoughtSpot, Python, SQL, Azure/AWS/GCP, Snowflake, Databricks, Microsoft Fabric, Aladdin, Bloomberg, FactSet, MSCI, Morningstar.",
+      "url": "https://www.linkedin.com/jobs/view/4496642981/",
+      "image": "images/2026-12-01-pm/job-transamerica.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
