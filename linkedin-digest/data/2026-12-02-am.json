@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-02-am",
+  "label": "Dec 2, 2026 (morning)",
+  "title": "LinkedIn Digest — Dec 2, 2026 (AM)",
+  "source": "Wednesday morning: three new Tableau Data Apps items (a TUG advent-calendar app, a sketch-to-app in 18 minutes, and Tableau's Studio trial), AI-built Power BI and polished Qlik and Fabric apps, a BI-consulting angle, and four new senior analytics roles.",
+  "items": [
+    {
+      "author": "Michael McCusker, Dec 1, 20h ago",
+      "summary": "Day 1 of a Tableau User Group Advent Calendar built as an interactive Tableau Data App: each day spotlights a TUG (Day 1 is San Diego), with scenes to explore for \"Tableau secrets\" and a \"Can't wait till Christmas\" toggle to see the whole app. The app link is in his comments. 15 reactions, 3 comments, 1 repost.",
+      "url": "https://lnkd.in/p/g4j7nEHa",
+      "image": "images/2026-12-02-am/mccusker-tug-advent-calendar-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Steve Adams, Dec 2, 5h ago",
+      "summary": "Tableau Bites #361: in a live Insights Collective session, he sketched a deliberately rough layout and Claude built a polished sales Tableau Data App in about 18 minutes. His habit to copy: treat the AI's clarifying questions as your brief. 5 reactions.",
+      "url": "https://lnkd.in/p/gn5ED7xD",
+      "image": "images/2026-12-02-am/steve-adams-tb361-sketch-to-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tableau, Dec 1, 20h ago",
+      "summary": "Official carousel on Tableau Studio, the new agentic workspace for conversational authoring, Tableau Skills and publishing custom Tableau Data Apps, with \"3 things to try\" in the 14-day free trial. Sunil Kumar also reshared the GA announcement. 27 reactions, 1 comment, 1 repost.",
+      "url": "https://lnkd.in/p/gj4rtHKe",
+      "image": "images/2026-12-02-am/tableau-studio-trial-carousel.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Timothy Osborn, Dec 2, 6h ago",
+      "summary": "Paste a Workout Wednesday challenge link into Claude Code with his PBI Agentic Dev \"workout-wednesday\" skill and the agent parses the brief, builds the model and visuals as a PBIP, validates, screenshots against the original and publishes. Install commands are in the post. 16 reactions.",
+      "url": "https://lnkd.in/p/gB5EdsRK",
+      "image": "images/2026-12-02-am/timothy-osborn-ai-agent-power-bi-workout-wednesday.png",
+      "category": "AI for BI, dashboards and consulting",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Robert Mika, Dec 2, 3h ago",
+      "summary": "A polished, website-style dark Qlik Sense app on RNLI lifeboat rescue data for a charity Reindeer Run: dynamic SVG pages, live fundraising totals via Qlik Automation, and a mileage and fundraising planner with sliders. 16 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/gqikA-ei",
+      "image": "images/2026-12-02-am/robert-mika-qlik-rnli-reindeer-run-app.png",
+      "category": "AI for BI, dashboards and consulting",
+      "tags": []
+    },
+    {
+      "author": "Zoe Douglas (Microsoft), Dec 1, 19h ago",
+      "summary": "Round 2 of the Power BI Dataviz World Championships 2027 uses exoplanet data (finals at FabCon Atlanta), and she shares an exoplanet explorer she built as a Fabric App, with a link to the Fabric App Gallery. 44 reactions, 1 comment, 3 reposts.",
+      "url": "https://lnkd.in/p/ggpzuEav",
+      "image": "images/2026-12-02-am/zoe-douglas-pbi-dataviz-worldchamps-exoplanet-fabric-app.png",
+      "category": "AI for BI, dashboards and consulting",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Kevin Norman (BI Rescue), Dec 1, 1d ago",
+      "summary": "Pitches \"BI rescue\" consulting: replace a BI subscription with custom AI-built dashboards on Postgres plus an MCP semantic layer, cutting $3-4K a month to under $300, with about two weeks to build and two to migrate. A productized AI-for-BI services example. 3 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/gCMJmMdp",
+      "image": "images/2026-12-02-am/kevin-norman-bi-rescue-custom-bi-trap.png",
+      "category": "AI for BI, dashboards and consulting",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Also seen",
+      "summary": "Dawn Harrington's 12 Days of Tableau Day 2 (URL action with a web object) and Cindi Howson's and Andy Cotgreave's \"Is BI Dead?\" posts.",
+      "category": "AI for BI, dashboards and consulting",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "UKG",
+      "summary": "Sr Director, Customer Intelligence: UKG · Remote (United States) · posted Dec 1 (~14h ago) · $169.4K-$241.4K · Senior Director (not shown on page) · HR and workforce software. Requirements: Set Customer Intelligence strategy; lead applied research, customer insights (including BI) and intelligence architecture and enablement teams; descriptive to prescriptive analytics; modern data architecture; AI/ML and generative AI; data governance, quality and responsible AI; executive influence; budget and staffing. 10+ yrs in customer intelligence, research, CX, insights or analytics, leading multidisciplinary teams and managers. No BI tools named.",
+      "url": "https://www.linkedin.com/jobs/view/4496665734/",
+      "image": "images/2026-12-02-am/job-ukg.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "CVS Health",
+      "summary": "Lead Director, Asset Protection Analytics & Insights: CVS Health · Remote (based in Woonsocket, RI) · posted Dec 1 (~10h ago) · $100K-$231.5K · Director (not shown on page) · Retail pharmacy / healthcare. Requirements: Lead three portfolios (program analytics and impact measurement, performance analytics and shrink root cause, AP analytics applications); set analytics, data governance, reporting and AP tech strategy; KPIs, scorecards, dashboards; predictive analytics and risk scoring; SQL analytics and data visualization; vendor management; lead leaders. Tools: Snowflake, GCP, Teradata, Python or R, Tableau, Power BI (preferred). 8+ yrs across asset protection, analytics and BI; travel up to 25%; applications close 12/28/2026.",
+      "url": "https://www.linkedin.com/jobs/view/4497260798/",
+      "image": "images/2026-12-02-am/job-cvs.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Autodesk",
+      "summary": "Director, Reporting & Analytics Engineering: Autodesk · Hybrid, Denver, CO · posted Reposted Dec 1 (~21h ago) · $168.2K-$272K base plus bonus and stock · Director (not shown on page) · Software. Requirements: New team owning the sales analytics data layer, the CRO executive dashboard and self-serve reporting; automate forecast and QBR packages; hire and lead data engineering, analytics engineering, BI dev and product management. Expert SQL, strong Python, cloud warehouse, dbt, orchestration, CI and testing, dimensional modeling and SCDs, Salesforce data model; Snowflake, Clari, Gong or Aviso preferred. 10+ yrs in data or analytics engineering or BI, 4+ leading teams.",
+      "url": "https://www.linkedin.com/jobs/view/4483275053/",
+      "image": "images/2026-12-02-am/job-autodesk.png",
+      "category": "Jobs",
+      "tags": [
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Transamerica",
+      "summary": "Director, Investment Reporting & Analysis (Hybrid): Transamerica · Hybrid, Philadelphia, PA (in office Tue-Thu) · posted Dec 1 (~18h ago) · $159K-$210K · Director (not shown on page) · Insurance / financial services. Requirements: Own one version of truth for investment results reporting; rationalize the management report suite; US GAAP and statutory accounting; SOX process owner; budget cycle; lead multiple teams; vendor SOWs. Tools: advanced Excel, Power BI (preferred), Hyperion Essbase. 12 yrs accounting or finance including 8 in management; CPA, CFA or MBA preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4496654508/",
+      "image": "images/2026-12-02-am/job-transamerica.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI"
+      ]
+    }
+  ]
+}
