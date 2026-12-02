@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-02-pm",
+  "label": "Dec 2, 2026 (evening)",
+  "title": "LinkedIn Digest — Dec 2, 2026 (PM)",
+  "source": "Wednesday evening: four more Tableau Data Apps items (a game-like what-if app from Tableau, Advent Calendar Day 2, an Information Lab reading list and a Dec 17 government demo), Looker's and Excel's takes on AI-built dashboards, a web-app-style Power BI report, and four new senior analytics roles led by a remote Experian Director of Analytics.",
+  "items": [
+    {
+      "author": "Matthias Smider (Tableau), Dec 2, 5h ago",
+      "summary": "A game-like what-if Tableau Data App for the fictional Golden Crumb Foods: each isometric building is a department in a cookie value chain, so you can test cocoa, sourcing and pricing changes and see gross profit and the odds of hitting plan. It uses persona-based row-level security, and Tableau Agent answers the \"why\". 7 reactions.",
+      "url": "https://lnkd.in/p/gB8jNUc3",
+      "image": "images/2026-12-02-pm/matthias-golden-crumb-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Michael McCusker, Dec 2, 7h ago",
+      "summary": "Day 2 of his DataFam Advent Calendar Data App features Kelsey Oehrke's dark-mode Solar Energy Utilization dashboard as a mix of design, technique and business sense. The calendar link is in his comments. 11 reactions, 3 comments.",
+      "url": "https://lnkd.in/p/gVNzrKiB",
+      "image": "images/2026-12-02-pm/mccusker-advent-day2.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "The Information Lab US, Dec 2, 7h ago",
+      "summary": "A roundup of seven blog posts on building governed, native Tableau Data Apps: a beginner's guide, going from Pulse to a Data App, and a five-part \"Prompting like an Analyst\" series. 7 reactions.",
+      "url": "https://lnkd.in/p/gkUtMpTW",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Andrea Kozal (Carahsoft), Dec 2, 2h ago",
+      "summary": "Event: on Dec 17, Tableau will build two government Data Apps live from synthetic data (a 311 app and a Public Safety view) using Tableau Studio. The session is CPE-eligible.",
+      "url": "https://lnkd.in/p/g8_fQCkJ",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Janno Mostert (Devoteam), Dec 2, 8h ago",
+      "summary": "Google's answer to data apps: four steps from a prompt to a Looker Data App on a governed LookML semantic layer, using Antigravity with Looker MCP, Insight Assistant in Explore, and chat agents in Claude or Gemini. 39 reactions, 1 comment, 3 reposts.",
+      "url": "https://lnkd.in/p/gBdj-9PP",
+      "image": "images/2026-12-02-pm/janno-looker-gemini.png",
+      "category": "AI for BI and the future of reporting",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Aaron Wilkerson, Dec 2, 9h ago",
+      "summary": "A 20-year BI leader argues that access to data is now table stakes. The reporting team's new job is showing which levers to pull and automating decisions with scenarios. Claude on top of your data gives fast answers, but they are sometimes wrong. 23 reactions, 8 comments, 1 repost.",
+      "url": "https://lnkd.in/p/gTTXCvUY",
+      "image": "images/2026-12-02-pm/aaron-mandate-reporting.png",
+      "category": "AI for BI and the future of reporting",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Liam Bastick, Dec 2, 16h ago",
+      "summary": "Dashboards come back to Excel through Copilot's Interactive Canvas, which builds a calculation sheet plus a dashboard with KPI cards, toggles and thresholds. The catch: you can only edit it through Copilot. A SumProduct article is linked. 48 reactions, 2 comments, 3 reposts.",
+      "url": "https://lnkd.in/p/gpa2HMmb",
+      "image": "images/2026-12-02-pm/liam-excel-copilot-dashboards.png",
+      "category": "AI for BI and the future of reporting",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Sohila Khaled, Dec 1, 1d ago",
+      "summary": "A Power BI Superstore report built to feel like a web app, with a home page, a nav bar, filter chips, 57 measures (27 of them return HTML and CSS), DAX-driven SVG sparklines, narrative headlines and field-parameter switching. The post links a live version and a GitHub repo with the PBIX and DAX. 71 reactions, 14 comments.",
+      "url": "https://lnkd.in/p/gpfxKxuj",
+      "image": "images/2026-12-02-pm/sohila-powerbi-web-app.png",
+      "category": "Polished dashboards",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Experian",
+      "summary": "Director of Analytics: Experian (Experian Health) · Remote, United States · posted Dec 2 (minutes before the scan) · $157,667-$283,801 · Director (not shown on page) · Information services / healthcare IT. Requirements: own Experian Health's datamart and enterprise data platform, analytical and self-serve BI tooling, data governance (quality, lineage, definitions), AI/ML-ready data, AI and automation for insight generation, and data commercialization (data as a product); data pipelines; HIPAA and privacy; OKRs; product roadmap. Reports to the Chief Product Officer. 8+ yrs data platform or analytics leadership, 3+ managing teams; Epic, Meditech or Oracle EHR data a plus; bachelor's in a quantitative field.",
+      "url": "https://www.linkedin.com/jobs/view/4497852359/",
+      "image": "images/2026-12-02-pm/job-experian.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Opensignal",
+      "summary": "Director Client Analytics and Insights: Opensignal · Remote (Boston, MA) · reposted Dec 2 · salary not listed · Director (not shown on page) · Telecom analytics / B2B SaaS. Requirements: client-facing analytics advisory for major telecom clients, leading 1-4 analysts; SQL, R, Excel, generative AI tools, PowerPoint, data storytelling, client relationship management; 7-10+ yrs analysis, market research or consulting, 3+ yrs telecom, 3+ yrs leading teams; B2B SaaS or consulting a plus. 63 people clicked apply.",
+      "url": "https://www.linkedin.com/jobs/view/4492451833/",
+      "image": "images/2026-12-02-pm/job-opensignal.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "AbbVie",
+      "summary": "Director, Enterprise Insight Platform: AbbVie · Mettawa, IL (no remote or hybrid tag) · reposted Dec 2 · $160.5K-$305K · Director (not shown on page) · Pharmaceuticals. Requirements: product owner for the Pulse Nexus enterprise \"marketplace for insights\": roadmap and backlog, semantic and knowledge layer, governance (KPIs, business glossary, certified lineage), BI portals and executive dashboards, report automation and automated narratives, conversational AI, agentic retrieval and LLM integration, UX and persona journeys, leading an agile pod (BI product owners, semantic engineers, UX), change management and adoption. 12+ yrs product management, BI, decision intelligence or data strategy; pharma preferred; MBA preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4488650959/",
+      "image": "images/2026-12-02-pm/job-abbvie.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Lawrence Harvey",
+      "summary": "Director Business Intelligence: Lawrence Harvey (recruiter, for a renewable-energy client) · Hybrid, New York City metro (also Boston or Denver) · posted Dec 2 · salary not listed · Director (not shown on page) · Renewable energy. Requirements: build the enterprise BI and data function from scratch, reporting to the CEO or Chief Commercial Officer; integrate ERP, CRM and project-management systems; APIs, ETL/ELT and workflow automation; data governance and quality; enterprise reporting, standardized KPIs and executive dashboards; scalable data architecture; process transformation. US citizens or green card holders only. Years of experience not stated.",
+      "url": "https://www.linkedin.com/jobs/view/4496922274/",
+      "image": "images/2026-12-02-pm/job-lawrenceharvey.png",
+      "category": "Jobs",
+      "tags": [
+        "Data eng"
+      ]
+    }
+  ]
+}
