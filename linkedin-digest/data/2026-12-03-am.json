@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-03-am",
+  "label": "Dec 3, 2026 (morning)",
+  "title": "LinkedIn Digest — Dec 3, 2026 (AM)",
+  "source": "Thursday morning: five new Tableau Data Apps items (an interactive D3 explainer, a reading-tracker app, a saved-state technique, a multi-source app test and a Claude + MCP cheatsheet), a take on dashboards turning into apps across Tableau, Snowflake and Fabric, and three standout dashboards in Power BI, Qlik and custom code. No new job openings this run.",
+  "items": [
+    {
+      "author": "Eric Summers, Dec 3, 4h ago",
+      "summary": "D3 now ships inside Tableau Studio and Data Apps packages, and the agent writes it, so you don't need to know D3. He built \"D3 Explorer\", an interactive page that shows real D3 code (canvas, chaining, joins, scales, marks, axes) changing a chart live, so you learn what you're looking at. 16 reactions, 1 comment, 1 repost.",
+      "url": "https://lnkd.in/p/g-_FFHEe",
+      "image": "images/2026-12-03-am/eric-summers-d3.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Esther Schenau, Dec 2, 13h ago",
+      "summary": "A personal reading-tracker Tableau Data App (\"Reading books & keeping score\") built on a challenge from Kyle Massey: a dark, editorial-style design with a wall of book covers. 37 reactions, 6 comments, 3 reposts.",
+      "url": "https://lnkd.in/p/gN2P5dmC",
+      "image": "images/2026-12-03-am/esther-schenau-reading-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "David Nguyen, Dec 2, 14h ago",
+      "summary": "Data App Saved State, Episode 2: the app writes filter, focus and theme choices as JSON into one hidden text parameter so Custom Views can save them, while the data is still queried live under row-level security. A build guide comes in Episode 3. 7 reactions, 2 comments, 1 repost.",
+      "url": "https://lnkd.in/p/g2QBGyJs",
+      "image": "images/2026-12-03-am/david-nguyen-saved-state-ep2.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Paul Morgan (Tableau), Dec 2, 9h ago",
+      "summary": "A client's \"faster insights\" request was met with a Data App built from synthetic data in 6 minutes. He reshares Andy Holt's test that joins two published data sources (Superstore and Acme Retail) in one Data App with a shared month filter ([Andy's original](https://www.linkedin.com/feed/update/urn:li:ugcPost:7534085591597199360/)). 1 reaction (Andy's original about 20 reactions).",
+      "url": "https://lnkd.in/p/g9T2hwKK",
+      "image": "images/2026-12-03-am/paul-morgan-andy-holt-multi-source-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Vishal Shukla, Dec 2, 22h ago",
+      "summary": "A 4-page cheatsheet for building Tableau Data Apps with Claude and the Tableau MCP: setup, MCP tools and workflow, ready-to-use prompts, and a review checklist from prompt to published app on Tableau Cloud. 6 reactions.",
+      "url": "https://lnkd.in/p/gJzPTuke",
+      "image": "images/2026-12-03-am/vishal-shukla-data-apps-cheatsheet.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Karthik Pandy (LinkedIn), Dec 2, 22h ago",
+      "summary": "\"The dashboard is turning into an app\": Snowflake turning a Tableau workbook into an app (preview), Fabric apps going GA with app building in Power BI Desktop (preview), and Tableau Data Apps. Three vendors are heading the same way, toward click-through, writeback apps, and the semantic model still matters. No reactions yet.",
+      "url": "https://lnkd.in/p/gysHNtd4",
+      "image": "images/2026-12-03-am/karthik-pandy-dashboard-to-app.png",
+      "category": "AI for BI and the future of reporting",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Gus Bavia, Dec 3, 6h ago",
+      "summary": "\"The Building Is the Chart\" (Day 12 of 30): an open-source residential-tower collections dashboard where each window is an apartment lit by rent status, built three ways (standalone HTML, a Power BI custom visual and a Fabric app) on the same semantic model. His point: the tool no longer limits the output; governance and the right question do. A GitHub link is in the post. 77 reactions, 7 comments, 2 reposts.",
+      "url": "https://lnkd.in/p/gneyvJsy",
+      "image": "images/2026-12-03-am/gus-bavia-building-is-the-chart.png",
+      "category": "Polished dashboards",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Jandre Killian, Dec 3, 4h ago",
+      "summary": "\"Marula Ridge\": a fully animated game-reserve dashboard in native Qlik Sense (sunset, wildlife, rain in the wet season) where selections drive the KPIs and maps across 4 pages, with no extensions or custom code. It was inspired by Robert Mika's earlier build. 49 reactions, 17 comments, 1 repost.",
+      "url": "https://lnkd.in/p/g7kG9nKE",
+      "image": "images/2026-12-03-am/jandre-killian-marula-ridge-qlik.png",
+      "category": "Polished dashboards",
+      "tags": []
+    },
+    {
+      "author": "Alexander Bogachev, Dec 3, 43m ago",
+      "summary": "A 12-year dream project: an interactive data-art visualization of Monet's London bridge paintings by time of day, released for the 100th anniversary of Monet's death. 27 reactions, 3 comments, 1 repost.",
+      "url": "https://lnkd.in/p/gC9xExZ2",
+      "image": "images/2026-12-03-am/alexander-bogachev-monet-viz.png",
+      "category": "Polished dashboards",
+      "tags": []
+    },
+    {
+      "author": "Job openings",
+      "summary": "No new job openings this run.",
+      "category": "Jobs",
+      "tags": []
+    }
+  ]
+}
