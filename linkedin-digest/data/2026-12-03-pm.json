@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-03-pm",
+  "label": "Dec 3, 2026 (evening)",
+  "title": "LinkedIn Digest — Dec 3, 2026 (PM)",
+  "source": "Thursday evening: a quieter feed. Two new Data Apps builds (a Claude-built e-commerce KPI app and a Gapminder remake), an agent CLI that runs Tableau Server and Cloud admin from Tableau Studio, a Tableau Public revenue analysis, and three remote Director/VP openings.",
+  "items": [
+    {
+      "author": "Vladyslav Horbachenko (2026 Tableau Ambassador), Dec 3, 6h ago",
+      "summary": "Built an e-commerce \"KPI Overview\" dashboard as a Tableau Data App entirely with Claude in about two hours, deployed live as a web page in Tableau, and argues Data Apps open big opportunities for analysts and BI engineers. Clean card-grid KPI layout with sparklines and a filter rail. [App link](https://lnkd.in/d4mRm4Z5). 26 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/gXEzYkDm",
+      "image": "images/2026-12-03-pm/horbachenko.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Adam \"Skillz\" Mico (Product Management Director), Dec 3, 9h ago",
+      "summary": "Rebuilt Hans Rosling's \"200 Countries, 200 Years\" as an interactive data app: 225 years of Gapminder health-and-wealth data for 195 countries, with new ways to explore it, including a guessing game. Polished dark editorial theme; link in his first comment. 7 reactions, 3 comments, 1 repost.",
+      "url": "https://lnkd.in/p/ga8qiQA8",
+      "image": "images/2026-12-03-pm/mico.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Andrew Hill (Tableau), Dec 3, 6h ago",
+      "summary": "His Tableau Studio agent uses TADX, a CLI he built ([tadx.net](https://tadx.net)), to manage Pulse metrics, publish and retrieve content on Tableau Server and Cloud, read lineage and the catalog, and manage users and permissions across 5 Cloud sites and 2 Servers, with per-site read-only or write control. The next release adds the TDS API so the agent can edit and publish data sources, including filling in missing descriptions. 19 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/gzFixdSi",
+      "image": "images/2026-12-03-pm/hill.png",
+      "category": "AI agents for Tableau admin",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Yupu Cao, Dec 3, 5h ago",
+      "summary": "A restaurant revenue analysis on 92 days of anonymized Bay Area sales data, testing how much weekends, weather, holidays and delivery apps move revenue, with a Tableau Public dashboard and SQL write-up. [Tableau Public](https://public.tableau.com/app/profile/yupu.cao/viz/Revenue_Analysis_178348827). Counts not shown.",
+      "url": "https://lnkd.in/p/gz7TafT9",
+      "image": "images/2026-12-03-pm/yupucao.png",
+      "category": "Dashboards worth a look",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Blood Cancer United",
+      "summary": "Vice President AI and Advanced Analytics: Blood Cancer United · Remote, United States · posted about 23h before the scan (Dec 2) · $177K-$225K base · VP · Nonprofit / healthcare. Requirements: data governance per DAMA-DMBOK (quality, MDM, metadata and lineage); data architecture and modeling (lakehouse/warehouse); ETL/ELT, APIs, streaming, CDC; HL7/FHIR/EHR interoperability; SQL and Python; ML frameworks, LLMs, vector databases, prompt engineering, AI evaluation, RAG, agentic AI, MLOps/LLMOps; Responsible AI (NIST AI RMF); BI and visualization (Power BI, Tableau), semantic layers, self-service analytics, executive dashboards; Purview, Collibra or Alation; Salesforce and NetSuite; HIPAA and PCI; budgets, vendors, multi-year platform programs; executive and Board communication. 8+ yrs data management, analytics and AI incl. 7+ yrs leading multidisciplinary teams; hands-on delivery of AI/ML and GenAI to production; bachelor's in CS/DS/IS/Eng (advanced preferred); CDMP, cloud data/AI, CAP/CBIP or IAPP AIGP certs preferred; nonprofit or healthcare preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4497849809/",
+      "image": "images/2026-12-03-pm/blood-cancer-united-vp-ai-advanced-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Ladders",
+      "summary": "Director Global Ops Insights & Intelligence: Ladders (for an unnamed Aerospace & Defense client) · Remote, United States · posted Dec 3 (10h before the scan) · $192K-$288K · Director · Aerospace & Defense. Requirements: own the AI and analytics roadmap with Global Operations; lead and mentor AI and analytics teams; executive communication and influencing CFOs; analytics operating models and the analytics/ML lifecycle; cloud analytics platforms and modern BI tools; data governance and quality standards; hiring and developing analytics talent; enterprise-scale analytics/AI products with measurable value. 10+ yrs analytics, data science, AI/ML or BI; bachelor's in DS/Stats/CS/Business Analytics/Economics (advanced preferred).",
+      "url": "https://www.linkedin.com/jobs/view/4495475757/",
+      "image": "images/2026-12-03-pm/ladders-director-global-ops-insights.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Marriott International",
+      "summary": "Senior Director, Property & Operations Analytics (Eastern or Central Time Zones): Marriott International · Remote option (Bethesda, MD; ET/CT hours) · reposted Dec 3 (2h before the scan) · Remote $146K-$229K; Bethesda $151.1K-$238K, bonus and stock eligible · Sr Director · Hospitality. Requirements: operations analytics across Rooms, F&B, Spa, Engineering, labor and service operations; measurement strategy, pilots and experimentation, causal analysis; KPI frameworks and scorecards; guest-satisfaction measurement (ITR/GuestVoice); agile pod/guild analytics model; executive insight storytelling; leading a senior analytics team. 10+ yrs progressive analytics, strategy or operations with significant leadership; hospitality, lodging operations, quality or asset-focused experience required; bachelor's (Master's/MBA preferred).",
+      "url": "https://www.linkedin.com/jobs/view/4476101700/",
+      "image": "images/2026-12-03-pm/marriott-sr-director-property-ops-analytics.png",
+      "category": "Jobs",
+      "tags": []
+    }
+  ]
+}
