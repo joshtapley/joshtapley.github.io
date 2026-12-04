@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-04-am",
+  "label": "Dec 4, 2026 (morning)",
+  "title": "LinkedIn Digest — Dec 4, 2026 (AM)",
+  "source": "Friday morning: Tableau Data Apps keep spreading through the community: a hands-on Data Apps build with Tableau Agent, a Scotland user group recap of Studio vs. Data Apps governance and Claude as a build partner, and a PDX TUG Studio session on Dec 17. Also: Power BI's Fabric Apps explained under the hood, a \"Goodbye, Power BI\" AI-finance-OS pitch, a JTUG data-art exhibit, and four remote Director/Sr Director openings.",
+  "items": [
+    {
+      "author": "Celia Fryar (Customer Learning & Enablement Leader, 3x Tableau Ambassador), Dec 4, 6h ago",
+      "summary": "\"Tableau's Data Apps are here!!\" A quick look at enabling and building a data app with Tableau Agent using skills, plus a second app built from a \"recipe\" suggested by Kirk Munroe and summarized by Claude. 11 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/gh_ZaeMd",
+      "image": "images/2026-12-04-am/post-celia-fryar-data-apps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tom Fowler (Senior BI Developer, Postcode Lottery Group), Dec 4, 2h ago",
+      "summary": "Recap of the Scotland Tableau User Group he hosted (reshare of Stuart Allan's post). Morag Deans did a live Tableau Studio build and fielded governance and security questions about Data Apps; Tom showed Claude as a Tableau build partner (he keeps control of the build and uses it for critique and sparring); Chris Westlake ran an end-of-year Tableau Public quiz. 3 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/g7gnksYs",
+      "image": "images/2026-12-04-am/post-tom-fowler-scotland-tug.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Karynn Jennings (Visualization Specialist, PDX Tableau User Group Co-Leader), Dec 3, 13h ago",
+      "summary": "PDX TUG on Dec 17, 1:00pm PT: \"Unwrapping Tableau Studio: Tableau Agent, Data Apps, and The Human Behind Them\" with Lisa Hitch (The Information Lab). Event page on usergroups.tableau.com (exact link not captured). 8 reactions, 3 comments.",
+      "url": "https://lnkd.in/p/gsYtqweZ",
+      "image": "images/2026-12-04-am/post-karynn-jennings-pdx-tug.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Eneko Eguiguren (Data Engineer, SALTO WECOSYSTEM), Dec 3, 17h ago",
+      "summary": "Explains Power BI/Fabric Apps (agent-built apps, Power BI's analog to Tableau Data Apps) \"under the hood\": a Fabric App is really four underlying items. Write-up on Inside Microsoft Fabric (article link not captured). 40 reactions, 6 comments.",
+      "url": "https://lnkd.in/p/g9ZsyVew",
+      "image": "images/2026-12-04-am/post-eneko-eguiguren-fabric-app.png",
+      "category": "Power BI's answer: Fabric Apps",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Muhammad Ali (CEO, Consultance.ai), Dec 4, 1h ago",
+      "summary": "\"Goodbye, Power BI.\" Pitches a Claude-built \"Claude Finance OS\" CFO view to replace fragile Power BI refreshes, gated as lead-gen (comment for free access, repost for priority). The visual is a polished dark finance dashboard (revenue bridge, KPIs, metric definitions), but it's an AI-generated mockup, not a live link. 4 reactions, 5 comments.",
+      "url": "https://lnkd.in/p/gjTPhMN8",
+      "image": "images/2026-12-04-am/post-muhammad-ali-claude-finance-os.png",
+      "category": "AI automation and BI replacement",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Hironobu Yamada (Tableau Community Leader, Japan), Dec 4, 5h ago",
+      "summary": "Photo from the Japan Tableau User Group (JTUG) annual gathering's VizSpace data-art exhibition. 14 reactions, 0 comments.",
+      "url": "https://lnkd.in/p/g_TrTRMQ",
+      "image": "images/2026-12-04-am/post-hironobu-yamada-jtug-vizspace.png",
+      "category": "Tableau community",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "REGENXBIO",
+      "summary": "Director, Commercial Data, Advanced Analytics & Forecasting: REGENXBIO · Remote, United States · posted about 9h before the scan (Dec 3) · $196K-$265K · Director · Biotechnology / gene therapy. Requirements: commercial analytics measurement frameworks; patient-based forecasting; data ingestion and integration; dashboards, scorecards and KPI tools in Power BI, Tableau and Excel; commercial AI/ML/GenAI roadmap; advanced SQL; Python, R, SAS or Alteryx; segmentation and targeting models; data governance and lineage; travel up to 25%. 10+ yrs commercial analytics, data science, forecasting or BI in pharma/biotech/healthcare, including at least one US launch.",
+      "url": "https://www.linkedin.com/jobs/view/4498290082/",
+      "image": "images/2026-12-04-am/job-regenxbio-director-commercial-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "MongoDB",
+      "summary": "Senior Director, Product Analytics: MongoDB · Remote, United States · posted about 10h before the scan (Dec 3) · salary not listed (posting shows a $0.01 placeholder) · Sr Director · Software / database platform (SaaS). Requirements: coach and mentor analytics teams; define product success metrics tied to company KPIs; own high-visibility recurring executive reporting; expand the analytics org; automate manual processes and promote AI skills; AI-powered self-service analytics; roadmap ownership; BI/analytics project leadership at scale; data wrangling, statistical models, programming fundamentals; combining disparate data sources; cross-functional collaboration; understanding of the SaaS business. No tools or years of experience named.",
+      "url": "https://www.linkedin.com/jobs/view/4497371521/",
+      "image": "images/2026-12-04-am/job-mongodb-sr-director-product-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Greystar",
+      "summary": "Director, Data Analytics (Director of Decision Intelligence, Property Operations pod): Greystar · Remote (North Carolina, United States) · reposted about 1h before the scan (Dec 4) · salary not shown · Director · Real estate / multifamily property management. Requirements: lead the Property Operations decision-intelligence pod; hire and develop analytics engineers; AI-forward (AI coding assistants as core tooling, Podium AI governance platform); Greystar Performance System (GPS) enterprise reporting; data quality, governance and PII; SQL, Python, data modeling; lakehouse/warehouse, ideally Databricks; BI tooling such as Power BI, Tableau or Qlik; experiment design and causal inference. 8+ yrs analytics, analytics engineering or data science, incl. 3+ leading teams.",
+      "url": "https://www.linkedin.com/jobs/view/4481352374/",
+      "image": "images/2026-12-04-am/job-greystar-director-data-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Farmers Insurance",
+      "summary": "Decision Science Director: Farmers Insurance · Remote, United States (hybrid 3 days for anyone within 50 miles of an office) · reposted about 26 min before the scan (Dec 4) · $155K-$210K base + bonus · Director · Insurance. Requirements: lead decision science and analytics teams and people leaders; advanced analytics, statistical modeling, experimentation and causal inference, forecasting, ML, optimization; visualization and decision-support tools; executive storytelling; model governance and data quality; AI/ML adoption; workforce planning. 10+ yrs analytics, decision science or BI; 5+ yrs people leadership including leading managers.",
+      "url": "https://www.linkedin.com/jobs/view/4490565431/",
+      "image": "images/2026-12-04-am/job-farmers-decision-science.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    }
+  ]
+}
