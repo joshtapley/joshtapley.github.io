@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-04-pm",
+  "label": "Dec 4, 2026 (evening)",
+  "title": "LinkedIn Digest — Dec 4, 2026 (PM)",
+  "source": "Friday evening: LinkedIn was flaky, so it was a lighter scan. Two Tableau Data Apps items (one app on two published sources, and a scrolly Christmas viz), a data-driven gauge extension, AI-built dashboards in Teams and on the GPU, Claude on Power BI models, and four new Director-and-up jobs, three of them in Greater Philadelphia.",
+  "items": [
+    {
+      "author": "Andy Holt (Tableau Ambassador 2026-27), Dec 3",
+      "summary": "Tested whether one Tableau Data App can query two different published data sources on one page, filter both with a shared dimension, and build one viz across them. All four answers were yes, with no blends or relationships, though he notes a multi-fact data source is still best practice. 26 reactions, 6 comments, 1 repost.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534085591597199360/",
+      "image": "images/2026-12-04-pm/holt-data-app-two-sources.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Angela Henderson (Tableau Ambassador, CHI-TUG leader), Dec 4",
+      "summary": "Her first scrollytelling viz: 138 Chicago Christmas mornings (1884-2025) with a Christmas-tree waffle chart and a snow-depth selector. She notes her previous healthcare viz was built with Tableau Data Apps and that Claude helped with the data and calcs (viz link is in her comments). 4 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/guWi2tcg",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tristan Guillevin (Co-founder, LaDataViz; Tableau Visionary), Dec 4",
+      "summary": "Advent calendar Day 4: Gauge Viz Extension sections can now come from your data (put target, low, and high limits on Detail so each region is judged against its own limits), plus a new \"Values as Sizes / Ends at\" format option. 5 reactions.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534628849704173568/",
+      "image": "images/2026-12-04-pm/guillevin-gauge-day4.png",
+      "category": "Tableau techniques",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Andreas Adner (Microsoft MVP, Solution Architect), Dec 4",
+      "summary": "MCP Apps (HTML widgets, public preview) now render inside Microsoft Teams chats. He connected Teams to a custom engine agent and his own MCP server to show a live sales dashboard as generative UI right in the chat (demo video). 227 reactions, 19 comments, 27 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534582060921806850/",
+      "image": "images/2026-12-04-pm/adner-mcp-apps-teams.png",
+      "category": "AI agents and AI-built dashboards",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Daniel Smith (Sr. Solution Architect, Geospatial), Dec 3",
+      "summary": "Built two apps with Claude on NVIDIA's new cuGeo GPU spatial library: a ray-traced autonomous-vehicle field-of-view tool (LiDAR plus building footprints) and a GPU geo-ops UI, using Overture Maps and USGS data, with a deliberate 80s industrial design. 640 reactions, 40 comments, 23 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534041925801385984/",
+      "image": "images/2026-12-04-pm/smith-cugeo-nvidia.png",
+      "category": "AI agents and AI-built dashboards",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Geetha Sagar Bonthu (Data Analyst), Dec 4",
+      "summary": "A step-by-step setup for running Claude Code against Power BI models through Microsoft's powerbi-modeling-mcp server, starting read-only; uses it for naming audits, table and column descriptions, time-intelligence measures, and spotting bad relationships, with a clear list of what data not to connect. 3 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534696131499503617/",
+      "image": "images/2026-12-04-pm/bonthu-claude-powerbi-mcp.png",
+      "category": "AI agents and AI-built dashboards",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Belden Inc.",
+      "summary": "Director, Enterprise Data: Belden Inc. · Remote, US (Carmel, IN) · posted Dec 4 (6h before the scan) · $170K-$200K base · Director · Electronics / industrial networking manufacturing. Requirements: Supervise pipeline development and analytics engineering; define metrics and semantic models; data quality, observability and lineage documentation; partner with senior Digital/IT/AI leaders. Tools: SQL (window functions, tuning), Python or Scala, Databricks, SAP Datasphere/BDC, workflow orchestration, dimensional modeling, ELT/ETL, Git/CI/CD; Delta tables/CDC/Kafka and SAP/ERP data preferred; Tableau and Power BI, Toad. 15+ yrs total, 5+ yrs people leadership in data/analytics engineering, 2+ yrs supporting AI initiatives; bachelor's in CS/engineering/IS or equivalent.",
+      "url": "https://www.linkedin.com/jobs/view/4498548829/",
+      "image": "images/2026-12-04-pm/belden-director-enterprise-data.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "KPMG US",
+      "summary": "Managing Director, Data Intelligence & Analytics: KPMG US · Philadelphia, PA (hybrid) · posted Dec 3 (1 day before the scan) · Not listed on LinkedIn · Managing Director (reports to the Firmwide Data Officer) · Professional services / accounting. Requirements: Own the enterprise reporting and analytics strategy, technology selection, and roadmap; set standards for reporting, visualization, KPI governance, and semantic models; lead an AI-enabled, conversational, and agentic analytics operating model (generative and agentic AI, RAG, knowledge graphs, AI evaluation and observability, responsible AI); build and lead a multidisciplinary D&A org; advise executives. Stack: Power BI, Databricks, Azure Data Services. 15+ yrs progressive leadership incl. 8+ yrs leading large enterprise analytics/AI/BI/data-product orgs; bachelor's required (advanced preferred); consulting, financial services, or regulated-enterprise experience.",
+      "url": "https://www.linkedin.com/jobs/view/4496973840/",
+      "image": "images/2026-12-04-pm/kpmg-md-data-intelligence-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Ascensus",
+      "summary": "Director, Data Solutions: Ascensus · Greater Philadelphia (hybrid) · posted Dec 4 (4h before the scan) · $175K-$225K base (national average) · Director (reports to the SVP Data & Analytics) · Financial services (retirement and savings plans). Requirements: Define target data architecture and pipeline standards (medallion architecture, ETL/ELT, dimensional and semantic modeling, cloud data platforms, lineage and data-quality tooling); build integrated client-interaction, advisor, and book-of-business data sets; automate reporting and data prep; own the data roadmap with the data product owner; data quality, governance, and enterprise definitions; AI/ML readiness (predictive, propensity, GenAI, agentic); regulatory and financial-close reporting cycles; lead data engineers, a data product owner, and BAs. Tools: SQL (optimization, stored procedures), SQL Server, SSIS, SSAS, Power BI semantic models (Microsoft stack strongly preferred), Azure DevOps/Jira, Agile Scrum/Kanban. 10+ yrs in financial-services data engineering, data management, BI, or systems analysis incl. 3+ yrs managing a data or reporting team; retirement/wealth/fintech preferred; bachelor's required.",
+      "url": "https://www.linkedin.com/jobs/view/4498573729/",
+      "image": "images/2026-12-04-pm/ascensus-director-data-solutions.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Globus Medical",
+      "summary": "Head of Data and AI: Globus Medical · King of Prussia, PA (on-site) · posted Dec 3 (23h before the scan) · Not listed · Head of (department head) · Medical devices. Requirements: Hands-on architect of an on-prem lakehouse within 6 months (data engineering, pipelines, streaming/CDC, open table formats); own master data; consolidate and retire overlapping BI tools (semantic layers and BI); run a private AI platform (open-weight LLM hosting and tuning, RAG, agentic workflows, GPU capacity planning); lead data engineering, analytics, MDM, and AI engineering teams in the US and India; GxP/validated systems. SQL, Python. 15+ yrs data and analytics, 5+ yrs leading enterprise data and AI at a >$1B-revenue company; regulated-industry (med device/life sciences) experience; bachelor's or master's in CS, data science, or engineering.",
+      "url": "https://www.linkedin.com/jobs/view/4495730897/",
+      "image": "images/2026-12-04-pm/globus-medical-head-data-ai.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
