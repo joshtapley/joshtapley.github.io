@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-05-pm",
+  "label": "Dec 5, 2026 (evening)",
+  "title": "LinkedIn Digest — Dec 5, 2026 (PM)",
+  "source": "Saturday evening, a quiet feed: two AI-built Power BI dashboards (Claude via MCP, and a Fabric data app), a Tableau Public milestone infographic, and five new remote Director-level analytics jobs. No new Tableau Data Apps posts beyond ones already covered.",
+  "items": [
+    {
+      "author": "Emmanuel Onyekelu (Head of BI and Data at Redivivis), Dec 5",
+      "summary": "Connected Claude to a Power BI model through MCP; it wrote 8 tables and 61 DAX measures and recreated a dark marketing-performance dashboard (CAC vs target, Meta vs Google). His lesson: AI still needs the analyst's domain judgment, so always verify the output. 17 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/gvYqYWvk",
+      "image": "images/2026-12-05-pm/emmanuel-claude-pbi-marketing.png",
+      "category": "AI-built dashboards",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Ahmed Elgayar (Data & BI Engineer | Power BI | MSc Data Science), Dec 5",
+      "summary": "His first Power BI data app: he rebuilt a supply-chain dashboard as an interactive, guided data app in Microsoft Fabric (executive overview, inventory and fulfillment, supplier quality). 26 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/giNitCyz",
+      "image": "images/2026-12-05-pm/ahmed-pbi-data-app-supply-chain.png",
+      "category": "AI-built dashboards",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Zyad Wael (BI & Analytics | Tableau Ambassador & Cairo Tableau User Group Co-Leader), Dec 5",
+      "summary": "A \"My Tableau Journey\" trail-map infographic marking three years and nearly 100 Tableau Public vizzes, built with stats from the Tableau Public API. [Tableau Public](https://lnkd.in/d9RwZYUF). 40 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/gaaT7EVp",
+      "image": "images/2026-12-05-pm/zyad-tableau-journey-viz.png",
+      "category": "Tableau",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Tableau Data Apps search",
+      "summary": "nothing new since the morning digest (latest posts from Andy Holt, Paul Morgan, Esther Schenau, Eric Summers and others were already covered).",
+      "category": "Tableau",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Viral Nation",
+      "summary": "Director, Business Intelligence, Viral Nation · Chicago, IL (Remote) · posted Dec 4 (23h before scan) · Salary: Not listed · Director · Advertising services. Tools/skills: Python, SQL, GCP, BigQuery, Snowflake, Sigma or similar BI; marketing mix modeling, attribution, incrementality, brand/sales lift, forecasting, automated reporting. Requirements: 12+ years research/analytics/measurement; Bachelor's/Master's; build and lead an analytics team; exec communication.",
+      "url": "https://www.linkedin.com/jobs/view/4498816666/",
+      "image": "images/2026-12-05-pm/job-viralnation.png",
+      "category": "Jobs",
+      "tags": [
+        "Data eng"
+      ]
+    },
+    {
+      "author": "CVS Health",
+      "summary": "Lead Director, Data Science & Analytics Products, CVS Health · Austin, TX (Remote) · posted Dec 4 (21h before scan) · Salary: $144,200–$288,400 + bonus/equity · Lead Director · Healthcare / PBM. Tools/skills: Advanced SQL, Databricks, Tableau, Power BI, Python; time-series, regression, ML, anomaly detection, self-service dashboards, OKR reporting. Requirements: 12+ yrs data science; 8+ analytical validation; 6+ leading DS teams of 10+ through managers; 6+ self-service reporting; 5+ advanced SQL; Master's/PhD and PBM/healthcare preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4498838695/",
+      "image": "images/2026-12-05-pm/job-cvs-health.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Avalara",
+      "summary": "Director of Analytics, GTM Operations, Avalara · United States (Remote) · posted Reposted Dec 5 · Salary: $153,300–$306,300 + bonus/equity · Director · SaaS (tax compliance). Tools/skills: SQL, Python/R, Tableau, Looker or Power BI, ML/forecasting, generative AI, modern data stack; SaaS metrics (ARR, NRR, CAC, LTV), KPI frameworks, executive dashboards, self-service analytics. Requirements: 10–15+ yrs sales analytics/DS/BI in high-growth SaaS; build and scale analytics teams; partner with CRO and Finance.",
+      "url": "https://www.linkedin.com/jobs/view/4465811660/",
+      "image": "images/2026-12-05-pm/job-avalara.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "University of Phoenix",
+      "summary": "Senior Director Digital & AI Analytics, University of Phoenix · Phoenix, AZ (Remote) · posted Reposted Dec 5 · Salary: Not listed · Senior Director · Higher education. Tools/skills: Adobe Analytics, Adobe CJA, Google Analytics, BI/data viz tools, SQL, AI/ML/LLM in analytics, SEO/SEM, attribution, experimentation. Requirements: 10 yrs digital/business analytics incl. leading teams; Master's; supervise analysts and partners.",
+      "url": "https://www.linkedin.com/jobs/view/4489834055/",
+      "image": "images/2026-12-05-pm/job-university-of-phoenix.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Syneos Health Commercial Solutions",
+      "summary": "Director, Insights & Analytics, Syneos Health Commercial Solutions · New York, NY (Remote) · posted Reposted Dec 5 · Salary: $140K–$160K base · Director · Healthcare/pharma marketing agency. Tools/skills: HCP and DTC measurement, claims/Rx data, attribution, MMM, incrementality, GA4, dashboarding, responsible AI. Requirements: 8+ yrs media analytics/measurement; Bachelor's; package and price analytics services; agency partnerships.",
+      "url": "https://www.linkedin.com/jobs/view/4490796571/",
+      "image": "images/2026-12-05-pm/job-syneos.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    }
+  ]
+}
