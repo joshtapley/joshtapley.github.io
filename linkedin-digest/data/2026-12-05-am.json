@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-05-am",
+  "label": "Dec 5, 2026 (morning)",
+  "title": "LinkedIn Digest — Dec 5, 2026 (AM)",
+  "source": "Saturday morning: three new Tableau Data Apps posts (a reading-tracker app, saving app state in a hidden parameter, and a D3 explainer for Studio and Data Apps), a Fabric Apps portfolio dashboard, a live 3D open-data map of Norway, AI agents in Fabric Planning, a BI-leadership take on AI, and three new remote Director-and-up analytics jobs.",
+  "items": [
+    {
+      "author": "Esther Schenau (Director, Product Led Growth), Dec 3",
+      "summary": "Built a \"Reading books & keeping score\" reading-tracker app with Tableau Data Apps, which went live this season, after a challenge from Kyle Massey. The post is a screen-recorded walkthrough with a Spotify Wrapped-style feel. 58 reactions, 6 comments, 3 reposts.",
+      "url": "https://lnkd.in/p/gN2P5dmC",
+      "image": "images/2026-12-05-am/esther-schenau-spotify-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "David Nguyen (Data Analytics Leader | 3x Tableau DataDev Ambassador | GCP Cloud Architect), Dec 3",
+      "summary": "Episode 2 of his Data Apps series: a Data App can remember filters and selections by writing JSON into a hidden Tableau parameter saved with Custom Views, with no extra server or database. Row-level security still applies because data is re-queried. 7 reactions, 2 comments, 1 repost.",
+      "url": "https://lnkd.in/p/g2QBGyJs",
+      "image": "images/2026-12-05-am/david-nguyen-parameter-memory.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Eric Summers (I rebuild Tableau dashboards as data apps in 7 days | 2x Tableau Ambassador), Dec 3",
+      "summary": "Built \"D3 Explorer\", an interactive explainer of the D3 pieces (canvas, chaining, data join, scales, marks) inside Tableau Studio and Data Apps packages. His point: agents now write the D3, but it pays to understand what you're looking at. 34 reactions, 2 comments, 2 reposts.",
+      "url": "https://lnkd.in/p/g-_FFHEe",
+      "image": "images/2026-12-05-am/eric-summers-d3-explorer.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also seen in the Tableau Data Apps search (not featured)",
+      "summary": "Paul Morgan (a client got a data app in 6 minutes) and Chris McClellan (Brazil Tableau user group).",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Injae Park (AI Strategy for Power BI & Fabric Apps | Power BI World Championship Finalist | Microsoft MVP), Dec 5",
+      "summary": "A simple portfolio analysis built as a Fabric App: a quadrant scatter where you set the cut-off lines on the fly, plus KPI cards and ranked bar tables. 61 reactions, 2 comments, 1 repost.",
+      "url": "https://lnkd.in/p/ggGcmmVV",
+      "image": "images/2026-12-05-am/injae-park-fabric-apps-portfolio.png",
+      "category": "Polished dashboards",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Thomas Heggelund (Lead AI Engineer at HighSoft | Teaching AI to build charts | I map Norway's open data), Dec 4",
+      "summary": "A live 3D map of every plane, ship, train, ferry and bus in Norway, plus 75 layers of government open data (flood zones, quick clay, weather warnings), each linked to its source. He builds charts with AI. 106 reactions, 9 comments, 5 reposts.",
+      "url": "https://lnkd.in/p/gpwGbByM",
+      "image": "images/2026-12-05-am/thomas-heggelund-norway-3d-map.png",
+      "category": "Polished dashboards",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Erik Johnson (Co-founder, Informed Decision | Microsoft Fabric, Power BI & AI Agents | ex-Slalom Microsoft CoE Lead), Dec 3",
+      "summary": "A 6-minute video on the ROI case for Microsoft Fabric Planning: AI agents spot a raw-material shortfall in a bill of materials and recommend fixes, and Fabric Planning costs out each option. 37 reactions, 1 comment, 2 reposts.",
+      "url": "https://lnkd.in/p/gj59AYhA",
+      "image": "images/2026-12-05-am/erik-johnson-fabric-planning-roi.png",
+      "category": "AI and BI leadership",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Alisha Shah (Head of BI at Red Engine), Dec 3",
+      "summary": "\"If AI can replace your entire BI team, perhaps you've been using your BI team wrong.\" She argues BI should be judged on decisions influenced and revenue unlocked, not dashboards delivered, and that AI should buy analysts time to think. 50 reactions, 5 comments, 2 reposts.",
+      "url": "https://lnkd.in/p/gKAH8Rkk",
+      "image": "images/2026-12-05-am/alisha-shah-ai-replace-bi-team.png",
+      "category": "AI and BI leadership",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Lexia Learning",
+      "summary": "Director, Data Strategy & Analytics, Lexia Learning · Remote (US only) (United States) · Posted 13 hours ago (as of Dec 5 AM) · Salary: Not listed · Director · E-learning",
+      "bullets": [
+        "Experience: 10+ years analytics; 5+ years managing analytics teams",
+        "Skills and tools: Tableau (Tableau Cloud), SQL, Python or R, dbt, Redshift, AWS, Salesforce (familiarity), AI agents / natural-language query / LLM-driven analytics, data governance, data visualization, statistical modeling/ML, go-to-market analytics",
+        "Requirements: Bachelor's in data science/stats/economics/business/CS or related; advanced degree preferred; 10+ yrs analytics/data strategy with proven business impact; 5+ yrs managing/coaching analysts or analytics teams; Strong leadership of high-performing teams; Quantitative skills: data visualization, statistical modeling/ML, GTM analyses (attribution, price sensitivity, account scoring, churn); Proficiency in SQL, Tableau, Python or R; working knowledge of dbt, Redshift, AWS; Experience owning BI platform strategy/governance and vendor/tool management; Expertise in metric definition, data governance, data quality; Experience with AI-enabled analytics (agents, NLQ, LLM) incl. privacy, security, hallucination guardrails; Preferred: Salesforce/customer data platforms, SaaS B2B/B2G; Communication and data storytelling to executives; Also leads data engineering leader; chairs data governance group; reports to VP Strategic Planning & Business Enablement"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4497584934/",
+      "image": "images/2026-12-05-am/job-lexia.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Jazz Pharmaceuticals",
+      "summary": "Senior Director, Analytics and Insights - Oncology (Customer Analytics & Insights), Jazz Pharmaceuticals · Remote (listed Philadelphia, PA) · Posted 3 days ago (as of Dec 5 AM) · Salary: $232,000 - $348,000 (as shown in posting) · Senior Director · Pharmaceuticals / Biotech",
+      "bullets": [
+        "Experience: 12+ years customer analytics/market research/insights (5 in pharma); 6-8 years leading people",
+        "Skills and tools: Customer analytics, market research, segmentation, patient journey analysis, performance reporting, AI/automation/agentic workflows for analytics, Agile/product operating model. No BI tools named.",
+        "Requirements: Bachelor's in business/healthcare/technology or related; MBA preferred; 12+ yrs customer analytics, market research or insights; 5 yrs in pharma; 6-8 yrs leading people/teams; Qualitative and quantitative research, segmentation, patient journey analysis; Synthesize primary research, secondary data, real-world data into insights; Experience with Agile product teams and product operating models; Experience leveraging AI/automation/agentic workflows for analytics and performance reporting; Lead Global Capability Owner for Analytics & Insights + Global Performance Reporting; own budget, vendors; Preferred: capability operating model, rare disease/specialty brands, matrixed onshore/offshore teams; 20-30% travel"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4494866595/",
+      "image": "images/2026-12-05-am/job-jazz.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "CVS Health",
+      "summary": "Lead Director, Business Analytics (Growth Analytics, Retail Health Reporting & Analytics COE), CVS Health · Remote (Woonsocket, RI) · Posted 12 hours ago (as of Dec 5 AM) · Salary: $100,000 - $231,540 (base; plus bonus and equity target) · Director (Lead Director) · Hospitals and Health Care",
+      "bullets": [
+        "Experience: 10-15 years in product, digital, growth, or technology-enabled analytics",
+        "Skills and tools: KPI governance, reporting strategy, dashboards/analytical products, business cases and financial modeling, P&L/unit economics, experimentation, forecasting, scenario analysis, Enterprise Analytics partnership. No specific BI tools named.",
+        "Requirements: 10-15 yrs product/digital/growth/tech-enabled analytics with business impact; Business cases and financial models for products/services/digital capabilities; Translate strategy into demand, revenue, expense, unit economics, margin, P&L; KPI frameworks; measure performance from launch through adoption and scale; Manage analytical portfolios, prioritize competing investments; Lead cross-functional governance, stakeholder partnerships, people, operational planning; Translate findings into recommendations for senior leaders; Working knowledge of data, reporting, analytical-product delivery to define requirements and validate results; Preferred: retail health/healthcare/product/digital analytics; benefit tracking and exec reporting; partnering with Finance/Product/Ops/Enterprise Analytics; tech adoption/patient activation measurement; experimentation/forecasting; data-platform literacy; Education: Bachelor's preferred; MBA or MS Analytics preferred"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498835776/",
+      "image": "images/2026-12-05-am/job-cvs.png",
+      "category": "Jobs",
+      "tags": []
+    }
+  ]
+}
