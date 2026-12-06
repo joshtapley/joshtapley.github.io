@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-06-pm",
+  "label": "Dec 6, 2026 (evening)",
+  "title": "LinkedIn Digest — Dec 6, 2026 (PM)",
+  "source": "Sunday evening: a quiet feed. A first-timer's Tableau Data App (a Dragon Ball Z battle simulator), a 54-agent GitHub Copilot setup for Fabric and Power BI development, and the next two weeks of Tableau user group sessions (including a Data Apps session). One new remote Director job.",
+  "items": [
+    {
+      "author": "Birender E. (Senior Data Analyst, Tableau, SQL, Snowflake), Dec 6",
+      "summary": "After hearing a lot about Tableau Data Apps, he built his first one in a few hours: a Dragon Ball Z battle simulator where you pick two fighters and a stage and the fight plays out from their stats, styled after Dragon Ball FighterZ. 3 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/etWTMuEv",
+      "image": "images/2026-12-06-pm/birender-dbz-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Chris McClellan (Tableau, Alteryx, Snowflake, dbt and Python practitioner), Dec 6",
+      "summary": "A 10-page carousel listing 19 online or hybrid Tableau user group meetings from 19 groups for Dec 7–21, including \"Vibe Coding is the New Self Service for Analytics\" and a Brazil TUG Data Apps session on Dec 8. 8 comments.",
+      "url": "https://lnkd.in/p/eHa6kJm5",
+      "image": "images/2026-12-06-pm/mcclellan-tug-calendar.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Stefano Ciurlia (Data Scientist Manager at Mastercard), Dec 6",
+      "summary": "\"Fabric Agentic Workspace… 5 months later\": his open personal project (v0.9.0 pre-release) organizes 54 GitHub Copilot agents into 8 specialist teams for Microsoft Fabric and Power BI development, with 11 custom skills, 5 MCP integrations, Power BI custom visual development, DEV-to-PROD promotion, and a one-click VS Code setup. 28 reactions, 1 comment, 4 reposts.",
+      "url": "https://lnkd.in/p/eJpcn7q6",
+      "image": "images/2026-12-06-pm/ciurlia-fabric-agentic.png",
+      "category": "AI agents for BI",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tableau Data Apps search",
+      "summary": "besides Birender's app, only items already covered (Yoshitaka Arakawa's blog posts on Data Apps and Studio, Tableau Bites #362, and Carahsoft's Dec 17 Data Apps demo). Adam Mico teased four Data App games, one a day Monday to Thursday at 8:30 AM ET, built in Claude and ChatGPT with the Tableau connector. The Data Apps jobs search found nothing at Director level.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Suja Life",
+      "summary": "Director, Commercial Intelligence & Analytics, Suja Life · United States (Remote) · posted Dec 6 · Salary: $150,000–$175,000 · Director · CPG food and beverage. Skills: commercial analytics and BI leadership; CPG syndicated data (NielsenIQ, SPINS, Circana), loyalty, inventory and store-level data; building and managing dashboards and reporting platforms; external data vendors; data quality and governance; using AI to automate recurring reporting and presentations. Requirements: 8+ years in BI, analytics, data management or commercial analytics; bachelor's degree (advanced preferred); 10–20% travel.",
+      "url": "https://www.linkedin.com/jobs/view/4497790872/",
+      "image": "images/2026-12-06-pm/job-suja-dir-commercial-intel.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    }
+  ]
+}
