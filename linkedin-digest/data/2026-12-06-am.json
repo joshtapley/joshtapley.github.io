@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-06-am",
+  "label": "Dec 6, 2026 (morning)",
+  "title": "LinkedIn Digest — Dec 6, 2026 (AM)",
+  "source": "Sunday morning: the feed is all about Adam Mico's Tableau Public-to-Data-Apps challenge, so this digest is heavy on Tableau Data Apps (a calendar heatmap remake, an Omni-Search pattern, a nurses viz redo, and a Tableau scenario-planning demo). Two new Senior Director jobs.",
+  "items": [
+    {
+      "author": "Külli Esko (Head of Analytics | Tableau Ambassador | 3x VOTD), Dec 6",
+      "summary": "Took up Adam Mico's Tableau Public-to-Data-Apps challenge and rebuilt her calendar widget as a Tableau Data App: a sales calendar heatmap with month chips, KPI tiles, a 'hot streak' callout, and weekday/category/channel breakdowns. [Original viz](http://tiny.cc/48re101). 1 reaction, 1 comment.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535329530782146560/",
+      "image": "images/2026-12-06-am/kulli-esko-data-apps-challenge-calendar.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Eric Summers (I rebuild Tableau dashboards as data apps in 7 days | 2x Tableau Ambassador), Dec 6",
+      "summary": "Shows an 'Omni-Search' box in a Tableau Data App on Nobel Prize data: you type natural phrases like \"paris chemist\" and every result chip can either highlight or filter the view. 2 reactions.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535283259857944577/",
+      "image": "images/2026-12-06-am/eric-summers-omni-search-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Christine Fryar (OR RN and Tableau Public author), Dec 6",
+      "summary": "Her entry in the same Data Apps challenge: she turned her first Tableau Public viz, \"Where did nurses go?\" (each light = 200 nurses), into a Data App and passed the challenge on. [Data App](https://lnkd.in/gttQ74VQ). [Original viz](https://lnkd.in/gUGHwGkd). 5 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535258357461422080/",
+      "image": "images/2026-12-06-am/christine-fryar-where-did-nurses-go.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Matthias Smider (Lead Solution Engineer, BI and Analytics at Tableau, with Esther Schenau), Dec 3",
+      "summary": "'Golden Crumb Foods': a scenario-planning Tableau Data App with an isometric cookie value chain, where a cocoa price shock flows through supply chain, production, logistics, sales, marketing and finance so you can ask 'can we still hit plan?'. 18 reactions.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533938574073708546/",
+      "image": "images/2026-12-06-am/matthias-smider-golden-crumb-foods.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Tableau Data Apps",
+      "summary": "all four posts above are Tableau Data Apps work. Also seen in search (not featured): Yoshitaka Arakawa's Japanese blog posts comparing Data Apps and Studio, Tableau Bites #362, The Information Lab US's 7-part Data Apps blog series (Dec 3), and more promotion of Carahsoft's Dec 17 Data Apps demo.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Honeywell Technologies",
+      "summary": "Senior Director Enterprise Data Strategy & Transformation, Honeywell Technologies · Charlotte, NC (Hybrid; also lists Atlanta, Rosemont IL, Houston) · reposted Dec 5 (20h before scan; first posted 10/20/2026) · Salary: $213,000–$266,000 base · Senior Director · Automation / industrial technology. Skills: enterprise data strategy and multi-year roadmap, data governance and business data ownership, dashboards/KPIs/scorecards, self-service and data literacy, AI/ML and predictive analytics strategy, transformation leadership, executive advisory, investment business cases, change management, team building. Tools: no specific BI tools named (modern cloud data platforms and BI technologies preferred). Requirements: 8+ years progressive leadership in data strategy, business analytics, digital transformation, consulting or BI; enterprise-scale D&A experience; influence senior executives; MBA/master's, consulting background and financial acumen preferred. Reports to VP Transformation.",
+      "url": "https://www.linkedin.com/jobs/view/4482748037/",
+      "image": "images/2026-12-06-am/job-honeywell.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Huron",
+      "summary": "Digital Senior Director, Data & Analytics, Financial Services, Huron · Chicago, IL (Remote) · reposted Dec 6 (4h before scan) · Salary: $215,000–$275,000 base (total comp $268,000–$371,000) · Senior Director · Management consulting. Skills: financial-services data strategy offering, data platform modernization, governance, MDM, AI/ML infrastructure, AML/KYC/fraud/regulatory reporting data, BCBS 239, data lineage, data mesh, P&L ownership or revenue origination, C-suite advisory, full sales-cycle ownership, thought leadership. Tools: Quantexa, SymphonyAI, OFSAA, Salesforce FSC, AWS or Microsoft alliances (preferred); no BI tools named. Requirements: bachelor's (advanced preferred); 10+ years in data & analytics, digital or consulting and/or 10+ years in financial services; weekly travel.",
+      "url": "https://www.linkedin.com/jobs/view/4489333969/",
+      "image": "images/2026-12-06-am/job-huron.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
