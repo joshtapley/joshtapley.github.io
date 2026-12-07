@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-07-am",
+  "label": "Dec 7, 2026 (morning)",
+  "title": "LinkedIn Digest — Dec 7, 2026 (AM)",
+  "source": "Monday morning: Adam Mico kicked off Data App Game Week with a playable \"draw the trend\" game, Neha S. built a split-flap flight-board Data App, and Fabric Apps had a big morning (Omar Arrim's shop-floor concept, Gus Bavia's wind-ops screen). Also: honest agent workflows for Power BI, and the \"just connect Claude to it\" debate. Two new remote jobs.",
+  "items": [
+    {
+      "author": "Adam \"Skillz\" Mico (Product Management Director, Tableau Core Skills, Data & AI Builder), Dec 7",
+      "summary": "Day 1 of \"Data App Game Week\": You Data Draw It: The Velvet Edition. You see a real pop-culture trend, draw how you think it ends, and get scored against a straight-line \"Forecaster\" over 40 rounds, aiming for an \"EGOT\". It's free with no sign-in, and a new game comes each day through Thursday at 8:30 AM ET. Built with Claude and ChatGPT using the Tableau connector. [Play](https://claude.ai/artifact/8rFPhijrxhvdszBABVc3DJ). 2 comments.",
+      "url": "https://lnkd.in/p/e63xubQ5",
+      "image": "images/2026-12-07-am/mico-data-app-game1-velvet.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Neha S. (Salesforce Certified Tableau Consultant, Tableau Next & D360), Dec 7",
+      "summary": "Her second Tableau Data App, for Makeover Monday Week 49: \"Grounded & Delayed\", four days of global flight disruptions (Nov 11–14, FlightAware). It's styled as an airport split-flap departures board, with a six-scene story, deep-dive charts and a light/dark toggle. 2 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/e2XMTB-B",
+      "image": "images/2026-12-07-am/neha-flights-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Omar Arrim (Lead Data & AI Engineer, Founder of ChartCraft.io), Dec 7",
+      "summary": "A concept video of a shop-floor operations app built with Fabric Apps on top of a Power BI semantic model. It's drawn in code with fictional data, and he argues that web apps on semantic models will change what BI teams build. 694 reactions, 44 comments, 34 reposts.",
+      "url": "https://lnkd.in/p/e2gmxHBa",
+      "image": "images/2026-12-07-am/arrim-shop-floor-fabric-app.png",
+      "category": "Fabric Apps and dashboards",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Gus Bavia (2026 Power BI World Champion, Head of Data Visualisation), Dec 7",
+      "summary": "Day 13 of \"30 Packs in 30 Days\": \"Westerly\", a wind-operations screen answering \"which hours this week are calm enough to send a crew up a turbine?\" It's a Fabric App built with AI agents, with one playhead driving every card and a semantic layer defining the metrics. 93 reactions, 3 comments, 3 reposts.",
+      "url": "https://lnkd.in/p/e8FGvTXK",
+      "image": "images/2026-12-07-am/bavia-westerly-fabric-app.png",
+      "category": "Fabric Apps and dashboards",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Marcin Galazka (AI Power BI Development for Data teams), Dec 7",
+      "summary": "\"My AI agent said done. Power BI said 3 queries failed.\" He gives four tips for keeping agent-built Power BI changes honest, so the agent checks refresh results rather than ending with \"Refresh the report.\" 25 reactions, 13 comments, 1 repost.",
+      "url": "https://lnkd.in/p/eNDEW2fs",
+      "image": "images/2026-12-07-am/galazka-agent-done-tips.png",
+      "category": "AI and BI practice",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Ilya Vladimirskiy (Fractional Head of Data), Dec 7",
+      "summary": "\"Can't we just connect Claude to it?\" A meme-led post on why data teams still need ETL, modeling and governance even when stakeholders expect an LLM to query raw sources directly. 20 reactions, 13 comments, 1 repost.",
+      "url": "https://lnkd.in/p/eeg7ZtAE",
+      "image": "images/2026-12-07-am/vladimirskiy-connect-claude.png",
+      "category": "AI and BI practice",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Tableau Data Apps search",
+      "summary": "the past-24-hour content search found only Neha S. (new) plus Birender E. and Külli Esko (both already covered). Adam Mico's game week runs Monday to Thursday. The \"Tableau Data Apps\" jobs search found no Data Apps roles.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Rise Growth Partners",
+      "summary": "Vice President, Data Platform & Analytics, Rise Growth Partners · United States (Remote) · posted Dec 6 (14h before scan) · Salary: $150,000–$185,000 + bonus · VP · Financial Services (PE-backed RIA partner platform, 11–50 employees). Player-coach owning the data platform (Snowflake, dbt, Fivetran, Sigma), governed metrics (AUM, flows, revenue, EBITDA) and board reporting; directs outside data-engineering partners through SOWs; product owner of internal analytics tools. Requirements: 7+ years in data, analytics engineering or BI, including 2+ leading a data platform, analytics team or analytics product; hands-on Snowflake, dbt, SQL; working Python; Sigma or comparable BI; wealth-management data fluency (portfolio accounting, custodian, CRM); data governance in an SEC-regulated setting; bachelor's in a quantitative field. Preferred: SnowPro or dbt certification. Strongly preferred: LLM, agentic, semantic-layer or MCP experience and daily AI tool use.",
+      "url": "https://www.linkedin.com/jobs/view/4499200332/",
+      "image": "images/2026-12-07-am/job-rise-vp-data-platform-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Ladders",
+      "summary": "Director Client Analytics and Insights, Ladders (for a telecom and hardware client) · United States (Remote) · posted Dec 7 (1h before scan) · Salary: $125,500–$175,000 · Director · Technology, Information and Internet. Market-intelligence and client-facing analytics director leading junior analysts. Requirements: 7–10+ years in business or data analysis, market research or consulting; 3+ years in telecom (wireless, broadband, cable or devices); 3+ years leading teams; Excel, SQL, R and generative AI tools; client and stakeholder management; strong business writing and presentation. Plus: B2B SaaS and consulting experience. No BI tools named.",
+      "url": "https://www.linkedin.com/jobs/view/4496449710/",
+      "image": "images/2026-12-07-am/job-ladders-director-client-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    }
+  ]
+}
