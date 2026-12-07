@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07-pm",
+  "label": "Dec 7, 2026 (evening)",
+  "title": "LinkedIn Digest — Dec 7, 2026 (PM)",
+  "source": "Monday evening: Tableau Data Apps kept rolling, with Brian Moore turning an old orbit viz into an app in under an hour and Angela Henderson rebuilding her Bond trivia viz as a \"Bond museum\" for Adam Mico's challenge. Adam also shipped six new Codex Skills to the Tableau Exchange, and Nick Akincilar rebuilt Tableau Public workbooks as Snowflake serverless apps. One new remote job.",
+  "items": [
+    {
+      "author": "Brian Moore (Data Visualization & Analytics Practice Manager at Cleartelligence, Tableau Visionary & Public Ambassador, Boston TUG co-lead), Dec 7",
+      "summary": "He turned a viz he built a few years ago, \"The Dance of the Cosmos\", into a Tableau Data App in under an hour. You pick two planets and watch the orbit pattern unfold, with speed, orbit and color controls; he says it does everything he wished the original could. [Data App](https://lnkd.in/dQu4y75u). [Original viz](https://lnkd.in/dZ55cEyF). 24 reactions, 6 comments.",
+      "url": "https://lnkd.in/p/eG-EMPRv",
+      "image": "images/2026-12-07-pm/brian-moore-data-app-cosmos.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Angela Henderson (Tableau Ambassador, CHI-Tableau User Group leader), Dec 7",
+      "summary": "She took Adam Mico's challenge and rebuilt one of her first Tableau vizzes, a James Bond trivia viz, as a scroll-tour \"Bond museum\" Data App using the Tableau MCP with Claude. Her VizCritique score went from 6.0 to 8.7. 12 reactions, 7 comments.",
+      "url": "https://lnkd.in/p/eZ5uMXPW",
+      "image": "images/2026-12-07-pm/angela-henderson-bond-museum-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Adam \"Skillz\" Mico (Product Management Director, Tableau Core Skills), Dec 7",
+      "summary": "Six new Codex Skills are live on the Tableau Exchange (13 in total): Governance Scanner, TableauQuest, Scribe (documents dashboards and data dictionaries), Calc Engine, Hyper Synthetic Forge and Testing Matrix. [Tableau Exchange](https://lnkd.in/g9_uszZv). 16 reactions, 1 repost.",
+      "url": "https://lnkd.in/p/eMEgFmwS",
+      "image": "images/2026-12-07-pm/adam-mico-codex-skills-tableau-exchange.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Nick Akincilar (Principal Solutions Architect, AI & Data Builder & Strategist), Dec 7",
+      "summary": "He downloaded three random Tableau Public workbooks and had Snowflake's Cortex Code rebuild them as Snowflake Serverless (React) apps in about 15 minutes. He puts the compute at about $1,984 a year, against about $42K for 100 Tableau Enterprise viewer licenses, and pitches it as a cheaper alternative to legacy BI. [Snowflake docs](https://lnkd.in/g2WmikCk). 192 reactions, 14 comments, 27 reposts.",
+      "url": "https://lnkd.in/p/er72_R_Z",
+      "image": "images/2026-12-07-pm/nick-akincilar-snowflake-serverless-apps.png",
+      "category": "AI and the future of BI",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tableau Data Apps search",
+      "summary": "the latest-posts search found Brian Moore and Angela Henderson (both featured), plus Andie Tran's Fabric App Q&A comparing it with Tableau Data Apps, Streamlit and Databricks Apps (no permalink captured), and Nikki Buttram's Dec 17 Tableau Studio / Data Apps webinar for government ([register](https://ow.ly/mTCi30t0No9)). Birender E.'s Dragon Ball Z app was already covered. Adam Mico's Day 2 game hadn't appeared in the feed by scan time.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "ExploreK12",
+      "summary": "Director, Data & Analytics, ExploreK12 · United States (Remote) · posted Dec 7 (3h before scan) · Salary: not listed · Director · Education technology (K-12 adaptive learning). A working director leading data and analytics (a Sr Manager, a PM/BA and data engineers) under the VP of Engineering; about 40% hands-on building dbt models, and owns the warehouse, reporting, governance and responsible AI use. Requirements: 8+ years in data and analytics, including 4+ managing engineers who build warehouse data models; expert SQL and dimensional (layered) warehouse design; hands-on production dbt; Snowflake (roles, permissions, performance, cost); GitHub pull-request review; data governance (access policies, PII tagging, lineage, catalog and glossary, quality monitoring); AI-assisted development tools in production; student-data privacy (FERPA, COPPA); product mindset; people leadership and executive communication. Preferred: regulated-domain or student-privacy experience; adaptive-learning or learning-analytics modeling; Python, Tableau, Airflow; Salesforce and Revenue Cloud data; Snowflake Cortex Analyst or GenAI self-service analytics.",
+      "url": "https://www.linkedin.com/jobs/view/4498615856/",
+      "image": "images/2026-12-07-pm/job-exploreK12-director-data-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Also seen, not featured",
+      "summary": "Cityblock Health Director, Analytics (remote, reposted; logged Oct 25) and Transamerica Director, Investment Data & Intelligence (Philadelphia hybrid; logged Dec 1). The Philadelphia past-24-hour searches found nothing new at Director level, and the \"Tableau Data Apps\" jobs search found no Data Apps roles.",
+      "category": "Jobs",
+      "tags": [
+        "Tableau"
+      ]
+    }
+  ]
+}
