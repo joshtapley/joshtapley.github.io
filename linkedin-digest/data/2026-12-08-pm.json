@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-08-pm",
+  "label": "Dec 8, 2026 (evening)",
+  "title": "LinkedIn Digest — Dec 8, 2026 (PM)",
+  "source": "Tuesday evening: Tableau's partner ecosystem was the story. Adam Mico shipped Partner Skill No. 2 (Infotopics extensions in Tableau Studio), Klaus Schulte's Apps for Tableau skill was approved on the Exchange with extensions in Data Apps teased for tomorrow, and Lior Ebel announced Tableau Knowledge. Matt Meier rebuilt his COVID viz as a Data App, and Michael McCusker's Advent Calendar app spotlighted the Philly TUG. Five new remote Director-plus jobs.",
+  "categoryNotes": {
+    "Jobs": "All five are remote and Director level or above."
+  },
+  "items": [
+    {
+      "author": "Adam \"Skillz\" Mico (Product Management Director, Tableau Core Skills), Dec 8",
+      "summary": "Partner Skill No. 2 for Tableau Studio is out. Infotopics' Apps for Tableau extensions can now be placed from the Exchange and tuned in plain language (for example, \"show sales vs last year as bars\"). He notes the skill saves before making changes and discloses that it calls a partner server. Permalink not captured. 30 reactions, 7 comments, 5 reposts.",
+      "image": "images/2026-12-08-pm/adam-mico-partner-skill-no-2.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Klaus Schulte (Tableau Visionary (HoF), Apps for Tableau), Dec 8",
+      "summary": "The Infotopics Apps for Tableau skill for Tableau Agent is now approved on the Tableau Exchange, with the Studio skills panel shown. Companion posts from Infotopics and Tableau say extension skills work in Tableau Desktop 2026.3+ with Tableau Agent, and Merlijn Buit teased that extensions inside Data Apps will be announced tomorrow (Dec 9). [Profile](https://www.linkedin.com/in/klaus-schulte-006891169/) (permalink not captured). 16 reactions, 1 comment, 4 reposts.",
+      "url": "https://www.linkedin.com/in/klaus-schulte-006891169/",
+      "image": "images/2026-12-08-pm/klaus-schulte-infotopics-skill-tableau-exchange.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Lior Ebel (Principal Architect (VP), Salesforce, Tableau Semantics), Dec 8",
+      "summary": "He announced the first version of Tableau Knowledge, Tableau's permission-aware knowledge graph and context layer used by Tableau Agent and Studio, quoting Tara Morton's video with PM Geraldine Zanolli. Tableau's own page followed with a post on teaching Tableau Agent business logic through workbook preferences plus Tableau Knowledge. [Profile](https://www.linkedin.com/in/liorebel/) (permalink not captured). 2 reactions (posted 41m before the scan).",
+      "url": "https://www.linkedin.com/in/liorebel/",
+      "image": "images/2026-12-08-pm/lior-ebel-tableau-knowledge.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Matt Meier (Tableau Ambassador, Dir. Investment Data Operations & Visualization at Omnicom), Dec 8",
+      "summary": "For the Tableau Public to Data Apps Challenge from Neha S. and Külli Esko, he rebuilt his 2020 COVID-19 Tableau Public viz as a Tableau Data App, using AI skills files to enforce his viz standards. The before/after carousel is a clean example of a dated dashboard turned into a modern app. [Link in post](https://lnkd.in/gTPUt5Bh). [Profile](https://www.linkedin.com/in/meier2k8/) (permalink not captured). 5 reactions.",
+      "url": "https://www.linkedin.com/in/meier2k8/",
+      "image": "images/2026-12-08-pm/matt-meier-covid-viz-to-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Lee Roquet (AI Transformation), Dec 8, resharing Michael McCusker (Sr. Tableau Tech Lead, DaVita, Tableau Ambassador)",
+      "summary": "Day 7 of Michael's DataFam Advent Calendar, built as an interactive Tableau Data App, features the Philadelphia Tableau User Group (Sumit Rathore, Ajay Vishnu Addala and Ryan Goodman) as Vizzie's TUG of the Year. Lee's take: Data Apps let people build creatively while keeping security and governance intact. Counts not shown.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535889910076055553/",
+      "image": "images/2026-12-08-pm/lee-roquet-mccusker-advent-calendar-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Lagos Tableau User Group (company page), Dec 8",
+      "summary": "A 7-page explainer, \"What is Tableau Studio, and do you need to switch?\" Short answer: no. Studio is an agentic workspace built on Tableau Desktop; you turn the Studio experience on in the latest Desktop. Permalink not captured. 2 reactions, 1 repost.",
+      "image": "images/2026-12-08-pm/lagos-tug-what-is-tableau-studio.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tableau Data Apps search",
+      "summary": "Tara Caligiuri's invite to a Dec 17 \"Tableau Studio & Data Apps Live Demo Day: Holiday Edition\" webinar ([register](https://lnkd.in/evwjNmaS)), separate from the Dec 17 government session. Vladyslav Horbachenko, Raul Miyazaki/Nik Dutra, Paula Muñoz, The Information Lab, Brian Moore, Angela Henderson, Neha S. and Birender E. were already covered.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Anthony Whitaker (AI Transformation & Innovation Partner, Founder & CEO of Outsized Outcomes), Dec 7",
+      "summary": "\"I set up Claude to run the back office in the background.\" Eight single-job agents (reporter, vendor nudger, status collector, SOP keeper, inbox sorter, scheduler, contract watcher, meeting closer) read from ERP, Gmail, Slack and Notion, and nothing goes out until a human approves. His \"comment ENGINE\" lead magnet drew 321 comments, a sign of demand for productized AI ops. 66 reactions, 321 comments, 1 repost.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535991845114376192/",
+      "image": "images/2026-12-08-pm/anthony-whitaker-claude-back-office.png",
+      "category": "AI agents and automation",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Also seen",
+      "summary": "Michał Jezik on Fabric Apps installing as a mobile app with camera, vibration and write-back (96 reactions); Michael Greenshtein on a Power BI semantic-model authoring skill for AI; Anthony Genovese on Databricks reading Power BI semantic models (GA) with lineage; Will Jobs's earliest-sunset map (955 reactions); Milan Janosov mapping transit in 100+ cities from GTFS (383 reactions); Yan Holtz's Christmas gift-search seasonality chart (352 reactions); Eric Lamphere's open-source \"wickd\" dbt desktop app; Jim Dehner's Tableau Studio blog series part 2; Mark Bradbourne's \"Hot Ones: Agentic Analytics\" webinar on Dec 9; and Revathi Sankar on query folding.",
+      "category": "AI agents and automation",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Greenway Health",
+      "summary": "Director, Enterprise Enablement, Greenway Health · Tampa, FL (Remote) · reposted Dec 8 (3h before scan) · Salary: not listed · Director · Healthcare IT. Leads three teams: business applications (Salesforce, Dynamics), BI and enterprise reporting, and a new AI Enablement team for agentic workflows. Owns enterprise data strategy, governance and quality, rationalizing reporting tools, self-service analytics and data literacy, budget and vendors, ROI tracking and AI governance. Tools: Salesforce, Microsoft Dynamics, Snowflake, Azure data services, OpenAI APIs, LangChain, RPA; Power BI and Tableau nice-to-have. Requirements: 10+ years in technology, enterprise apps, data and analytics, digital transformation, automation or AI, including 5+ years leading teams; bachelor's in IT, CS, IS, Business or Data (master's or certifications preferred).",
+      "url": "https://www.linkedin.com/jobs/view/4435123348/",
+      "image": "images/2026-12-08-pm/job-greenway-director-enterprise-enablement.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Premier Inc.",
+      "summary": "Director, Advisory Services Analytics Delivery and Data Engineering, Premier Inc. · United States (Remote) · reposted Dec 8 (4h before scan) · Salary: $141K–$234K · Director · Healthcare performance-improvement consulting. Leads healthcare advisory analytics delivery: analytics QA, KPIs, data ingestion and pipelines; revenue-cycle, health-system finance, operations and decision-support analytics; cross-functional team leadership and presentations. Tools: Databricks (preferred), data pipelines. Requirements: 7+ years; bachelor's required, master's preferred; travel listed both as up to 10% and as 81–100%.",
+      "url": "https://www.linkedin.com/jobs/view/4483761234/",
+      "image": "images/2026-12-08-pm/job-premier-director-advisory-analytics-delivery.png",
+      "category": "Jobs",
+      "tags": [
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Jobgether",
+      "summary": "Senior Director, Client Data Solutions, Jobgether (for a partner company in talent-acquisition tech) · United States (Remote) · posted Dec 8 (6h before scan) · Salary: not listed · Senior Director · HR / talent-acquisition tech. Leads data engineering, integration engineering and client reporting teams; client-facing data products, dashboards and a semantic layer; data governance and quality; AI/ML data partnering; program, vendor and budget management. Tools: AWS, Azure, Airflow, Docker, Python/Pandas, Snowflake, PostgreSQL, Redis, DynamoDB, APIs, Smartsheet, Lucidchart. Requirements: 8+ years in data engineering, platforms or integration; 5+ years leading technical teams, including managing managers; bachelor's in CS, IS or Data Science strongly preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4496842684/",
+      "image": "images/2026-12-08-pm/job-jobgether-sr-director-client-data-solutions.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Qventus, Inc.",
+      "summary": "Senior Director, Performance Insights, Qventus, Inc. · San Francisco, CA (Remote) · posted Dec 8 (7h before scan) · Salary: not captured · Senior Director · Healthcare AI software. Value engineering for hospital executives: ROI models and business cases, value-realization frameworks, executive reporting to hospital leaders, healthcare operations. Tools: Excel financial modeling, SQL, BI tools (bonus). Requirements: 10+ years in healthcare consulting, value engineering, analytics or operational transformation.",
+      "url": "https://www.linkedin.com/jobs/view/4499880869/",
+      "image": "images/2026-12-08-pm/job-qventus-sr-director-performance-insights.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Evolent",
+      "summary": "Director, Operational Reporting & Analytics, Evolent · United States (Remote) · posted Dec 8 (4h before scan) · Salary: $140K–$145K base · Director · Healthcare / managed-care services. Utilization-management turnaround-time, SLA and staff-productivity reporting; leadership and mentoring; Agile/Scrum/Kanban; stakeholder management. Tools: SQL, Power BI, Tableau, R, Python, AI-assisted coding and data prep. Requirements: 8+ years in healthcare analytics with 1+ year in leadership; bachelor's required, master's preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4497455987/",
+      "image": "images/2026-12-08-pm/job-evolent-director-operational-reporting.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also seen, not featured",
+      "summary": "CrossCountry Consulting Director, Data Strategy, Enterprise Reporting & Implementation (remote, reposted; finance-data consulting that requires private-equity experience); a second Lucid Group posting of the Director, Commercial Analytics & Measurement role covered this morning; Bentley Systems Director, People Analytics & Governance (Exton, PA; logged Nov 17); and off-target roles at Kaseya, Talently, Data Axle, CVS, UCB, New York Life, Freshworks, Publicis and UMMS. The \"Tableau Data Apps\" jobs search found only junior roles.",
+      "category": "Jobs",
+      "tags": []
+    }
+  ]
+}
