@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-08-am",
+  "label": "Dec 8, 2026 (morning)",
+  "title": "LinkedIn Digest — Dec 8, 2026 (AM)",
+  "source": "Tuesday morning: a quieter feed. On Tableau Data Apps, The Information Lab launched Lorna Brown's \"Prompting like an Analyst\" series, rebuilding her Iron Viz as a Data App, and the Brazil TUG hosts the first Portuguese-language Data Apps / Tableau Studio session tonight. John Robert's real-time 3D \"New York Live\" city was the standout visual. Five new Director jobs, led by a remote Novartis modernization role.",
+  "items": [
+    {
+      "author": "The Information Lab (company page), Dec 8",
+      "summary": "Head coach Lorna Brown's five-part series \"Prompting like an Analyst\" rebuilds her 2017 Iron Viz, \"Friends: A Story Through the Transcripts\", as a Tableau Data App with an AI assistant. The series is about the prompts themselves: lead with the questions your audience will ask, not chart types, and why analyst skills still matter. [Part 1](https://lnkd.in/ekbretH4). Counts not shown yet (posted about 2h before the scan).",
+      "url": "https://lnkd.in/p/eC-h98DY",
+      "image": "images/2026-12-08-am/information-lab-lorna-brown-prompting-like-an-analyst.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Raul Miyazaki (RVP & GM, Tableau Latam), Dec 8, resharing Nik Dutra (4x Tableau Ambassador)",
+      "summary": "Tonight at 19:00 BRT (5 PM ET), the Brazil Tableau User Group hosts the first Portuguese-language session on Tableau Data Apps and Tableau Studio. Nik demos AERIZ, a fictional drone company, using Tableau Studio, Salesforce, Claude, MCP and Slack. The angle is \"Better Together\": data governance and access control on top of LLM-built analytic web apps. 2 reactions.",
+      "url": "https://lnkd.in/p/edcntxif",
+      "image": "images/2026-12-08-am/raul-miyazaki-nik-dutra-brazil-tug-data-apps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "John Robert (Lead AI & Data Engineer), Dec 7",
+      "summary": "\"New York Live\" is a real-time 3D model of the city built from about 150 open data sources, including USGS LiDAR, live transit, weather and tides, with 48 hours of playback. It's built on TypeScript, three.js/WebGL and Node with SQLite. It's a good example of an AI-era \"living dashboard\" that goes beyond a standard BI canvas. 124 reactions, 18 comments, 8 reposts.",
+      "url": "https://lnkd.in/p/e8dHjZij",
+      "image": "images/2026-12-08-am/john-robert-new-york-live-realtime-city.png",
+      "category": "Dashboards and data viz",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Tableau Data Apps search",
+      "summary": "the latest-posts search also turned up more Data Apps events: ComuniDatos on Dec 10 with Tableau Studio, Knowledge and Data Apps demos ([Paula Muñoz post](https://lnkd.in/p/esPRJiXh)); the AI + Tableau User Group on Dec 8, with Tim Ngwena building a Data App with Claude ([Joy Victor post](https://lnkd.in/p/gngwEptF)); and PDX TUG on Dec 17. Yoshitaka Arakawa published two Japanese blog posts on the value of Data Apps and Studio ([post](https://lnkd.in/p/enN3t8MZ)), and Celia Fryar built a Data App with Tableau Agent skills. Vladyslav Horbachenko's Claude-built KPI Data App was already covered on Dec 3.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also seen",
+      "summary": "Jan Meskens on self-service BI arriving as AI agents asking for API keys; Sebastien Goiffon (Wiiisdom) on preparing analytics governance for AI agents; Igor Garlowski on BI vendor partner programs and vendor-neutral boutiques ([post](https://lnkd.in/p/e7m-6dsY)); Warren Dean noting that standalone Power BI Copilot turns off Dec 18; Valerie Junk's Fabric app that picks the best dive site; Jasmin Simader's 3-30-300 dashboard principle; and Sweety Antoni David's 3D report inside Power BI (428 reactions).",
+      "category": "Dashboards and data viz",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Novartis ACC",
+      "summary": "Director, Intelligence Modernization & Productivity, Novartis ACC · United States (Remote, no relocation) · posted Dec 8 (48m before scan) · Salary: $185.5K–$344.5K plus cash incentive and possible equity · Director · Pharmaceuticals / biotech. Leads the enterprise analytics modernization strategy and roadmap, including governance, prioritization and backlog, operating-model transformation, AI-enabled workflows and change management. Partners with the AI & Platform Products team but doesn't own the platforms. Requirements: 8+ years in analytics, transformation, process improvement or automation; bachelor's required, advanced degree preferred; pharma or life-sciences experience preferred; travel at the manager's discretion.",
+      "url": "https://www.linkedin.com/jobs/view/4497431864/",
+      "image": "images/2026-12-08-am/job-novartis-director-intelligence-modernization.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Lucid Group",
+      "summary": "Director, Commercial Analytics & Measurement, Lucid Group · Philadelphia, PA (Remote) · posted Dec 8 (8h before scan) · Salary: not listed · Director · Marketing services (healthcare communications agency). A client-facing director who builds dashboards and omnichannel measurement plans for pharma brands. Requirements: hands-on client and enterprise dashboard building in Power BI, Tableau, Looker or similar; data modeling, calculated metrics, dashboard design and SQL; publishing, access, refresh and performance decisions with client BI teams; delivery across multiple engagements. Preferred: pharma/biotech agency experience; launch measurement, attribution, incrementality and ROI; Funnel, Marketo Engage, Crossix, Axtria; hands-on Power BI (Service, DAX, Power Query); cloud data platforms, APIs and pipelines. Years of experience not stated.",
+      "url": "https://www.linkedin.com/jobs/view/4496855493/",
+      "image": "images/2026-12-08-am/job-lucid-director-commercial-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau"
+      ]
+    },
+    {
+      "author": "SCA Health",
+      "summary": "Strategic Analytics Director, SCA Health (Optum) · United States (Remote) · posted Dec 7 (15h before scan) · Salary: $135K–$150K · Director · Healthcare (ambulatory surgery centers). Requirements: claims analytics; ASC and hospital billing; CPT, ICD and Rev codes; RBRVS and Medicare fee schedules; managed-care contract terms; facility acquisition models; dashboards; advanced Excel; strong T-SQL (required); Tableau (preferred); team management (required); 8+ years in healthcare analytics; bachelor's required, master's preferred; 10% travel.",
+      "url": "https://www.linkedin.com/jobs/view/4499442229/",
+      "image": "images/2026-12-08-am/job-scahealth-strategic-analytics-director.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Pfizer",
+      "summary": "Director, Pfizer Patient Services (PPS) Patient Solution Insights & Analytics, Pfizer · Pennsylvania, US (Hybrid: NY HQ 2–3 days a week, no relocation package) · posted Dec 7 (14h before scan); apply by Dec 11 · Salary: $162.9K–$271.5K base, plus 20% bonus target and long-term incentive · Director · Pharmaceuticals. Leads insights and KPIs for patient-services programs (copay, hub, specialty pharmacy) using prescribing, payer, formulary, rebate, Symphony claims and copay-claims data. Requirements: Python, R and SQL; Excel and PowerPoint; insight methods; data governance; vendor and budget management; bachelor's plus 8+ years (or master's plus 7, or PhD plus 5); 8+ years in biopharma, analytics or consulting; 3+ years hands-on SQL, Python, R or SAS; leadership experience.",
+      "url": "https://www.linkedin.com/jobs/view/4499441866/",
+      "image": "images/2026-12-08-am/job-pfizer-director-patient-solution-insights.png",
+      "category": "Jobs",
+      "tags": [
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Johnson & Johnson Innovative Medicine",
+      "summary": "Director, Observational Health Data Analytics, Johnson & Johnson Innovative Medicine · Horsham, PA (Hybrid; also Cambridge, MA and Raritan, NJ) · posted Dec 7 (11h before scan) · Salary: not captured · Director · Pharmaceuticals / real-world evidence. Real-world-evidence analytics on claims and EHR data: epidemiology, data standards, phenotype development, AI/ML research workflows and open-source tools; leads a matrix team, vendors or direct reports. Requirements: 10+ years of R or SQL programming; 4+ years on large healthcare datasets; 4+ years in healthcare; graduate degree strongly preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4499466269/",
+      "image": "images/2026-12-08-am/job-jnj-director-ohda.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Also seen",
+      "summary": "two more Novartis ACC director roles (Field Intelligence and Patient Intelligence Strategy & Governance), Strive Solutions Market Access & Tender Analytics Director (Bridgeport, PA) and Carmichael Lynch Media Analytics Director (Philadelphia).",
+      "category": "Jobs",
+      "tags": []
+    }
+  ]
+}
