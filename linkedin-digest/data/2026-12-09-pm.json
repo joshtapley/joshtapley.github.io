@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-09-pm",
+  "label": "Dec 9, 2026 (evening)",
+  "title": "LinkedIn digest — Wed Dec 9, 2026 (PM)",
+  "source": "Wednesday evening: Tableau Data Apps news came out of Tableau Uncharted London. Jenny Lu built her first Data App with Tableau Agent, Saul Gerald shared his takeaways, Salesforce announced a hands-on Data Apps workshop in NYC on Dec 16, and Modux posted a first-steps guide now that Data Apps are generally available. Pierre-Arnaud Klaskala asked who supports citizen-built apps once they go live. Adam Mico flagged nine new Claude skills for Tableau on Tableau Exchange. Eric Sabaté Muga's Barcelona Mobility Pulse concept was the standout dashboard. Six new Director-and-up jobs, led by TPx's remote Director, Sales Reporting & BI.",
+  "categoryNotes": {
+    "Jobs": "Remote roles first, then one hybrid role."
+  },
+  "items": [
+    {
+      "author": "Jenny Lu (Resource Business Support Manager, British Airways), Dec 9",
+      "summary": "A recap of Tableau Uncharted London 2026. She built her first Data App with Tableau Agent from music-chart data in minutes (Spotify-style), and joined roundtables on vibe coding, trusted semantic models and governance. 10 reactions.",
+      "url": "https://lnkd.in/p/e5eDJVui",
+      "image": "images/2026-12-09-pm/jenny-lu-uncharted-london-first-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Saul Gerald (Gaming, Media & Sports Analytics, Salesforce), Dec 9",
+      "summary": "His Tableau Uncharted takeaways: Knowledge Graph gives AI the business context, Tableau Studio speeds up building, and agentic analytics plus Data Apps put governed answers in front of users. 6 reactions.",
+      "url": "https://lnkd.in/p/eGzz2Paf",
+      "image": "images/2026-12-09-pm/saul-gerald-uncharted-london-takeaways.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Jerod Magazine (Analytics Account Executive, Salesforce), Dec 9",
+      "summary": "A free hands-on Tableau Data Apps workshop on Wed Dec 16, 8:45–11:30 AM at Salesforce Tower in NYC. Attendees build a Data App in Tableau Studio or through Tableau MCP and publish it to a governed catalog; 30 spots. Maggie Ryan posted the same event. [Registration](https://lnkd.in/gZ8gJRdW). No reactions yet.",
+      "url": "https://lnkd.in/p/em3zUKnn",
+      "image": "images/2026-12-09-pm/jerod-magazine-nyc-data-apps-workshop.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Jorge Otero Camargo, resharing Modux, Dec 9",
+      "summary": "Diego Martínez's Modux blog on first steps now that Data Apps are generally available in Tableau Cloud: enable Packages, describe the app to Tableau Agent or to an external agent over MCP, then share it with permissions and row-level security. Jorge's advice: check the numbers against a trusted dashboard before showing executives. [Modux blog](https://lnkd.in/eE6H5ch7). 1 reaction.",
+      "url": "https://lnkd.in/p/eRhwbK6E",
+      "image": "images/2026-12-09-pm/jorge-otero-modux-data-apps-ga-first-steps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Pierre-Arnaud Klaskala (Global Data & AI Transformation Leader), Dec 9",
+      "summary": "\"I built an app in an afternoon.\" Who supports it on Monday? Citizen-built apps risk repeating the dashboard sprawl of the self-service era, with higher stakes. He recommends teaching risk and ownership, approved platforms, funding a prototype-to-production path, and retiring apps. 12 reactions, 1 comment, 1 repost.",
+      "url": "https://lnkd.in/p/erQbJFYq",
+      "image": "images/2026-12-09-pm/pierre-arnaud-klaskala-citizen-apps-support.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also on Data Apps (not featured)",
+      "summary": "Carahsoft's Dec 17 government demo of Tableau Studio and Data Apps; Deimos Engineering's Italian Tableau Studio webinar; Matt Meier's TidyTuesday batch. Search was also full of posts on the Salesforce + Google Cloud \"Geminiforce\" launch (Tableau inside Gemini), which isn't Data Apps-specific.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Adam \"Skillz\" Mico (Product Management Director, Tableau), Dec 9",
+      "summary": "Tableau published nine Claude skills on Tableau Exchange that run on Tableau MCP: Calc Engine, Content Compass, Insights Service (Pulse), Pulse Blueprint, Scribe, Governance Scanner, Hyper Synthetic Forge, MCP Skill Grader and Skill Creator. None of them publish or change content. This is a separate launch from his Dec 7 post on the six Codex skills. 76 reactions, 11 comments, 6 reposts.",
+      "url": "https://lnkd.in/p/eqcM_Yfs",
+      "image": "images/2026-12-09-pm/adam-mico-9-tableau-skills-for-claude.png",
+      "category": "Techniques and ideas",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Salome Grasland (Recruitment & Talent Partnerships Lead, The Information Lab US; Tableau Ambassador), Dec 9",
+      "summary": "Three analysts, three different net-revenue answers. Her blog covers moving business logic upstream into Databricks Metric Views so each KPI is defined once and reused across tools. [Blog](https://lnkd.in/ejh7swX8). 5 reactions, 1 comment, 1 repost.",
+      "url": "https://lnkd.in/p/emJvrnS7",
+      "image": "images/2026-12-09-pm/salome-grasland-databricks-metric-views-kpi.png",
+      "category": "Techniques and ideas",
+      "tags": [
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Eric Sabaté Muga (Power BI & Microsoft Fabric, Capgemini), Dec 9",
+      "summary": "\"Barcelona Mobility Pulse,\" a portfolio concept for a Fabric App built on a Power BI semantic model. It's a 3D live city control room with Overview, Operations and Analytics views and a what-if panel, built with dummy data. He notes that Databricks metric views, Snowflake semantic views, dbt, Cube or Looker could feed apps the same way. No direct dashboard link. 31 reactions, 1 comment, 1 repost.",
+      "url": "https://lnkd.in/p/eMsie6r7",
+      "image": "images/2026-12-09-pm/eric-sabate-barcelona-mobility-pulse-fabric-app.png",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Marcin Galazka (AI Power BI development for data teams), Dec 9",
+      "summary": "How he's rolling AI agents out across 450 Power BI reports with Claude Code, PBIP and Git. The agent checks its own work before a human sees it: it confirms the file opens, compares Power BI Desktop screenshots against visual standards, and has a second agent review the change. After logging 70 problems as rules, each report went from two weeks to two days. He offers the setup to teams. 88 reactions, 12 comments, 3 reposts.",
+      "url": "https://lnkd.in/p/ezukAwhv",
+      "image": "images/2026-12-09-pm/marcin-galazka-power-bi-ai-agent-setup.png",
+      "category": "AI agents and the business of BI",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also seen",
+      "summary": "Ryan Dolley asking \"What even is a BI tool anymore?\"; John Cook on percentage change as \"the biggest liar in any deck\"; Justin Davis on BI migrations scoped like an iceberg; Maxim Anatsko on a local Qwen model writing DAX near frontier-model level (DAXBench); Christopher Wagner on Power BI Premium and the OneLake Catalog; Dawn Harrington's 12 Days of Tableau Day 9 (templates); Francois Ajenstat's Golden Analytics becoming a Databricks Connected Partner.",
+      "category": "AI agents and the business of BI",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "TPx",
+      "summary": "Director, Sales Reporting & Business Intelligence (Remote), TPx · United States (Remote) · posted 4 hours ago (Dec 9, 2026) · Salary not listed · Director, has direct reports · IT Services and IT Consulting (managed IT/MSP), 1001-5000 employees. Own end-to-end sales reporting: dashboards, KPIs, executive reporting; Standardize/govern sales metrics (pipeline, conversion, win/loss, churn); Scalable BI strategy aligned to revenue goals; Integrate CRM/PSA/ERP/marketing/finance data; governance and validation; AI/ML for forecasting, anomaly detection, churn, recommendations; automate reporting; Lead forecasting, territory/capacity planning; Build and lead reporting/BI team; exec storytelling. Tools: Salesforce CRM, PSA tools, Power BI, Tableau, Looker, ERP, marketing automation, data warehouse/ETL, cloud analytics platforms, AI/ML predictive analytics. Requirements: 8+ yrs sales analytics/BI/RevOps/finance; 5+ yrs leadership or senior IC; MSP/SaaS recurring-revenue preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4498315021/",
+      "image": "images/2026-12-09-pm/job-tpx-director-sales-reporting-bi.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Horizon3.ai",
+      "summary": "Senior Director, Data Platform & Analytics, Horizon3.ai · United States (Remote) · posted 6 hours ago (Dec 9, 2026) · Salary: $315,000 - $355,000 base + stock options · Senior Director, second-line leader · Cybersecurity software (NodeZero), remote SaaS. Lead Data Engineering + Product Analytics through managers; pod model; Corporate data & AI strategy, semantic layer, certified metrics; Signal-to-action GTM program (expansion, NDR, churn risk); Enterprise data governance, residency, AI governance; Guardrails for AI agents (MCP, human-in-the-loop); Production GenAI/ML use cases, MLOps/LLMOps; Budget, vendors, roadmap; prepare for CIO role. Tools: Databricks (lakehouse, ML, MLflow), SQL, Python, dbt, orchestration frameworks, AWS Redshift/Glue, AWS Bedrock, Salesforce, Gong, Workato/Hightouch (reverse ETL), MCP/agent tooling, CI/CD. Requirements: 10+ yrs data engineering/architecture/enterprise data platforms incl. leading managers and multi-team orgs.",
+      "url": "https://www.linkedin.com/jobs/view/4499371551/",
+      "image": "images/2026-12-09-pm/job-horizon3-sr-director-data-platform-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "AMSURG",
+      "summary": "Senior Director, Enterprise Data Platforms & AI, AMSURG · United States (Remote First) · posted ~9 minutes ago (Dec 9, 2026) · Salary not listed · Senior Director; reports to CIO, IT Leadership Team · Healthcare (ambulatory surgery centers, 250+ centers). Enterprise data strategy, roadmap, target-state architecture; Platform modernization, governance, integration; Partner with VP Analytics on stewardship; Architecture governance and standards; Portfolio planning, team leadership, compliance (HIPAA/PHI). Tools: Cloud data platforms, data integration/warehousing, HL7/FHIR/APIs, AI capabilities. Requirements: 10+ yrs leadership in data architecture/engineering/platforms; 7+ yrs leading managers; healthcare preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4500472534/",
+      "image": "images/2026-12-09-pm/job-amsurg-sr-director-enterprise-data-platforms-ai.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Palmetto",
+      "summary": "Director, Data & AI, Palmetto · Charlotte, NC (Remote, US) · reposted 2 hours ago (Dec 9, 2026) · Salary not listed · Director; reports to VP Engineering · Consumer home energy / clean energy fintech. Lead Data Platform, Analytics, Data Science, ML teams; Shared metric layer, reporting/dashboards standards; Ship ML models to production; experimentation, causal inference, forecasting; Data quality, lineage, cost, stewardship; Manage managers; roadmap and prioritization forum. Tools: Data warehouse/pipelines, data contracts, metric layer, ML platform/MLOps, GenAI/LLM (nice to have). Requirements: 10+ yrs data engineering/analytics/DS/ML; 4+ yrs managing people incl. 2+ managing managers.",
+      "url": "https://www.linkedin.com/jobs/view/4492203356/",
+      "image": "images/2026-12-09-pm/job-palmetto-director-data-ai.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Suja Life",
+      "summary": "Director, Commercial Intelligence & Analytics, Suja Life · United States (Remote) · posted 2 hours ago (Dec 9, 2026) · Salary: $150,000 - $175,000 · Director · Consumer packaged goods (beverages). Standardize reporting: KPIs, dashboards, scorecards, cadences; Self-service analytics; automate recurring reporting; Integrate syndicated, loyalty, inventory, store-level data; Manage syndicated data vendors; Data quality, governance, validation; Partner with AI lead on AI-enabled reporting/insight workflows and BI/AI roadmap. Tools: NielsenIQ, SPINS, Circana, loyalty/consumer data, PowerPoint, modern BI/data visualization, cloud data platforms, AI tools. Requirements: 8+ yrs BI/analytics/commercial analytics; CPG syndicated data experience.",
+      "url": "https://www.linkedin.com/jobs/view/4500450689/",
+      "image": "images/2026-12-09-pm/job-suja-life-director-commercial-intelligence-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Citizens",
+      "summary": "Head of Enterprise Semantic Analytics & Data Consumption, Citizens · Johnston, RI (Hybrid, 4 days in office) · posted 6 hours ago (Dec 9, 2026) · Salary: $216,000 - $282,000 + bonus · Head level · Banking / financial services. Build enterprise semantic layer operating model; metric certification lifecycle; Governed metrics for reporting, self-service, AI; Lead NLQ/conversational analytics on certified semantic models; Strategic oversight of BI platforms (Power BI expansion, Tableau, Alteryx, WebFOCUS); Vendor/partner management; Semantic Layer Steering Committee. Tools: AtScale, Power BI, Tableau, Alteryx, WebFOCUS, NLQ / agentic AI. Requirements: Senior leadership in enterprise analytics/BI/semantic modeling (no explicit years).",
+      "url": "https://www.linkedin.com/jobs/view/4500403558/",
+      "image": "images/2026-12-09-pm/job-citizens-head-enterprise-semantic-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI"
+      ]
+    }
+  ]
+}
