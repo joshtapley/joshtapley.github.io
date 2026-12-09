@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-09-am",
+  "label": "Dec 9, 2026 (morning)",
+  "title": "LinkedIn Digest — Dec 9, 2026 (AM)",
+  "source": "Wednesday morning: Tableau Data Apps talk shifted to the plumbing. Eric Summers mapped Tableau's 26 developer APIs and how agents now stack on top of them, Nik Dutra made the case for Data Apps over generic AI-built HTML, and Kevin Howard posted a practical checklist for connecting Tableau Cloud to Claude safely. Pankaj Namekar's Dubai real-estate Power BI report was the standout dashboard. The Infotopics announcement about extensions inside Data Apps, teased for today, hadn't appeared yet. Five new Director-level jobs, led by a remote Fresenius Medical Care data, analytics and AI role.",
+  "categoryNotes": {
+    "Jobs": "Four remote roles and one on-site role."
+  },
+  "items": [
+    {
+      "author": "Eric Summers (2x Tableau Ambassador; rebuilds Tableau dashboards as data apps), Dec 9",
+      "summary": "A timeline of Tableau's 26 developer APIs, 2013 to 2026. New APIs stopped multiplying after 2024. Instead, agents now stack on top: Tableau MCP, Data Apps with the External Client API, and MCP driving Tableau Studio. His point: you don't need to learn all 26, just which one your agent needs. 6 reactions, 2 comments.",
+      "url": "https://lnkd.in/p/ecpyj8kx",
+      "image": "images/2026-12-09-am/eric-summers-26-tableau-apis.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Nik Dutra (4x Tableau Ambassador, Data Product \"Sense Maker\"), Dec 9",
+      "summary": "Data Apps vs generic HTML. Rather than rebuilding architecture for every AI-built app, Data Apps let you build with Claude Code, Codex or Tableau Studio on top of data that is already governed (row-level security, certified sources). A clear comparison graphic. 11 reactions.",
+      "url": "https://lnkd.in/p/eSNQiNaF",
+      "image": "images/2026-12-09-am/nik-dutra-dataapps-vs-html.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Kevin Howard, MBA (Senior BI Developer, Health Delegates), Dec 8",
+      "summary": "A checklist for connecting Tableau Cloud to Claude so business users can trust the answers. Start with one certified data source with business-friendly field names; enforce permissions and read-only guardrails; then run a 40-question test set with known answers three times before rollout. \"The connection is the easy part.\" Counts not shown.",
+      "url": "https://lnkd.in/p/e_ikATC7",
+      "image": "images/2026-12-09-am/kevin-howard-tableau-claude-trust.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also on Data Apps (not featured)",
+      "summary": "Xavier Oliel shared Tableau's blog on Data Apps \"from prompt to trusted agentic analytics\"; Tableau Bites #363 covered Data Apps errors and Excel export; Cristian Gavazzeni (Snowflake) showed Tableau data sources turned into Snowflake semantic views; Dataplus posted a Tableau Agent/Studio/Data Apps event recap; Deimos Engineering (Dec 16, Italian) and Kara Danışmanlık (Dec 24, Turkish) announced Tableau Studio webinars; Merlijn Buit posted SuperTables in-cell sparklines. No post yet on the extensions-inside-Data-Apps announcement teased for today.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Andy Kriebel (Tableau Visionary Hall of Fame, Next-Level Tableau), Dec 9",
+      "summary": "How to build a radial bubble chart in Tableau in 6 calculations and 8 steps, with a YouTube walkthrough and a Tableau Public download. He warns that it's hard to read, so use it with care. 2 reactions (posted 25m before the scan).",
+      "url": "https://lnkd.in/p/e-RaevGJ",
+      "image": "images/2026-12-09-am/andy-kriebel-radial-bubble-chart.png",
+      "category": "Techniques and ideas",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Andrew Fox with Daniel Davis (SAP Business AI Platform), Dec 9",
+      "summary": "The final part of their \"Dashboard Design: Science & Standards, Not Random Charts & Art\" series: five short videos covering a visualization quiz, an ugly-dashboard makeover and IBCS standards, shown in SAP Analytics Cloud. [SAP blog](https://community.sap.com/t5/technology-blog-posts-by-sap/dashboard-design-science-amp-standards-not-random-charts-amp-art-part-three/ba-p/14100496). 2 reactions.",
+      "url": "https://lnkd.in/p/euRzjsV2",
+      "image": "images/2026-12-09-am/andrew-fox-daniel-davis-dashboard-design.png",
+      "category": "Techniques and ideas",
+      "tags": []
+    },
+    {
+      "author": "Nick Valiotti (Fractional CDO, founder of Valiotti Data), Dec 9",
+      "summary": "Hiring a second analyst doesn't fix a slow data team. In one client, 38 of 47 requests over two weeks were versions of the same 12 questions; extra headcount relieves the queue for a quarter, then it fills again. The fix is to answer the repeat questions once. 8 reactions, 1 comment.",
+      "url": "https://lnkd.in/p/eRYZnxFg",
+      "image": "images/2026-12-09-am/nick-valiotti-slow-data-team.png",
+      "category": "Techniques and ideas",
+      "tags": []
+    },
+    {
+      "author": "Pankaj Namekar (BI consultant, Power BI and Microsoft Fabric), Dec 9",
+      "summary": "\"Sandline Estates,\" an 8-page Dubai real-estate and property-management report in Power BI. The hero image, coastline map and asset gallery are SVGs drawn in DAX; KPI cards drive navigation; pages cover an NOI waterfall, arrears, facilities SLAs and a market pulse. Built as a PBIP project with a YouTube walkthrough. [Access link](https://lnkd.in/dgbAD7DH). 4 reactions.",
+      "url": "https://lnkd.in/p/eSb3nPZD",
+      "image": "images/2026-12-09-am/pankaj-namekar-dubai-real-estate-powerbi.png",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Cindi Howson (host of The Data & AI Chief podcast, ex-Gartner), Dec 9",
+      "summary": "A podcast episode with analyst John Santaferraro on token costs, which she calls an overlooked factor when buying conversational or agentic BI, plus an \"Is BI dead?\" debate. Counts not shown.",
+      "url": "https://lnkd.in/p/eRWb6h9F",
+      "image": "images/2026-12-09-am/cindi-howson-token-costs-podcast.png",
+      "category": "AI agents and the business of BI",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Also seen",
+      "summary": "Valerie Madojemu on one Tableau parameter concept with many uses (33 reactions); Craig Bloodworth on a local LLM building an HR app in a day; Igor Rozenberg citing Gartner that 70% of companies will abandon vendor-built agentic AI by 2028; Tristan Guillevin's Advent Day 9 (AI field suggestions); Andy Cotgreave's Chart Chat on robot HUDs in films; Timothy Osborn on Unicode arrows in Power BI measures.",
+      "category": "AI agents and the business of BI",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Fresenius Medical Care",
+      "summary": "Director, Care Delivery Data, Analytics, AI & Value, Fresenius Medical Care · Waltham, MA (Remote, per the posting) · posted Dec 9 (6h before scan) · Salary: $165.5K–$275.8K · Director · Healthcare (kidney care). Chairs the Data, Analytics & Value Board; owns enterprise data strategy and stewardship across clinical care, revenue cycle and operations; target-state EHR/revenue-cycle data architecture; enterprise reporting strategy with certified metrics and semantic standards; report certification and legacy report rationalization; governed self-service; EHR AI strategy and AI governance (validation, explainability, bias, drift); value-realization framework and executive dashboards; budgets, vendors and SOWs. Tools: Epic Cogito (Clarity, Caboodle, Radar, Reporting Workbench, SlicerDicer, Healthy Planet, Signal, Cosmos), enterprise data & AI platform, HL7/FHIR, claims and lab data. Requirements: 10+ years in healthcare IT, enterprise data, analytics, reporting or governance; 5+ years leading managers; large EHR implementation experience strongly preferred; bachelor's required, master's preferred; Cogito certification preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4500245208/",
+      "image": "images/2026-12-09-am/job-fresenius-director-care-delivery-data-analytics-ai.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Voyageur Group",
+      "summary": "Head of Technology & Data, Voyageur Group · Minneapolis, MN (Remote, US-wide; Minneapolis preferred) · posted Dec 8 (22h before scan) · Salary: $150K–$180K · Head of, reports to COO · Retail strategy / commerce agency. Owns the technology and data strategy and roadmap; acts as product head for the client reporting suite and dashboards; hands-on builds of dashboards, pipelines, web tools and automations (player-coach, about 60% hands-on); QA of client dashboards; data glossary, certified datasets, data governance and AI-use policy; directs AI developers and contractors; release standards, code review, vendors, security and access reviews. Tools: BigQuery, Snowflake, Supabase, dbt, Saras Analytics, Python, SQL, Claude/Claude Cowork, ChatGPT, Gemini, GitHub; Looker Studio, Pacvue and SmartScout nice to have. Requirements: 8+ years building software or data systems, 3+ leading engineering or data teams; retail/e-commerce data experience.",
+      "url": "https://www.linkedin.com/jobs/view/4496822705/",
+      "image": "images/2026-12-09-am/job-voyageur-group-head-of-technology-data.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "iFIT",
+      "summary": "Director, Digital Analytics, Experimentation, & Automation, iFIT · Chicago, IL (Remote) · posted Dec 9 (about 20m before scan) · Salary: $150K+ DOE · Director · Connected fitness / DTC e-commerce. Owns DTC reporting, KPI definitions and dashboards (LTV, subscription attach); full P&L forecast reconciled to finance; experimentation/CRO program; funnel and customer-journey diagnostics; builds AI agents and automations for reporting, monitoring and anomaly detection; executive variance summaries; manages one direct report. Tools: AI agents/LLM workflows, web analytics; FullStory and Rockerbox preferred. Requirements: 8+ years in analytics, 5+ in e-commerce/DTC/subscription; people management.",
+      "url": "https://www.linkedin.com/jobs/view/4499342878/",
+      "image": "images/2026-12-09-am/job-ifit-director-digital-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Early Warning",
+      "summary": "FPA, Director of Reporting, Early Warning (Zelle, Paze) · United States (Remote; company runs a hybrid model) · posted Dec 8 (13h before scan) · Salary: $154K–$193K (Phoenix/Chicago/DC); $186K–$232K (NY/SF) · Director · Financial services / payments. Builds the enterprise product-profitability framework and unit costing; model design and recurring management reporting; product profitability in budget and rolling forecast; performance benchmarking vs budget; Management Committee reporting; corporate finance (DCF, IRR, NPV) and US GAAP. Tools: Excel (expert); Adaptive Insights, Planview, Apptio, ServiceNow, Tableau, Workday, MS Dynamics a plus. Requirements: 10+ years in FP&A, operations science or finance.",
+      "url": "https://www.linkedin.com/jobs/view/4500085332/",
+      "image": "images/2026-12-09-am/job-early-warning-fpa-director-of-reporting.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "AstraZeneca",
+      "summary": "Director, Brand Analytics, CVRM, AstraZeneca · Wilmington, DE (On-site, 3+ days a week) · posted Dec 8 (21h before scan) · Salary: not listed · Director (no direct reports) · Pharmaceuticals. Executive insight narratives; pre-launch KPI frameworks and post-launch reporting; patient-journey and cohort analytics; HCP segmentation and ML targeting; syndicated data procurement; GenAI adoption (automated insights, natural-language querying); centralized repositories and self-service; experimentation and ROI; mentors onsite/offshore team and manages contractors and the secondary-data budget. Tools: Python, R, SQL, Hadoop/Cloudera (Impala, Hive, Spark), Databricks, Tableau, MicroStrategy, Power BI, QlikView, D3.js, IQVIA/Optum/IntegriChain data. Requirements: 5+ years in advanced analytics/statistics; 2+ years Python/R/SQL/big data; 2+ years pharma/healthcare analytics.",
+      "url": "https://www.linkedin.com/jobs/view/4499003685/",
+      "image": "images/2026-12-09-am/job-astrazeneca-director-brand-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Also seen, not featured",
+      "summary": "Talently VP of Risk and Analytics (remote, $225K–$275K, staffing-firm post requiring credit-risk expertise); roles below Director at GPRS and TalentHop.",
+      "category": "Jobs",
+      "tags": []
+    }
+  ]
+}
