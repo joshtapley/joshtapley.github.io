@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-10-am",
+  "label": "Dec 10, 2026 (morning)",
+  "title": "LinkedIn digest — Thu Dec 10, 2026 (AM)",
+  "source": "Thursday morning: Tableau Uncharted London is still echoing. Andy Holt shared a governed \"recipe\" workflow for building Data Apps with Claude, Eric Summers mapped all 66 Tableau Exchange skills to the MCP servers they use, and Tobiloba Babajide built a flight-cancellation data app with Claude Code. Sarah Bartlett, Andy Kriebel and Priya Padham posted Uncharted takeaways, and BigxData explained Tableau Studio in a short video. Nathan Rain made the case for a business glossary before AI, and Elena Drakulevska's Power BI card-trend gallery was the dashboard standout. Four new Director-and-up jobs, remote roles first.",
+  "categoryNotes": {
+    "Jobs": "Remote roles first, then one hybrid role."
+  },
+  "items": [
+    {
+      "author": "Andy Holt (Tableau Ambassador 2026-27), Dec 10",
+      "summary": "A repeatable, governed \"recipe\" workflow for building Tableau Data Apps with Claude. Recipe templates, a component library, a house design system and project material feed an interview skill that writes one spec file; Claude then builds, tests and publishes the app, and fixes flow back into the recipe. Diagram included. 7 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536705720684191744/",
+      "image": "images/2026-12-10-am/andy-holt-data-app-recipe-workflow.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Eric Summers (2x Tableau Ambassador), Dec 10",
+      "summary": "Following his Tableau API map, he mapped all 66 skills now on Tableau Exchange (48 for Tableau Studio, 9 for Claude, 9 for Codex) to the MCP server each one runs through: Tableau MCP for Studio and the External Client API, or Tableau MCP over REST, VizQL Data Service, Metadata API and Pulse. \"APIs at the base. MCP in the middle. Skills on top.\" 4 reactions.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536703637188673537/",
+      "image": "images/2026-12-10-am/eric-summers-tableau-skills-map.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tobiloba Babajide (Data Analyst, 2x Tableau Ambassador), Dec 10",
+      "summary": "\"The Great Grounding,\" a Makeover Monday data app on FlightAware flight cancellations, built with Claude Code. Routes are modeled through an origin-destination matrix and animated, with a day filter, light/dark themes and portrait/landscape layouts. Video demo. [App link](https://lnkd.in/ezURPEzZ). 2 reactions.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536763730223812608/",
+      "image": "images/2026-12-10-am/tobiloba-babajide-great-grounding-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Sarah Bartlett (Head of Data, user group leader), Dec 10",
+      "summary": "Her Tableau Uncharted London takeaways. Studio and Data Apps are \"the most exciting features we've had in years,\" and she sees a big opportunity in Tableau Skills to speed up development and improve quality. Includes a photo of Tableau's skills slide (Calc Translator, Viz Planner, Publish Readiness, VizCritique Pro, Dashboard Walkthrough). 25 reactions, 9 comments, 1 repost.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536712859599294465/",
+      "image": "images/2026-12-10-am/sarah-bartlett-uncharted-london-takeaways.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Andy Kriebel (Tableau Visionary Hall of Fame), Dec 10",
+      "summary": "After two days at Uncharted, his newsletter argues that \"Tableau developers are becoming product builders\" now that Studio and Data Apps are here. [Newsletter](http://nlt.kit.com). 11 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536774778465161216/",
+      "image": "images/2026-12-10-am/andy-kriebel-uncharted-developers-product-builders.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Priya Padham (Senior Data Adoption & Insights Lead, Virgin Media O2; 4x Tableau Visionary), Dec 10",
+      "summary": "She sat on the Uncharted London panel \"Off the Map: Navigating the Agentic Era as a Data Practitioner.\" Event photos. 27 reactions, 5 comments, 2 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536743683950563330/",
+      "image": "images/2026-12-10-am/priya-padham-uncharted-agentic-era-panel.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Seungil Kang, resharing BigxData (Tableau Ambassador and Certified Instructor), Dec 10",
+      "summary": "A 4-minute video on Tableau Studio in Desktop 2026.3: where it lives, its four components and Claude engine, and three things a human still has to check. [Video](https://youtu.be/3X0Thvz2Raw). 1 reaction.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536758197278269440/",
+      "image": "images/2026-12-10-am/seungil-kang-bigxdata-tableau-studio-video.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also on Data Apps (not featured)",
+      "summary": "BigxData's own Korean post on the Tableau Knowledge → Studio → Data Apps trust flow; Emma Stuart on Lorna Brown's Uncharted session about building Data Apps outside demo environments; Bikky Kumar Pandey's overview of nine Tableau Next features. Most other Data Apps search results from the last day were already covered on Dec 8–9.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Nathan Rain (Metadata, Data & AI Governance), Dec 10",
+      "summary": "The story of a BI team whose real data catalog was one person. His point: AI turns undocumented tribal knowledge into a brick wall, so a business glossary has to come before AI. 4 reactions.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536440723466825728/",
+      "image": "images/2026-12-10-am/nathan-rain-human-data-catalog-glossary.png",
+      "category": "Techniques and ideas",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Elena Drakulevska (Product @ Microsoft Power BI), Dec 10",
+      "summary": "A \"#ShowMeYourTrend\" community gallery of 10 creators' Power BI card visuals with charts inside: shape maps, bar, column and line trends, and even a concert seating plan. (Power BI-centric.) 35 reactions, 1 comment, 1 repost.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536565568103952384/",
+      "image": "images/2026-12-10-am/elena-drakulevska-show-me-your-trend-gallery.png",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Also seen",
+      "summary": "Matt Mike's Power BI learning roadmap for 2027 with an AI layer (Power BI Modeling MCP, PBIP + Git); Nick Valiotti on leading with the number before the caveats; Leon Gordon's Fabric metadata-sync benchmarks; Geoffrey Smolders on signed discovery before Claude builds in Salesforce; Noé A.'s new Tableau tips site (thetableaurepo.com); Dawn Harrington's 12 Days of Tableau Day 10.",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Insmed",
+      "summary": "Director Medical Insights & Analytics, Insmed (posted via BioSpace) · Remote (Bridgewater, NJ listing) · posted 8 hours ago (Dec 10, 2026) · Salary: $185,000 - $252,500 · Director · Biopharma (rare disease). Medical Affairs analytics strategy; data use and governance compliance; insight and sentiment analysis; metrics vs targets; user stories with IT; launch-prep analytics; real-time automated dashboards. Tools: Smartsheet, Qlik, SQL, Python, Excel. Requirements: BS+12 / MS+8 / PhD+5 yrs data & analytics; 5+ yrs biopharma analytics. Applications accepted for 5 days from posting.",
+      "url": "https://www.linkedin.com/jobs/view/4500658319/",
+      "image": "images/2026-12-10-am/job-insmed-director-medical-insights-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Insmed",
+      "summary": "Director, Commercial Data Innovation & AI Strategy, Insmed (posted via BioSpace) · Remote (Bridgewater, NJ listing) · posted 7 hours ago (Dec 10, 2026) · Salary: $177,000 - $242,000 · Director, reports to Sr Director, Data Strategy & Innovation · Biopharma (rare disease). Commercial data innovation and AI strategy with a multi-year roadmap; advisor to commercial leadership; use-case identification with Insights & Analytics; business cases and KPIs; pilots and proof-of-value; adoption and value realization; responsible AI. Tools/data: pharma commercial data (HCP/HCO, Rx, claims, payer), ML, GenAI, automation. Requirements: MS+8 or BS+10 yrs pharma commercial data innovation/AI.",
+      "url": "https://www.linkedin.com/jobs/view/4500656473/",
+      "image": "images/2026-12-10-am/job-insmed-director-commercial-data-innovation-ai.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Arch Capital Group",
+      "summary": "Director, Strategic Analytics and AI (Data Science), Arch Capital Group · Remote (New Jersey listing) · posted 13 hours ago (Dec 9, 2026) · Salary: $155,000 - $220,000 + incentive · Director · P&C insurance. Build AI agent solutions for underwriting; predictive models, text analytics, ML; model monitoring; mentor data scientists; best practices. Tools: Python, R, SQL, Power BI, Azure Databricks, Snowflake, GitHub, MLOps, GLMs. Requirements: 6+ yrs advanced analytics in P&C (commercial lines); GLM experience. Duplicate NC posting: 4498335382.",
+      "url": "https://www.linkedin.com/jobs/view/4498329568/",
+      "image": "images/2026-12-10-am/job-arch-director-strategic-analytics-ai.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "InterDigital",
+      "summary": "Head of Patent Data Strategy & Analytics, InterDigital · Conshohocken, PA (Hybrid) · posted 13 hours ago (Dec 9, 2026) · Salary not listed · Head of (Director-level) · Wireless/video R&D and IP licensing (Nasdaq). Own patent data and analytics strategy and roadmap; data standards and governance; portfolio cost model and scenario analysis; benchmarking; dashboards on portfolio composition, quality and cost; analytical models; licensing BI support; requirements for patent management systems; AI/automation with the AI Transformation team. Tools: IPMS, data warehouse, Derwent, PatBase, Orbit Intelligence, Power BI, Tableau, SQL, Python, AI/ML. Requirements: \"significant experience\" (not quantified); patent/IP analytics background.",
+      "url": "https://www.linkedin.com/jobs/view/4500496510/",
+      "image": "images/2026-12-10-am/job-interdigital-head-patent-data-strategy-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
