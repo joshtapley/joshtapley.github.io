@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-10-pm",
+  "label": "Dec 10, 2026 (evening)",
+  "title": "LinkedIn digest — Thu Dec 10, 2026 (PM)",
+  "source": "Thursday evening: the Data Apps story moved from announcements to proof. Pablo Gomez had Claude build a permission-aware Tableau Data App live on stage at Uncharted London, Phil Cheeseman rebuilt a weeks-long dashboard as a data app in one day with Tableau Studio, and Tableau published a Studio glossary. Olivier Haquin flagged headless analytics via Tableau MCP, and XeoMatrix made the case for pushing insights instead of waiting for logins. Beyond Tableau: Marco Russo on which half of BI AI will kill, Databricks Metric Views going GA in Power BI, reusable column aliases in BigQuery, a Power BI agent workbench, and Fabric Apps explained. Dashboard standouts: Ajay Vishnu Addala's Viz of the Day and Helen McKenzie's vibe-coded urban atlas. Five new remote Director-to-VP jobs.",
+  "categoryNotes": {
+    "Jobs": "All five are remote."
+  },
+  "items": [
+    {
+      "author": "Pablo Gomez (Data & AI Enablement, 4x Tableau Visionary), Dec 10",
+      "summary": "Hours after announcing he's joining Salesforce, he went on stage at Tableau Uncharted London and asked: \"If an LLM can build a dashboard, why do we still need Tableau?\" Live, Claude took CSV files to a certified Tableau Cloud data source and a published Data App where three users see different numbers based on their permissions. \"AI gave us speed. Tableau gave us trust.\" [Slides](https://lnkd.in/epVKURB9). 30 reactions, 3 comments, 1 repost.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536837776944713730/",
+      "image": "images/2026-12-10-pm/pablo-gomez-data-apps-claude-demo.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Phil Cheeseman, Dec 10",
+      "summary": "After Uncharted, he used Tableau Studio to rebuild a complex dashboard that originally took weeks; in a single day he had a data app that was \"faster, cleaner, and offers more value.\" It still needed his guidance on which questions to ask and how to fine-tune it. 12 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536863633000284160/",
+      "image": "images/2026-12-10-pm/phil-cheeseman-studio-data-app-one-day.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tableau (company page), Dec 10",
+      "summary": "A 9-page \"Tableau Studio Glossary\" carousel defining the key terms, from Tableau Agent to Tableau Skills to Tableau Data Apps, with a link to the free Studio trial. [Trial](https://tabsoft.co/3XAZlvm). 4 reactions, 1 repost.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536913903147216896/",
+      "image": "images/2026-12-10-pm/tableau-studio-glossary.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Olivier Haquin (CRM Support & Business Process Manager), Dec 10",
+      "summary": "His Uncharted London highlight was Headless Analytics plus Tableau MCP, letting ChatGPT, Claude and Gemini query Tableau's governed analytics without opening a dashboard. He also notes Tableau Knowledge is on the Tableau Next roadmap for H1 2027 onward. 7 reactions.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536835023195308032/",
+      "image": "images/2026-12-10-pm/olivier-haquin-uncharted-roadmap.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "XeoMatrix (Tableau partner), Dec 10",
+      "summary": "\"If you build it, they won't come.\" Celia Fryar's guide to pushing analytics into the tools people already use: Tableau Cloud subscriptions and alerts, Pulse (now with forecasting and up to 5 links per metric), Tableau Next metrics shared to Slack, and Claude posting a recurring team digest from Tableau Cloud. [Guide](https://lnkd.in/e8Aspa9S). No reactions yet.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536792633403379712/",
+      "image": "images/2026-12-10-pm/xeomatrix-push-analytics.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also on Data Apps and Studio (not featured)",
+      "summary": "Carahsoft's Jan 14 Tableau Studio and Data Apps live demo for government (Kelsey Hall); Lisa Hitch presenting Tableau Studio at a TUG next week; Bikky Kumar Pandey's Tableau Next feature list; Andres Mauricio Piedrahita's Tableau Next Consultant certification; Salesforce's Geminiforce (Tableau inside Gemini) was covered Dec 9.",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Marco Russo (SQLBI), Dec 10",
+      "summary": "\"Is BI dead? Half of it, maybe.\" AI will make data transformation, once most of a BI project's budget, much cheaper, but he sees nothing that replaces the data model behind the dashboards. Video clip. [Full conversation](https://lnkd.in/d-DVvumG). 280 reactions, 32 comments, 21 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536762720847728640/",
+      "image": "images/2026-12-10-pm/marco-russo-is-bi-dead-half.png",
+      "category": "Techniques and ideas",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Kristian Johannesen (Databricks MVP, Distinkt), Dec 10",
+      "summary": "Databricks Metric Views in Power BI are now GA. Publish a metric view from Catalog Explorer as a semantic model, Power BI queries it directly (no second copy of the logic), eligible measures are translated to DAX, and a Lakeflow Job task keeps the model in sync. 159 reactions, 21 comments, 10 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536487057775353857/",
+      "image": "images/2026-12-10-pm/kristian-johannesen-metric-views-power-bi-ga.png",
+      "category": "Techniques and ideas",
+      "tags": [
+        "Power BI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Alex Ignatenko (Analytics mentor), Dec 9",
+      "summary": "BigQuery now lets you reuse a column alias later in the same SELECT and in WHERE, so no more CTEs just to filter on a calculated column. Caveats: it's off by default (an admin enables reusable_column_aliases_mode), real columns win over same-named aliases, and aggregate/window aliases still can't go in WHERE. 164 reactions, 23 comments, 5 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536384163961163780/",
+      "image": "images/2026-12-10-pm/alex-ignatenko-bigquery-column-aliases.png",
+      "category": "Techniques and ideas",
+      "tags": [
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Thijs Bressers (Senior Analytical Engineer, semantic modelling & agentic analytics), Dec 9",
+      "summary": "His \"Power BI LLM Workbench,\" a custom Pydantic AI agent that runs next to Power BI Desktop with direct access to report and semantic-model objects and a ribbon of task prompts. His rule: use Desktop when it's faster, switch to the agent only where an LLM adds value. 7 reactions.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536422703654879233/",
+      "image": "images/2026-12-10-pm/thijs-bressers-power-bi-llm-workbench.png",
+      "category": "Techniques and ideas",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "James Serra (Data & AI Solution Architect, Microsoft), Dec 10",
+      "summary": "A blog post untangling Fabric Apps vs Power BI Desktop for Apps (formerly Modern Report Builder), how the Rayfin SDK and VS Code work together, when to use each, limitations, licensing and write-back. Useful context next to Tableau Data Apps. [Blog](https://lnkd.in/gmDeHpfM). 35 reactions, 2 comments, 4 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536826992151801856/",
+      "image": "images/2026-12-10-pm/james-serra-fabric-apps-vs-pbi-desktop-apps.png",
+      "category": "Techniques and ideas",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Ajay Vishnu Addala (Tableau Ambassador), Dec 10",
+      "summary": "His \"Cookie Dashboard,\" built for a group of 8th graders to show how design and color palettes change a dashboard, is today's Tableau Public Viz of the Day (inspired by Adrian Zinovei). No direct viz link in the post. 25 reactions, 3 comments.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536875414208598016/",
+      "image": "images/2026-12-10-pm/ajay-vishnu-addala-cookie-dashboard-votd.png",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Helen McKenzie (Geospatial Advocate, CARTO), Dec 8",
+      "summary": "\"An atlas of urban character\" sorting London, New York, Paris, Sydney and Tokyo into neighbourhood types. She built the segmentation with Claude via CARTO for Agents, checked it in CARTO Builder, then made a guided city explorer in CARTO App Studio, \"100% vibe coded.\" No public link. 407 reactions, 12 comments, 18 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536111775264518144/",
+      "image": "images/2026-12-10-pm/helen-mckenzie-carto-vibe-coded-atlas.png",
+      "category": "Dashboard showcase",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Also seen",
+      "summary": "Clare Lynton on analysts shaping decisions; Lakshmi Sunnam's \"most dashboards should be deleted\"; Nayan S. on Copilot dashboards over messy Excel; Warren Dean's Power BI chart chooser; Nellie Gustafsson on Query Templates in Fabric Data Agents; Catherine Han on the FlowStudio MCP agent for M365 Copilot; Josh Reini's Snowflake AI Gateway cost benchmark; Ramprakash Jayapalan's open-source text-to-analytics MVP (DuckDB + ontology + MCP); Vidya Kesavan on when to unstack stacked bars; Andy Kriebel's dashboard-building video.",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "ECRI",
+      "summary": "Vice President, Data & Analytics Products, ECRI · Remote (Doylestown, PA listing) · posted Dec 10, 2026 · Salary: $219,592 - $274,492 · VP · Hospitals and health care (independent nonprofit patient-safety organization). Define the data-products strategy and roadmap to commercialize ECRI's healthcare safety data; build and lead product managers, data scientists and a visualization designer; set up a Data Products Council; present to the CEO and Board. Requirements: 10+ yrs in data, analytics or technology with 4+ yrs in product leadership or a P&L role; building and commercializing data products (healthcare, health IT or life sciences preferred); cross-functional, matrixed leadership; healthcare data standards, HIPAA, clinical terminology; C-suite and board communication; SaaS/licensing/subscription data-product models; patient safety, quality improvement or clinical informatics a plus; Bachelor's required, MBA or advanced degree preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4498776997/",
+      "image": "images/2026-12-10-pm/job-ecri-vp-data-analytics-products.png",
+      "category": "Jobs",
+      "tags": [
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Travere Therapeutics",
+      "summary": "Executive Director, Advanced Analytics & Commercial Effectiveness, Travere Therapeutics · Remote (US; San Diego-based team, some on-site time) · posted Dec 10, 2026 · Salary: $246,000 - $332,000 · Executive Director · Biotech (rare disease). Set the enterprise commercial analytics strategy and governance; lead the Commercial Analytics team through FILSPARI and pipeline launches; drive predictive analytics, causal measurement and investment optimization. Requirements: 15+ yrs pharma/biotech commercial analytics or decision science with senior leadership; brand performance, patient journeys, segmentation, promotional response, access and launch analytics; pharma commercial data (claims, specialty pharmacy, hub, CRM, payer, lab, digital, promo); predictive modeling, experimentation, causal inference; budget and vendor ownership; rare disease, specialty or nephrology preferred; travel as needed; Bachelor's required, advanced degree preferred.",
+      "url": "https://www.linkedin.com/jobs/view/4499715872/",
+      "image": "images/2026-12-10-pm/job-travere-exec-director-advanced-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Surgical Information Systems",
+      "summary": "VP & Head of Data, AI, & ML, Surgical Information Systems · Remote (Alpharetta, GA listing; duplicate Quincy, MA listing 4500852124) · posted Dec 9, 2026 · Salary not listed · VP · Healthcare software (ambulatory surgery EHR and anesthesia systems, 2,900+ facilities). Lead data, AI, ML and agentic strategy; modernize the data platform and ontologies; move BI from reporting to agentic insights. Requirements: 15+ yrs in data, analytics and ML with 5+ yrs leading data platform, AI and ML teams; migrated a monolithic warehouse or lake; shipped customer-facing AI or agentic products; multi-tenant ontologies, semantic layers or context graphs; PHI/HIPAA (FHIR/HL7 a plus); preferred: revenue-cycle analytics, replacing a legacy BI estate, MLOps; Bachelor's; no H1B sponsorship.",
+      "url": "https://www.linkedin.com/jobs/view/4500631428/",
+      "image": "images/2026-12-10-pm/job-sis-vp-head-data-ai-ml.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Ladders",
+      "summary": "Senior Director, Performance Insights, Ladders (for an undisclosed healthcare client) · Remote (US) · posted Dec 10, 2026 · Salary: $200,000 - $230,000 · Sr Director · Healthcare. Build financial and operational business cases and ROI models, set baseline metrics, track realized outcomes and recommend hospital-operations improvements. Requirements: 10+ yrs in healthcare consulting, value engineering or related roles; US hospital operations and financial performance; ROI models and value assessments; complex datasets; presenting to senior healthcare executives; influencing without authority.",
+      "url": "https://www.linkedin.com/jobs/view/4498728624/",
+      "image": "images/2026-12-10-pm/job-ladders-sr-director-performance-insights.png",
+      "category": "Jobs",
+      "tags": []
+    },
+    {
+      "author": "Ladders",
+      "summary": "Director, Marketing Analytics, Ladders (for an enterprise technology client) · Remote (US) · posted Dec 10, 2026 · Salary: $150,000 - $180,000 · Director · Enterprise technology / B2B SaaS. Own marketing analytics strategy, reporting and dashboards; build attribution and pipeline measurement; lead the marketing analytics team. Requirements: 8+ yrs marketing analytics (SaaS/B2B preferred); 3+ yrs leading analytics teams; KPI frameworks; attribution models; Power BI or Tableau; Salesforce CRM and marketing automation; predictive analytics and AI tools.",
+      "url": "https://www.linkedin.com/jobs/view/4498738174/",
+      "image": "images/2026-12-10-pm/job-ladders-director-marketing-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "Tableau",
+        "AI"
+      ]
+    }
+  ]
+}
