@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-11-am",
+  "label": "Dec 11, 2026 (morning)",
+  "title": "LinkedIn digest — Fri Dec 11, 2026 (AM)",
+  "source": "Friday morning: Data Apps moved into hands-on territory. Lin Isaza rebuilt her first Tableau Public dashboard as a data app and had Claude score it, Etsuro Tabata showed write-back from a Data App via the REST API, John Hawkins framed the release for NHS data leads, and Klaus Schulte teased an AI-backed Tableau extension. Two Data Apps events are coming: a San Francisco workshop on Dec 16 and a Carahsoft government webinar on Dec 17. Dashboard standouts: Hiroaki Nakajima's animated Mount Fuji sunrise and Matt Meier's Gemini-built map-challenge app. Three new Director-level jobs.",
+  "categoryNotes": {
+    "Jobs": "Three new remote roles."
+  },
+  "items": [
+    {
+      "author": "Lin Isaza (Analytics Engineer, Chicago TUG co-leader), Dec 10",
+      "summary": "Took Adam Mico's #FirstVizRedo challenge and rebuilt her very first Tableau Public Superstore dashboard as a data app (\"Superstore Profit Leak Finder\"). Tableau's Claude plugin skill tableau-viz-critique scored the original 6.2/10 and the data app 8.1/10. Link to the app is in the comments. 34 reactions, 3 comments, 1 repost.",
+      "url": "https://www.linkedin.com/posts/lin-isaza-4a4323149_firstvizredo-tableau-dataviz-share-7536924057523560448-Nttz/",
+      "image": "images/2026-12-11-am/isaza-firstviz-redo.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Etsuro Tabata (Tableau Ambassador), Dec 10",
+      "summary": "A write-up (Japanese, with an auto-translated English link) on building a Service Cloud-style Tableau Data App that lets users enter and save data and upload CSVs through the Tableau REST API, i.e. write-back from a Data App. [English version](https://lnkd.in/geRk_j9d). 7 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/posts/etsuro-tabata_tableau-restapi-dataapps-share-7536931228046741504-c7f8/",
+      "image": "images/2026-12-11-am/tabata-dataapps-rest-api.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "John Hawkins (Tableau, Data & AI Expert for UK Public Sector), Dec 11",
+      "summary": "\"We don't have a data problem. We have a getting-to-the-answer-before-the-meeting-ends problem.\" His NHS read of the latest Tableau release: Studio, Data Apps (for example a discharge tracker), and Tableau Knowledge plus Agent in Dashboards (beta), arguing that trusted definitions matter most. 6 reactions.",
+      "url": "https://www.linkedin.com/posts/johnedwardhawkins_every-nhs-data-lead-i-speak-to-says-the-same-share-7537082005004623872-eKof/",
+      "image": "images/2026-12-11-am/hawkins-nhs-tableau-release.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Klaus Schulte (Tableau Visionary Hall of Fame, Apps for Tableau), Dec 11",
+      "summary": "Teaser for \"Trulyp Extensions,\" a single Tableau extension (2024.2+) backed by Trulyp AI that builds Infotopics tables, KPIs, financial reports and trees from plain-language requests inside the worksheet. Video demo. 15 reactions, 3 comments, 4 reposts.",
+      "url": "https://www.linkedin.com/posts/klaus-schulte-006891169_tableau-datavisualization-ai-ugcPost-7537109912317935617-O9VF/",
+      "image": "images/2026-12-11-am/schulte-trulyp-extensions.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Chris Kramer (Salesforce), Dec 10",
+      "summary": "A hands-on Tableau Data Apps workshop on Dec 16 in San Francisco: build an interactive analytics app on live, governed data with Studio, Tableau MCP and an LLM, including third-party agents. [Registration](https://lnkd.in/gG2bSids). No reactions yet.",
+      "url": "https://www.linkedin.com/posts/chriskramer83_tableau-dataapps-analytics-share-7536925543343087616-L5ei/",
+      "image": "images/2026-12-11-am/kramer-dataapps-workshop.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Nichole Bailey (Carahsoft), Dec 11",
+      "summary": "Carahsoft and Tableau webinar \"Tableau Studio Forward,\" Thu Dec 17, 2:00 PM ET: two government apps (a 311 citizen-service app and a public-safety app) built live from synthetic data with plain-language prompts in Studio and Data Apps. [Register](https://ow.ly/mQWG30t0QiC). No reactions yet.",
+      "url": "https://www.linkedin.com/posts/nichole-blaisure-bailey_tableaustudio-dataapps-publicsafetydata-share-7537132891479322624--LSo/",
+      "image": "images/2026-12-11-am/bailey-studio-gov-webinar.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also on Data Apps (not featured)",
+      "summary": "The Data School UK reshared Lorna Brown's \"Prompting like an Analyst\" part 1 (her Iron Viz rebuilt as a Data App; covered earlier); Charlotte Shearsby's Uncharted London recap (blog coming next week).",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Hiroaki Nakajima (Tableau Ambassador, 2x Viz of the Day), Dec 11",
+      "summary": "\"Morning Glow on Mount Fuji,\" an animated Tableau viz of dawn over Fuji from Lake Kawaguchi, built from GSI 10 m terrain data and the sun's real position minute by minute, with a time slider and play controls, and no Data Apps needed. [Tableau Public](https://lnkd.in/gyBU3jub). Just posted, no reactions yet.",
+      "url": "https://www.linkedin.com/posts/hiroaki-nakajima-143484353_tableau-datafam-ugcPost-7537136315633512448-5YBB/",
+      "image": "images/2026-12-11-am/nakajima-fuji-sunrise-dataapp.png",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Matt Meier (Tableau Ambassador, Dir. Investment Data Operations & Visualization at Omnicom), Dec 11",
+      "summary": "His #30DayMapChallenge recap built as an HTML/JS data app by Gemini, steered with reusable skills files and a markdown brief through 14 versions; a practical look at guiding AI to build complex vizzes. [App](https://lnkd.in/geaf4HHK). No reactions yet.",
+      "url": "https://www.linkedin.com/posts/meier2k8_30daymapchallenge-ugcPost-7536916722222538753-i3gX/",
+      "image": "images/2026-12-11-am/meier-mapchallenge-dataapp.png",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also seen",
+      "summary": "Hemant Dixit's AI tool that maps SAP BusinessObjects reports to Power BI datasets, measures and visuals; Jasmin Simader on using color with meaning in dashboards (no permalink).",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "SymphonyAI",
+      "summary": "Senior Director, Retail Consulting & Insights, SymphonyAI · Remote · posted Dec 11 · salary not listed · Enterprise AI SaaS / retail analytics",
+      "bullets": [
+        "Requirements: 12+ yrs consulting/insights/analytics incl. 5+ leading leaders; lead an org of ~21; grocery retail loyalty and behavioral analytics; SQL, Power BI, Tableau familiarity; AI/ML platform deployment; genAI experimentation; commercial accountability and renewals; MBA desirable."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4501352500/",
+      "image": "images/2026-12-11-am/job-symphonyai-sr-director-retail-insights.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Turnitin",
+      "summary": "Director, AI Innovation and Transformation (USA Remote), Turnitin · Remote · reposted ~Dec 8 · $153,495–$225,825 + bonus · EdTech SaaS",
+      "bullets": [
+        "Requirements: 12+ yrs incl. 5+ in SaaS leadership; AI strategy and transformation roadmap; business cases and ROI; AI governance and privacy; AI literacy programs; AI tool/agent evaluation and cost consolidation; cross-functional AI committees."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4489781599/",
+      "image": "images/2026-12-11-am/job-turnitin-director-ai-innovation.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "NewtonX",
+      "summary": "Strategic Insights, Director / Sr. Director, NewtonX · Remote · posted ~Dec 10 · salary not listed · Market research",
+      "bullets": [
+        "Requirements: 10+ yrs market research/strategic insights; conjoint, MaxDiff, regression, segmentation; SPSS, R, Python, Tableau, Power BI; executive storytelling; lead a research team; advanced degree preferred."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499772274/",
+      "image": "images/2026-12-11-am/job-newtonx-strategic-insights-director.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "Power BI"
+      ]
+    }
+  ]
+}
