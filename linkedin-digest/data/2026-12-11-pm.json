@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-11-pm",
+  "label": "Dec 11, 2026 (evening)",
+  "title": "LinkedIn digest — Fri Dec 11, 2026 (PM)",
+  "source": "Friday evening: #FirstVizRedo took over the Data Apps conversation. Chimdindu Nwosu showed his Claude Design to Claude Code to Tableau MCP workflow, Chiaki Ishida found a way to get a data app onto Tableau Public via GitHub Pages, and Adam Mico rounded up week 1. Abhinav KR offered a playbook for governing agent-built BI, and two webinars and a public-sector pitch extended Studio and Data Apps beyond the core community. On the market side, Keith Richman says his team already replaced Tableau with internal apps and Zach Wilson predicts AI halves data roles. Dashboard standout: Frederick Soh's Meta Ads dashboard. Four new Director/VP jobs.",
+  "categoryNotes": {
+    "Jobs": "Four new roles."
+  },
+  "items": [
+    {
+      "author": "Chimdindu Nwosu (Tableau Visionary and Ambassador, data viz designer), Dec 11",
+      "summary": "First in a series of Superstore Tableau Data Apps: a \"profit flow\" app that treats profit as money moving through a pipeline ($292K kept, $156K drained by loss-making sales, about 35 cents of every profit dollar). His process: three prototypes in Claude Design from one brief, then Claude Code scaffolds the app with the Tableau plugin, skills and MCP. App link is in the comments. 40 reactions, 4 comments.",
+      "url": "https://www.linkedin.com/posts/datavizchimdi_dataapps-data-claude-share-7537159481202257920-setw/",
+      "image": "images/2026-12-11-pm/nwosu-superstore-profit-flow-dataapp.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Chiaki Ishida (Visual analytics consultant, Tableau Visionary), Dec 11",
+      "summary": "#FirstVizRedo: rebuilt her 2018 football viz as \"Last Minute Theatre,\" a story-driven data app over ~50K international matches built with Claude and Tableau MCP; Viz Critique score went from 6.1 to 8.6. Useful workaround: since Data Apps can't be published to Tableau Public yet, she exported the app as HTML, hosted it on GitHub Pages and embedded it in Tableau Public with a Web Page object. [Before](https://lnkd.in/g34gfgUQ). [After](https://lnkd.in/gXb-26TG). 12 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/posts/chiaki-ishida-280bb4187_firstvizredo-firstvizredo-dataapps-share-7537203268092035073-Fci-/",
+      "image": "images/2026-12-11-pm/ishida-firstvizredo-football-dataapp.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Adam \"Skillz\" Mico (Product Management Director, Tableau Core Skills), Dec 11",
+      "summary": "#FirstVizRedo week 1 roundup: one line on each of 10 first-viz-to-data-app rebuilds (Kirk Munroe, Michael McCusker, Celia and Christine Fryar, Külli Esko, Lisa Hitch, Angela Henderson, Neha S., Matt Meier, Lin Isaza). The challenge closes Dec 19 and entries get featured in his Dec 20 newsletter. 28 reactions, 14 comments, 1 repost.",
+      "url": "https://www.linkedin.com/posts/adammico_datafam-firstvizredo-firstvizredo-share-7537157659465187329-uzC6/",
+      "image": "images/2026-12-11-pm/mico-firstvizredo-week1-roundup.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Abhinav KR (Building AI & analytics products), Dec 11",
+      "summary": "A playbook for scaling BI when agents can build Tableau Data Apps in hours: consistency, not build time, becomes the bottleneck. Proposes one \"factory\" pipeline (request, template, compose, validate, approve, publish), a four-layer skill stack (Tableau Skills, org standards, domain pack, industry pack), a platform-team/domain-team split, and guardrails such as allow-listed endpoints, golden-dataset metric tests and human approval gates. 1 reaction.",
+      "url": "https://www.linkedin.com/posts/kishorerabhinav_tableau-businessintelligence-dataapps-ugcPost-7537257309970800640-ENs1/",
+      "image": "images/2026-12-11-pm/abhinav-scaling-bi-with-ai-playbook.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Devin L. (Senior Account Executive, Missionforce National Security), Dec 11",
+      "summary": "Reshares Tableau's \"vibe code Tableau Data Apps\" announcement with a public-sector angle: conversationally built Data Apps that stay inside existing accreditation, data connections and permission models, and are available in Tableau Server for private networks. No reactions yet.",
+      "url": "https://www.linkedin.com/posts/devin-lam_tableau-missionforce-nationalsecurity-share-7537259351040790529-cN6T/",
+      "image": "images/2026-12-11-pm/devin-natsec-tableau-data-apps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Christina Mundt (Salesforce, K-12 & Public Sector), Dec 11",
+      "summary": "K-12 webinar on Tableau Studio, Wed Dec 16, 1:30 PM ET (with Carahsoft): live demos of building enrollment maps, school-capacity apps and chronic-absenteeism early-warning dashboards by describing them in plain language. [Registration](https://lnkd.in/ei_w8_Qj). 4 reactions.",
+      "url": "https://www.linkedin.com/posts/christina-g-mundt_tableaustudio-salesforce-tableau-share-7537177453228654592-k8NT/",
+      "image": "images/2026-12-11-pm/mundt-k12-tableau-studio-webinar.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also on Data Apps (not featured)",
+      "summary": "Julia Lang's Salesforce World Tour NYC Tableau booth recap (Data Apps, Studio, Claude/MCP) ([post](https://www.linkedin.com/posts/julia-lang97_salesforceworldtour-tableau-tableaunext-ugcPost-7537242795577679872-GSvk/)); Syed Ali Ashraf's first impressions of Tableau Studio, stressing human validation of AI output ([post](https://www.linkedin.com/posts/syed-ali-ashraf-1451a1344_tableau-tableaustudio-generativeai-ugcPost-7537190299484368897-wXYM/)); AYAN Insights on the Salesforce + Google Cloud \"Geminiforce\" partnership, including natural-language Tableau viz ([post](https://www.linkedin.com/posts/salesforce-geminiforce-googlecloud-share-7537117186172014593-S1JY/)).",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Keith Richman (CEO, Boosted Commerce), Dec 11",
+      "summary": "Riffing on a Databricks employee's \"SaaS-pocalypse\" post: his team replaced about a dozen vendor dashboards, Tableau included, with internal apps that business owners built in days, and is moving on to native Shopify apps. His caveat: building is easy, but every internal app needs an owner and its maintenance cost is still unclear. 25 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/posts/keithrichman_a-databricks-employee-says-the-saas-pocalypse-share-7537218528488083456-VFxu/",
+      "image": "images/2026-12-11-pm/richman-tableau-replaced-internal-apps.png",
+      "category": "AI and the BI market",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Zach Wilson (Founder, DataExpert.io), Dec 11",
+      "summary": "Predicts AI will cut data roles in half over 5–10 years as an \"AI data engineer\" absorbs production data, pipelines, analytics and insights, leaving product managers to own decisions. Longer article on his blog. 22 reactions, 9 comments.",
+      "url": "https://www.linkedin.com/posts/eczachly_ai-will-cut-the-number-of-data-roles-in-half-share-7537270578806788096-wnNI/",
+      "image": "images/2026-12-11-pm/wilson-ai-data-roles-halved.png",
+      "category": "AI and the BI market",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Data Meaning (company page), Dec 11",
+      "summary": "A 6-page guide to getting data owners to approve AI-written column descriptions: each draft goes to the business-glossary term owner, then four plain-SQL checks (not a second AI call) confirm the right person decided and the approved text still matches; includes the Python script. [Guide](https://lnkd.in/eWgAVzzn). No reactions yet.",
+      "url": "https://www.linkedin.com/posts/our-guide-get-data-owners-to-approve-ai-written-ugcPost-7537259918861467649-ilmk/",
+      "image": "images/2026-12-11-pm/data-meaning-ai-column-descriptions-guide.png",
+      "category": "AI and the BI market",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Frederick Soh (Tableau Featured Author 2024, BI Analyst), Dec 11",
+      "summary": "A polished three-page Meta Ads dashboard in Tableau (Overview, Campaigns, Audience) focused on small UX details: a dynamic \"key issues\" counter, context-aware analyst notes that hide when filters don't match, consistent status colors across tabs, and CPA color logic where higher costs show red. [Dashboard](https://lnkd.in/esTRTprH). 3 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/posts/fredericksoh_datafam-tableau-powerbi-share-7537249865693810689-pDkY/",
+      "image": "images/2026-12-11-pm/soh-meta-ads-tableau-dashboard.png",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Also seen (no permalink captured)",
+      "summary": "Gregg Hirshberg's \"Peak Pop Culture\" Tableau Public dashboard ranking the most influential years since 1960; Ryan Goodman on 2027 BI platform migrations (BIChart); Jeremy Stierwalt on NACD's 2027 outlook (only 24% of boards get AI ROI reporting; suggests a one-page quarterly AI report); Param Patel's MCP vs CLI video for data people; Peter Cotton on the tiny Fit2Mix time-series foundation model.",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Rebuy Engine",
+      "summary": "Director, Revenue Operations and Business Intelligence, Rebuy Engine · Remote (US) · posted Dec 11 · $175,000–$200,000 base (varies by market) · Director · SaaS / e-commerce personalization",
+      "bullets": [
+        "Requirements: 8–10+ yrs Revenue Operations in SaaS; hands-on Salesforce, Metabase, NetSuite or comparable ERP integration; advanced SQL, data modeling and BI reporting; own the GTM tech stack (CRM, CPQ, billing, BI) and its architecture, integrations, data governance and vendor spend; MRR/ARR bridges, revenue dashboards, pipeline reporting and exec/board KPIs; SaaS metrics (ARR, NRR, GRR, churn, CAC, LTV, payback); forecasting, territory/quota planning, comp plans, deal desk; reconcile with Finance; build and lead a team (analysts, sysadmins, deal desk, comp ops); reports to the CRO, player-coach."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4501545201/",
+      "image": "images/2026-12-11-pm/job-rebuy-director-revops-bi.png",
+      "category": "Jobs",
+      "tags": [
+        "Data eng"
+      ]
+    },
+    {
+      "author": "The Michael J. Fox Foundation for Parkinson's Research",
+      "summary": "Director of Digital Insights, The Michael J. Fox Foundation for Parkinson's Research · Remote (US) · reposted Dec 11 · $145,000–$170,000 + discretionary bonus · Director · Nonprofit / research foundation (marketing)",
+      "bullets": [
+        "Requirements: Digital analytics, web/social insights and experimentation leadership; hands-on social and web analysis; hypothesis-driven A/B and multivariate testing and testing roadmaps; synthesize web analytics, UX behavior, social analytics and social listening; familiarity with Domo, Tableau or Power BI; Google Analytics, Adobe Analytics, Sprout Social, Brandwatch, Meltwater, Optimizely, Contentsquare; AI-assisted analysis; lead a small digital analytics team inside marketing; resume plus cover letter."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4489578812/",
+      "image": "images/2026-12-11-pm/job-mjff-director-digital-insights.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "ParetoHealth",
+      "summary": "Vice President, Data & Science, ParetoHealth · Remote · posted Dec 11 · salary not listed · VP (reports to CTO) · Health insurance / employee-benefits captive",
+      "bullets": [
+        "Requirements: 12+ yrs data engineering, data science or related, incl. 5+ leading teams with managers; governed data platforms at scale (master data, data quality, lineage, access controls); production predictive/ML models; hands-on LLMs and AI agents in production in the past 2 years (evaluation, guardrails, responsible AI); healthcare/insurance data (claims, eligibility, pharmacy, stop-loss; TPA/PBM preferred); cloud data platforms (AWS preferred) and MLOps; HIPAA, PHI/PII governance; no visa sponsorship."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4500148547/",
+      "image": "images/2026-12-11-pm/job-paretohealth-vp-data-science.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Kepler",
+      "summary": "Director, Data Strategy & Analytics, Retail, Kepler · Hybrid · reposted ~Dec 9 · $140,000–$160,000 base + 10% bonus · Director · Media / marketing agency",
+      "bullets": [
+        "Requirements: 6–8 yrs data for major digital media platforms (Google Marketing Platform, Meta, LinkedIn); 4–6+ yrs retail media network data (Amazon Ads, Walmart Connect, Target Roundel); data clean rooms (Amazon Marketing Cloud preferred, LiveRamp); forecasting, MMM, LTV modeling, incrementality testing; marketing data infrastructure (ETL, storage/query), CDPs, online-to-offline; manage a team of 5–10+; client-facing; uses AI daily."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4422067009/",
+      "image": "images/2026-12-11-pm/job-kepler-director-data-strategy-retail.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
