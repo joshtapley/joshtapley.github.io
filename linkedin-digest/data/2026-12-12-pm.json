@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-12-pm",
+  "label": "Dec 12, 2026 (evening)",
+  "title": "LinkedIn digest — Sat Dec 12, 2026 (PM)",
+  "source": "Saturday evening: Adam Mico turned eight years of Medium posts into a Data App \"box set,\" Lisa Hitch kicked off a 12-day Tableau Studio skills series, and Niraj Jain brought back Tableau MCP lessons from Uncharted London. The AI-analytics thread was about trust: open semantic standards (Raghvender Arni), deterministic workflows (Juan Sequeda), and humans settling conflicting AI answers (Michael R D., Marjolein Opsteegh). Two polished Power BI builds and five new Director-level jobs round it out.",
+  "categoryNotes": {
+    "Jobs": "Five new Director-level roles, all posted through job marketplaces (Jobgether, Ladders) for undisclosed employers."
+  },
+  "items": [
+    {
+      "author": "Adam \"Skillz\" Mico (Product Management Director, Tableau Core Skills), Dec 12",
+      "summary": "Published his first Tableau Public viz in 5.5 years: \"The Complete Medium Recordings,\" an embedded data app that turns his 149 Medium posts (2019–2026) into a four-disc box set, crediting the DataFam members who shaped them. A good example of a playful, personal Data App format. 17 reactions, 8 comments.",
+      "url": "https://www.linkedin.com/posts/adammico_datafam-tableau-tableaupublic-share-7537551798656643072-nkMX/",
+      "image": "images/2026-12-12-pm/adam-mico-medium-recordings-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Lisa Hitch, MPH (2x Tableau Ambassador, The Information Lab), Dec 12",
+      "summary": "Day 1 of her \"12 Days of Tableau Studio Skills\" series: skills are reusable instructions you give Tableau Agent so it does more of what you want; she is building a \"Reviewer 2\" skill to critique dashboards before they ship. 27 reactions, 9 comments, 1 repost.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537563463900938241/",
+      "image": "images/2026-12-12-pm/lisa-hitch-12-days-studio-skills.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Niraj Jain (BI Developer at Barclays), Dec 12",
+      "summary": "Tableau Uncharted London recap: he connected Claude to a live Tableau site through Tableau MCP and came away convinced that trust and business context, not the connection itself, decide whether AI answers are usable. 10 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/posts/jain-niraj_tableauuncharted-businessintelligence-agenticai-ugcPost-7537623545405878272-Awxv/",
+      "image": "images/2026-12-12-pm/niraj-jain-tableau-uncharted.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Raghvender Arni (Managing Director, AI Tech at Google), Dec 12",
+      "summary": "Pitches open semantic standards (an \"Open Knowledge Format\" plus Apache semantic-layer work) so AI agents give trusted answers across tools; cites 81.2% answer accuracy when agents have governed definitions. 178 reactions, 3 comments, 5 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537520047372644352/",
+      "image": "images/2026-12-12-pm/raghvender-arni-semantic-standards.png",
+      "category": "AI and analytics",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Juan Sequeda (Principal Data Strategist, ServiceNow), Dec 11",
+      "summary": "Moving from insights to actions: let LLMs write deterministic workflow code rather than act at runtime, a swing back toward classic rule-based AI for reliability. 28 reactions, 12 comments, 2 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537172968309805056/",
+      "image": "images/2026-12-12-pm/juan-sequeda-insights-to-actions.png",
+      "category": "AI and analytics",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Michael R D. (VP, Reporting & Analytics, Precisely), Dec 11",
+      "summary": "Two colleagues used AI on the same data and got different answers; human business judgment, not the model, settled which was right. A short case for keeping analysts in the loop. 16 reactions, 2 comments, 1 repost.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537149436817240065/",
+      "image": "images/2026-12-12-pm/michael-rd-ai-different-answers.png",
+      "category": "AI and analytics",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Marjolein Opsteegh (Microsoft Data Platform MVP), Dec 11",
+      "summary": "GitHub Copilot built her a Power BI report, but one bar chart's axis made 0–50% look like 0–100%. AI-built dashboards still need dashboard literacy and knowledge of the data. 11 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/posts/marjoleinopsteegh_playing-around-with-reporting-in-github-copilot-share-7537053897710882817-TEP0/",
+      "image": "images/2026-12-12-pm/marjolein-opsteegh-ai-dashboard-axis.png",
+      "category": "AI and analytics",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Ahmad Chamy (Microsoft Fabric & Power BI consultant), Dec 9",
+      "summary": "\"Dashboards aren't dead, but they're losing their monopoly\": value is shifting to business understanding, trustworthy data and shared definitions, with chat and agents as new front ends. 8 reactions, 3 comments, 1 repost.",
+      "url": "https://www.linkedin.com/posts/ahmadchamy_hot-take-dashboards-arent-dead-share-7536258053067915264-JaNz/",
+      "image": "images/2026-12-12-pm/ahmad-chamy-dashboards-not-dead.png",
+      "category": "AI and analytics",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Mark Jaszczak (Interim Power BI / Power Platform expert), Dec 10",
+      "summary": "\"Property360\": a photorealistic, interactive property report built inside a single Power BI HTML visual (video demo). Shows how far custom HTML visuals can push Power BI design. 58 reactions, 7 comments, 5 reposts.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536847354889457664/",
+      "image": "images/2026-12-12-pm/mark-jaszczak-property360-powerbi.png",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Nkanyiso Gwane (Data analyst), Dec 12",
+      "summary": "A clean one-page Power BI sales dashboard for a fictional TikTok channel: KPI band, trend and breakdowns laid out as an executive summary view. 134 reactions, 9 comments, 1 repost.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537549633238200320/",
+      "image": "images/2026-12-12-pm/nkanyiso-gwane-powerbi-sales.png",
+      "category": "Dashboard showcase",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Jobgether (for undisclosed global DTC ecommerce partner)",
+      "summary": "Director, Digital Analytics, Experimentation, & Automation, Jobgether (for undisclosed global DTC ecommerce partner) · Remote (US) · Posted 2 days ago as of Dec 12 PM · Salary: Starting at $150,000 · Seniority: Not shown (Director title; manages one direct report) · Industry: Not shown (Jobgether: Staffing/recruiting; end employer DTC ecommerce) · Years: 8+ (5+ in DTC/ecommerce/subscription)",
+      "bullets": [
+        "Tools: AI agents/LLMs; FullStory (preferred); Rockerbox (preferred); ERP/finance systems",
+        "Requirements: 8+ yrs analytics incl. 5+ yrs ecommerce/DTC/subscription; People management (lead/develop team members); Hands-on design/implementation of AI agents and automated workflows with demonstrable time savings; AI evaluation & QA: automated testing, output validation, source reconciliation; Lead statistically rigorous experimentation / CRO programs; Build & manage P&L forecasts and media mix plans, reconcile to finance/ERP actuals; Accurate, reconciled reporting; explain sources/assumptions/limitations to executives; Digital analytics, ecommerce performance data, subscription metrics, LTV; Analytical, financial, strategic planning skills; quantified recommendations; Executive communication and influence; Own documented KPI definitions as source of truth; dashboards; exec variance summaries; Scenario models for promotions, pricing, media shifts; Human review + quality controls for AI workflows; 90-day plan: reporting ownership, automated KPI monitoring, prioritized growth plan"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498720074/",
+      "image": "images/2026-12-12-pm/job-jobgether-director-digital-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Jobgether (for undisclosed healthcare analytics partner)",
+      "summary": "Data Governance and Analytics Architecture Director, Jobgether (for undisclosed healthcare analytics partner) · Remote (US) · Posted 5 days ago as of Dec 12 PM · Salary: $150,000–$170,000 base + discretionary bonus · Seniority: Not shown (Director title) · Industry: Not shown (end employer: healthcare analytics) · Years: 10+ (5+ leadership)",
+      "bullets": [
+        "Tools: BI platforms; ETL/ELT; Lakehouse/cloud data platforms; AI/ML",
+        "Requirements: Advanced degree in CS, Engineering, Data Science or related; 10+ yrs data governance, data architecture, data engineering, analytics; 5+ yrs leadership on enterprise-scale governance/architecture/analytics platforms; Define/implement governance frameworks, standards, stewardship, data quality; Data modeling, data warehousing, lakehouse, cloud analytics platforms; Scale analytics and AI/ML from prototype to production; BI platforms, ETL/ELT frameworks, data lifecycle management; Cross-functional collaboration with analytics, product, engineering, innovation; Translate business priorities into scalable architectures; Leadership, stakeholder management, decision-making, project management; Communication of complex technical concepts; Enterprise project/process management preferred; AI/ML standards, metadata management, vendor/platform evaluation"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498088972/",
+      "image": "images/2026-12-12-pm/job-jobgether-data-governance-director.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Jobgether (for undisclosed PE-focused firm)",
+      "summary": "Director - Applied AI, Jobgether (for undisclosed PE-focused firm) · Remote (US) · Posted 5 days ago as of Dec 12 PM · Salary: Not listed (competitive base, bonus, equity) · Seniority: Not shown (Director title; reports to Managing Partner) · Industry: Not shown (professional services / private equity) · Years: Not stated",
+      "bullets": [
+        "Tools: Python; SQL; LLMs/AI agents; Azure; Amazon Bedrock; Snowflake Cortex; ERP",
+        "Requirements: Production-ready LLM apps/AI agents used in daily operations; AI agent capabilities: tool use, evaluation, monitoring, reliability; Navigate enterprise security reviews with IT/InfoSec; Hire, manage, develop engineers/technical teams; Lead client engagements scoping through production; Strong Python and SQL; full-stack apps; Secure solutions in enterprise cloud/data environments; Work with non-technical stakeholders; consulting skills; Bachelor's CS/Engineering/quant or equivalent; Plus: finance/accounting processes, ERP, SOC 2, PE experience"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498404285/",
+      "image": "images/2026-12-12-pm/job-jobgether-director-applied-ai.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Ladders (for undisclosed IT-industry client)",
+      "summary": "Director, Marketing Data Science & AI, Ladders (for undisclosed IT-industry client) · Remote (US) · Posted 2 days ago as of Dec 12 PM · Salary: $203,600–$366,400 · Seniority: Not shown (Director title) · Industry: Information Technology (client); poster: Technology, Information and Internet · Years: 12+",
+      "bullets": [
+        "Tools: Machine learning; LLM applications",
+        "Requirements: 12+ yrs data science, applied AI, ML, or advanced analytics; Bachelor's or equivalent; Build/deploy production-grade ML models and LLM-powered applications; Apply data science to complex B2B technology challenges; Leadership in organizational transformation and innovation; Centralized marketing intelligence layer; prioritized DS roadmap; AI-first team"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498734347/",
+      "image": "images/2026-12-12-pm/job-ladders-director-marketing-data-science-ai.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Ladders (for undisclosed Retail & Consumer Goods client)",
+      "summary": "Senior Director, Data Science, Ladders (for undisclosed Retail & Consumer Goods client) · Remote (US) · Posted 2 days ago as of Dec 12 PM · Salary: $208,000–$416,000 · Seniority: Not shown (Senior Director title) · Industry: Retail & Consumer Goods (client); poster: Technology, Information and Internet · Years: 5-7 (with degree) or 9+",
+      "bullets": [
+        "Tools: Machine learning; Generative AI; NLP; Conversational AI",
+        "Requirements: Bachelor's/Master's with 5-7 yrs analytics, or 9 yrs related; Extensive ML, Generative AI, NLP; scalable AI solutions; Model development and production deployment; Long-term AI strategy; reusable capabilities across businesses; Lead globally distributed data science teams; AI safety, reliability, governance; Stakeholder communication; Conversational AI, speech recognition, predictive intelligence; experimentation frameworks"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498725474/",
+      "image": "images/2026-12-12-pm/job-ladders-sr-director-data-science.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    }
+  ]
+}
