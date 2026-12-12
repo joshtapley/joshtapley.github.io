@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-12-am",
+  "label": "Dec 12, 2026 (morning)",
+  "title": "LinkedIn digest — Sat Dec 12, 2026 (AM)",
+  "source": "Saturday morning: #FirstVizRedo kept rolling, with Luigi Cicciari, Ann Stolzman and Andy Holt each rebuilding their first Tableau Public viz as a data app. Fabiano Bete, David Nguyen and Matt Huff showed other ways to build and publish Data Apps (Claude Code to Tableau Cloud, mixed reality, the Tableau MCP .tskill). On the market side, Krishna Cheriath argues AI agents will replace the app stack, Ryan Dolley says BI isn't dead but enterprise BI licenses might be, and Jeroen Vanheeringen and Elvira Bekyrova show two ways to package data governance for the AI era. Five new jobs.",
+  "categoryNotes": {
+    "Jobs": "Five new roles."
+  },
+  "items": [
+    {
+      "author": "Luigi Cicciari (Tableau Ambassador, San Diego TUG co-leader), Dec 12",
+      "summary": "#FirstVizRedo: rebuilt his 2018 California alcohol-license maps as \"Last Call, California,\" a data app built with Tableau MCP and Claude, with vintage travel-poster styling. Users can explore all 58 counties, compare towns and take a daily trivia challenge. [Original viz](https://public.tableau.com/app/profile/luigi.cicciari/viz/CaliforniaActiveAlcoholBeverageControlLicenses/Dashboard1). 7 reactions, 3 comments.",
+      "url": "https://www.linkedin.com/posts/lcicciari_datafam-firstvizredo-firstvizredo-share-7537414012100169728-vDD2/",
+      "image": "images/2026-12-12-am/luigi-cicciari-firstvizredo.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Ann Stolzman (Tableau & data developer, 2026 Tableau Ambassador), Dec 12",
+      "summary": "#FirstVizRedo: redesigned her first Tableau Public dashboard (March 2016) as a dark \"Superstore Command Center\" data app with AI help; the before/after image shows how far layout and KPI design have moved. 7 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/posts/annstolzman_datafam-firstvizredo-trueconfessions-share-7537390515017793536-RzYr/",
+      "image": "images/2026-12-12-am/ann-stolzman-firstvizredo.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Andy Holt (Tableau Ambassador 2026–27), Dec 12",
+      "summary": "#FirstVizRedo: turned his 2018 trip map into an animated, 16-bit-game-style travelogue Data App built with Claude, with leg-by-leg postcards and a full story playback. A reminder that Data Apps have no layout limits, for better or worse. 4 reactions, 3 comments.",
+      "url": "https://www.linkedin.com/posts/andy--holt_datafam-firstvizredo-ugcPost-7537387319943876609-oK8U/",
+      "image": "images/2026-12-12-am/andy-holt-firstvizredo.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Fabiano Bete (Senior data planning analyst, Tableau), Dec 11",
+      "summary": "(In Portuguese) Two weeks of building Tableau Data Apps with Claude Code and publishing them to Tableau Cloud, where they inherit existing governance and permissions. Demo on AI-generated data for a sample paint company: what took days now takes hours. 8 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/posts/fabiano-bete-ba285476_tableau-tableaustudio-dataapps-ugcPost-7537317860432404482-9lDE/",
+      "image": "images/2026-12-12-am/fabiano-bete-dataapps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "David Nguyen (Data analytics leader, 3x Tableau DataDev Ambassador), Dec 11",
+      "summary": "His mixed-reality 3D Sydney (Tableau data plus an AI agent) now has an answer to \"how do I keep what I find in the headset\": findings go onto a canvas and become a Data App you can save and publish. Online session Tue Dec 15, 4:30 PM AEDT (Mon Dec 14, 9:30 PM PT). [Registration](https://lnkd.in/gqJWSvXm). 6 reactions, 0 comments, 2 reposts.",
+      "url": "https://www.linkedin.com/posts/davidnguyenau_tableau-datafam-mixedreality-ugcPost-7537321893754937344-gyxY/",
+      "image": "images/2026-12-12-am/david-nguyen-mixed-reality-dataapps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Matt Huff (AI, data & decision science leader, 2x Tableau Ambassador), Dec 11",
+      "summary": "#MakeoverMonday 3D viz on how differently people read probability words (\"likely,\" \"could happen\"), built as a data app through the Tableau MCP. Tip: load the .tskill file from Tableau Exchange into Claude. 10 reactions, 3 comments.",
+      "url": "https://www.linkedin.com/posts/mhuff04_makeovermonday-share-7537282866548989953-roLF/",
+      "image": "images/2026-12-12-am/matt-huff-makeovermonday-dataapp.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Krishna Cheriath (Chief Data & AI Officer), Dec 12",
+      "summary": "\"AI Agents Will Replace Your Application Stack,\" part 1 of a series: enterprises collapse SAP, Salesforce, BI tools (Tableau, ThoughtSpot, Spotfire) and homegrown apps into four layers: cloud, data, a full semantic layer, and AI agents. Packaged workflows give way to personalized ones. 10 reactions, 3 comments.",
+      "url": "https://www.linkedin.com/posts/krishnacheriath_ai-agents-will-replace-your-application-stack-share-7537476971572797440-gsXi/",
+      "image": "images/2026-12-12-am/krishna-cheriath-agentic-enterprise.png",
+      "category": "AI and the BI market",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Ryan Dolley (Data & analytics advisor, host of Super Data Brothers), Dec 11",
+      "summary": "\"BI isn't dead, but your current enterprise BI software might be\": quotes from his AI Lab podcast appearance on seven-figure Tableau license checks, the Gartner Magic Quadrant, and whether pre-AI query answers were ever right. 18 reactions, 6 comments.",
+      "url": "https://www.linkedin.com/posts/ryandolley_bi-isnt-dead-but-your-current-enterprise-share-7536839032777965568-xv0R/",
+      "image": "images/2026-12-12-am/ryan-dolley-bi-not-dead.png",
+      "category": "AI and the BI market",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Jeroen Vanheeringen (Director, Data & AI Platforms), Dec 10",
+      "summary": "Finance, Sales and Ops each report a different revenue number, and AI makes it worse because Copilot picks one and sounds sure. He packaged the fix as a paid playbook: agree on your top 10 KPI definitions in 30 days, give each an owner, then point AI at that version. [Free sample](https://lnkd.in/gwu_z7Ut). 6 reactions, 22 comments.",
+      "url": "https://www.linkedin.com/posts/jeroenvanheeringen_finance-says-revenue-was-420m-sales-says-share-7536241632975880192-naz0/",
+      "image": "images/2026-12-12-am/jeroen-vanheeringen-kpi-definitions.png",
+      "category": "AI and the BI market",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Elvira Bekyrova (Head of Data, Glow25), Dec 11",
+      "summary": "Published a public repo of data standards packaged as reusable Claude skills; the first, \"data-conventions,\" covers analytics-friendly database design (naming, consistency, types, safe schema changes) so data is fixed at the source. 31 reactions, 6 comments.",
+      "url": "https://www.linkedin.com/posts/elvirabekyrova_designing-better-data-from-day-one-as-more-share-7537132232050880513-W16E/",
+      "image": "images/2026-12-12-am/elvira-bekyrova-data-standards.png",
+      "category": "AI and the BI market",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Also seen without a captured permalink",
+      "summary": "several posts on Microsoft turning Copilot on by default in Power BI (Scott Fiene, Kevin W., Jignesh Bhojani) and Leon Gordon's article on who can edit Power BI models once AI agents connect; Abed Habli's \"dashboards are dead\" Metabase data app with write-back; Yves Mulkers on Databricks Genie accuracy (63% to 86% with clinical vocabulary); Dhruv Malik on Snowflake onboarding an AI agent as an analyst; Paras Doshi's \"kill 90% of dashboards.\" Also: Iryna Demko's first Ukraine Tableau User Group ([post](https://www.linkedin.com/posts/iryna-demko_tableauauzauqauwaugavtautauxaviauqauuavk-share-7537241275272474625-Pc8t/)) and Polar Analytics launching its own, unrelated \"Data Apps\" product ([post](https://www.linkedin.com/posts/david-dokes_introducing-data-apps-by-polar-analytics-ugcPost-7536422079169015808-3rDM/)).",
+      "category": "AI and the BI market",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Revolution Medicines",
+      "summary": "Vice President, Global Medical Affairs Engagement, Analytics and Capabilities, Revolution Medicines · United States (Remote) · Reposted Dec 12 (3 hours ago) · $294,000–$367,000 base · VP (reports to Head of Global Medical Affairs) · Biotechnology (oncology)",
+      "bullets": [
+        "Requirements: >15 years progressive leadership in biotech/pharma Medical Affairs; advanced degree (MD/PharmD/PhD preferred); Build global medical analytics & insights function; dashboards and decision-support tools; Medical impact & performance measurement framework; Digital medical capabilities and AI deployment roadmap with IS; External engagement, global congress planning, medical launch excellence; Build five reporting functions; budgets, governance; Experience with global/regional/country Medical Affairs; oncology preferred."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4492877186/",
+      "image": "images/2026-12-12-am/job-revolution-medicines-vp-medical-affairs-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Life360",
+      "summary": "VP, AI Transformation, Life360 · United States (Remote-first) · Dec 11 (14 hours ago) · Not listed · VP (reports to Chief People Officer) · Technology / consumer mobile",
+      "bullets": [
+        "Requirements: Led digital/technology transformation of org with 700+ employees; Company-wide AI-native strategy and roadmap; starts as IC executive; AI security, privacy, governance with CISO/Privacy Council; AI platform/tooling direction with Engineering; Change management, org design, employee AI fluency with People team; Measurement of adoption, productivity, quality, efficiency; Nice: NIST AI RMF / ISO 42001, LLM/ML in production incl. evals and cost management, board communication."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4501540837/",
+      "image": "images/2026-12-12-am/job-life360-vp-ai-transformation.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Eliassen Group (for an undisclosed client)",
+      "summary": "AI Strategy Director, Eliassen Group (for an undisclosed client) · United States (Remote) · Reposted Dec 11 (23 hours ago) · $160K–$256.6K · Director (reports to CIO) · Staffing (client undisclosed)",
+      "bullets": [
+        "Requirements: Own enterprise AI strategy; prioritize use cases with success metrics; Evaluate emerging AI tech and foundation models; Partner with data science, engineering, IT; AI governance, compliance, ethics; model lifecycle management and monitoring; 8+ years tech strategy/IT leadership incl. 3+ years AI/ML; BS CS/Eng, Master's preferred; W2."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4483052533/",
+      "image": "images/2026-12-12-am/job-eliassen-ai-strategy-director.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Merck",
+      "summary": "Dir/Sr. Dir, PCAS Data Strategy, Modeling & Data Product Enablement, Merck · Hybrid · Dec 12 (9 hours ago) · $190,800–$300,300 · Director / Senior Director · Pharmaceuticals",
+      "bullets": [
+        "Requirements: Lead Patient Support Services data strategy & data product portfolio (product-management approach); 10+ years pharma/biotech/healthcare; 5+ years leading cross-functional programs/data products/teams; US patient support/specialty pharma ecosystem: HUB services, specialty pharmacies, copay, adherence, patient journey data; Gross-to-net mechanics (copay, free goods, bridge, PAP); affordability & program economics data product; Vendor data requirements, external data feeds, SLAs, data quality/reconciliation; HIPAA, PHI, consent management, tokenization, privacy-by-design, data governance; Data exchange specs, mappings, dictionaries, lineage, SOPs; Advanced analytics, BI, data visualization, data modeling, data engineering, Databricks; Preferred: cloud data platforms, AI-enabled data products, AI-assisted dev, Agile, specialty/rare/oncology launches, GTN finance partnership; Travel 10%, visa sponsorship yes; Req R431566."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4501582303/",
+      "image": "images/2026-12-12-am/job-merck-dir-srdir-pcas-data-strategy.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Merck",
+      "summary": "Assoc. Dir, D&A Strategy (Data Strategy, Oncology), Merck · Hybrid · Dec 11 (15 hours ago) · $156,900–$247,000 · Associate Director · Pharmaceuticals",
+      "bullets": [
+        "Requirements: Commercial data strategy for US Oncology (Digital Human Health, DSPI team); Knowledge of 1st/2nd/3rd party commercial data assets (HCP, consumer, payer, patient, account); Data needs assessments, gap prioritization, data acquisition/partnerships; Data innovation analytics: data quality assessments, fit-for-purpose analyses, PoC use cases; Gen AI data solutions enablement; oncology launch experience; MDM partnership; vendor management; BS required (MBA/MS/PhD plus); preferred EMR/EHR and claims data experience; Travel 10%, no visa sponsorship; Req R406330."
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4501531492/",
+      "image": "images/2026-12-12-am/job-merck-assoc-dir-da-strategy.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
