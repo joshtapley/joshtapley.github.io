@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-15-pm",
+  "label": "Dec 15, 2026 (evening)",
+  "title": "LinkedIn digest — Tue Dec 15, 2026 (PM)",
+  "source": "Tableau Data Apps went GA on Tableau Next today, and the DataFam answered with builds: Sumit Rathore's cinematic Mercedes-Benz app, Hiroaki Morita's 1930 Tokyo survey app, Merlijn Buit's Infotopics extension skill, and Salah Eddine El Ghachi's Dataskera AI app builder. Tom Thevelein and Kevin Kent add two angles on AI analytics: certified metrics and analyst flow. Five new Director-level jobs round it out.",
+  "categoryNotes": {
+    "Jobs": "Five new Director-level roles."
+  },
+  "items": [
+    {
+      "author": "Tableau (Tableau company page), Dec 15",
+      "summary": "Official announcement: Tableau Data Apps are now generally available on Tableau Next. You can vibe-code custom analytics apps from Slack or any agent through MCP, then publish and share them on live, governed data, hosted by Salesforce. 17 reactions, 5 reposts.",
+      "url": "https://www.linkedin.com/posts/go-from-prompt-to-production-with-tableau-ugcPost-7538688628139544579-_lg3/",
+      "image": "images/2026-12-15-pm/tableau-data-apps-ga.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Sumit Rathore (Analytics Manager, Tableau Ambassador), Dec 15",
+      "summary": "Built \"Mercedes-Benz: The Legacy of Innovation,\" a Tableau data app for a fan project: an auto-playing 140-year timeline, a 3D cover flow of the 2026 line-up, engine sounds, and sourced head-to-head competitor figures. A good look at how cinematic a Data App can get. Tableau Public link in the post. 14 reactions, 1 comment, 4 reposts.",
+      "url": "https://www.linkedin.com/posts/rathoresumit_tableau-tableaupublic-datafam-ugcPost-7538648729201901568-CvMR/",
+      "image": "images/2026-12-15-pm/sumit-rathore-mercedes-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Hiroaki Morita (BI Engineering, data analysis), Dec 15",
+      "summary": "Turned a 1930 Tokyo street-life survey (\"Modernology\") into a polished, bilingual Tableau Data App: KPI tiles, a clothing bar chart and a survey map showing only 8% of Ginza women wore Western dress. Tableau Public link in the post. 5 reactions.",
+      "url": "https://www.linkedin.com/posts/hiroaki-morita_tableau-tableaudataapps-share-7538623337049042944-Jcej/",
+      "image": "images/2026-12-15-pm/hiroaki-morita-modernology-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Merlijn Buit (CTO, Infotopics; Tableau Visionary Hall of Fame), Dec 15",
+      "summary": "Now live: a skill file on the Tableau Exchange lets Tableau Agent build Data Apps from Infotopics \"Apps for Tableau\" extensions as deterministic building blocks (video demo). 17 reactions, 2 reposts.",
+      "url": "https://www.linkedin.com/posts/merlijn-buit_tableau-dataapps-extensions-ugcPost-7538547579941306369-_zIm/",
+      "image": "images/2026-12-15-pm/merlijn-buit-infotopics-data-apps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Salah Eddine El Ghachi (Analytics Engineer, Dataskera), Dec 15",
+      "summary": "Launched Dataskera AI for Tableau: describe an analytics app in one sentence and it assembles filters, KPIs and charts inside Tableau from 50+ prebuilt components and your design system, using your choice of model (Claude, OpenAI, Mistral, Gemini). The AI assembles vetted charts rather than writing code on the fly. 17 reactions, 9 comments, 3 reposts.",
+      "url": "https://www.linkedin.com/posts/salah-eddine-el-ghachi-669801142_tableau-ai-ugcPost-7538611761063579648-KaBL/",
+      "image": "images/2026-12-15-pm/dataskera-ai-tableau-apps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Kyle Massey (Lead Tableau Developer Advocate), Dec 14",
+      "summary": "Recap of the Tableau Learning Fest EMEA roadshow (Frankfurt, Amsterdam, London): two days of hands-on sessions per city on Tableau Studio, Data Apps, Headless BI and Tableau Knowledge. 59 reactions, 4 comments, 1 repost.",
+      "url": "https://www.linkedin.com/posts/kylejmassey_learningfest-tableauuncharted-datafam-ugcPost-7538251502369275904-fA-h/",
+      "image": "images/2026-12-15-pm/kyle-massey-learningfest-data-apps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Also on Data Apps",
+      "summary": "Andy Kriebel's free webinar on Tableau Studio and Data Apps, Tue Dec 22, 10 AM ET ([post](https://www.linkedin.com/posts/andykriebel_free-webinar-tableau-studio-data-apps-share-7538543234319323136-2OSN/)); P A T H's Portuguese how-to on building a Data App by chatting with Tableau Agent ([post](https://www.linkedin.com/posts/tableau-wearedatapeople-datafam-share-7538641939261386752-Qf6Z/)); Rochelle Lostumbo on apps replacing dashboards as the analytics front end ([post](https://www.linkedin.com/posts/rlostumbo_tableau-tableaunext-agenticai-share-7538682909206085633-O2X2/)).",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Tom Thevelein (Technical Lead, Aivix), Dec 15",
+      "summary": "Claude Data is live, but ask \"What was our revenue last quarter?\" four ways and you can get four numbers. The underrated feature is certified queries: the data team signs off a definition once and people and agents reuse it. Cites Anthropic's own data team going from 21% to about 95% accuracy with governed data and context. 20 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/posts/tom-thevelein-8571498b_claudedata-claude-databricks-share-7538513756805480448-4Cvy/",
+      "image": "images/2026-12-15-pm/tom-thevelein-claude-data-certified-queries.png",
+      "category": "AI and analytics",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Kevin Kent (Principal Data Scientist, Microsoft), Dec 15",
+      "summary": "Agent-assisted analysis brings waiting and context switching that break the \"flow\" of exploring data; he is considering going back to hand-coded notebooks for EDA and asks how others keep flow. 20 reactions, 7 comments.",
+      "url": "https://www.linkedin.com/posts/kentmkevin_one-reason-why-i-pursued-data-science-as-share-7538667474787942400-Lfp4/",
+      "image": "images/2026-12-15-pm/kevin-kent-agent-flow.png",
+      "category": "AI and analytics",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Dexcom",
+      "summary": "Head of Global Commercial Operations & Analytics, Dexcom · United States · Remote (home office; hybrid option if within ~75 mi of a Dexcom site; travel 15-25%) · Posted 23 hours ago as of Dec 15 PM · Salary: $237,490 - $307,340 · Seniority: Not shown (Director-level title per JD: 'Sr. Director, Commercial Operations & Analytics') · Industry: Medical devices / health technology (CGM) · Years: 17+ industry; 13+ leadership",
+      "bullets": [
+        "Tools: CRM; BI tools (unspecified); AI/ML, generative AI, agentic tech",
+        "Requirements: 17+ yrs industry experience (Bachelor's), preferably med device/biotech/pharma/healthcare; 13+ yrs successful leadership management experience in relevant industry; Progressive experience across Commercial Ops, Sales Ops, Commercial Excellence, Commercial Analytics, Strategy; Deep expertise: sales force effectiveness, performance mgmt, segmentation & targeting, territory design, resource deployment, commercial analytics; Strong knowledge of CRM, business intelligence, commercial data, sales tech ecosystems; Working knowledge of AI/ML, generative AI, predictive analytics, agentic technologies; Partner with Data Science/IT to deploy analytical and technology solutions; Own Global Sales Incentive Compensation program end-to-end; Build integrated suite of KPIs, dashboards, self-service tools; move from descriptive to diagnostic/predictive/prescriptive; Integrated commercial performance management framework; evolve MBRs/QBRs toward diagnosis and action; Forecasting/scenario planning with Finance; sales force sizing, quota setting; Own commercial roadmap for AI/ML/agentic capabilities with governance and human oversight; Executive communication, influence, transformation/change management"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4502258191/",
+      "image": "images/2026-12-15-pm/job-dexcom-head-commercial-ops-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Alignment Health",
+      "summary": "Remote Sr. Director, Healthcare Analytics, Alignment Health · United States · Remote · Posted 40 minutes ago as of Dec 15 PM · Salary: $172,364 - $258,547 · Seniority: Not shown (Sr Director title) · Industry: Medicare Advantage / health insurance · Years: 10+ (6+ leadership)",
+      "bullets": [
+        "Tools: SQL; R or Python; claims/enrollment/provider data",
+        "Requirements: 10+ yrs healthcare analytics, actuarial science, medical economics, statistics/econometrics or related quantitative field; 6+ yrs people and/or matrix leadership incl. senior ICs and cross-functional executives; Track record delivering program evaluation used for operational/financial decisions; Bachelor's in quantitative field; advanced degree preferred (MS/PhD stats, biostats, econ, public health); Actuarial credential preferred (ASA/FSA); Required: propensity score methods; difference-in-differences (parallel trends, event studies); Strong statistical modeling and inference; Advanced proficiency with healthcare data (medical/pharmacy claims, enrollment, provider, UM feeds); SQL required; R or Python strongly preferred, production-quality code and reusable pipelines; Deep understanding of healthcare financing and value-based care measurement; Executive communication; governance/standardization (definitions, lineage, reproducibility, analytic QA); Desired: demand modeling, panel/longitudinal, survival analysis; Medicare Advantage Stars, RAF/HCC, benefit design economics; Supervises assigned staff (recruit, train, appraise)"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4500789277/",
+      "image": "images/2026-12-15-pm/job-alignment-health-sr-director-healthcare-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Jobgether (for undisclosed partner)",
+      "summary": "Director, Data & Analytics, Jobgether (for undisclosed partner) · United States · Remote · Posted 10 hours ago as of Dec 15 PM · Salary: $185,000-$220,000 base · Seniority: Not shown (Director title; reports to VP of IT) · Industry: Not shown (subscription/DTC/ecommerce/connected fitness preferred) · Years: 8+ (3+ leading teams)",
+      "bullets": [
+        "Tools: Tableau; Snowflake; dbt; Fivetran; LookML; Cube; MCP; Cortex; Claude Code / Cursor; SAP; Salesforce",
+        "Requirements: 8+ yrs data engineering, analytics engineering, or analytics incl. 3+ yrs leading data teams; Hiring, developing, retaining technical talent; Deep hands-on Snowflake in production (RBAC, masking/row-access policies, cost mgmt); Strong dbt and Fivetran; build/buy/consolidate judgment; Semantic layers and governed metrics (dbt Semantic Layer, Snowflake semantic views, LookML, Cube); AI-forward development: daily AI coding agents; standards for review/test/docs; Hub-and-spoke / federated data operating model; community of practice; Business acumen and senior stakeholder management; BI standards using Tableau or comparable (dashboard rationalization, license mgmt); Preferred: subscription/DTC/ecommerce/connected fitness/consumer hardware; Preferred: Snowflake Cortex Analyst/Agents or MCP connections to governed data; Advantage: SAP, Salesforce, GL/month-end/forecast data; Preferred: data privacy/PII/GDPR with Legal & InfoSec; vendor contracts/consumption budgets; Preferred: Snowflake SnowPro Advanced or Tableau certification"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4501479195/",
+      "image": "images/2026-12-15-pm/job-jobgether-director-data-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Tableau",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Care Continuity",
+      "summary": "Director of Data & Analytics, Care Continuity · United States · Remote · Posted 3 hours ago as of Dec 15 PM · Salary: $150,000-$190,000 + equity · Seniority: Not shown (Director title) · Industry: Healthcare technology (patient navigation) · Years: 8+ (3+ leadership)",
+      "bullets": [
+        "Tools: SQL; Python; Databricks (DLT, Unity Catalog); Power BI / Fabric (nice to have); Azure",
+        "Requirements: 8+ yrs data engineering, analytics engineering, BI or related; 3+ yrs leading multidisciplinary technical teams (analytics engineers, BI devs, analysts, data engineers); Track record diagnosing and leading change, incl. unpopular decisions; Hands-on SQL, Python, data modeling, cloud data platforms / lakehouse; Data warehousing, semantic modeling, BI best practices; Development standards, testing, scalable delivery (SDLC); Experience with AI-assisted development tools; Executive communication; Strongly preferred: healthcare data (ADT, CCD/HL7, claims), PHI/HIPAA; Strongly preferred: Databricks incl. Delta Live Tables and Unity Catalog; Nice to have: Power BI and Microsoft Fabric; startup/SaaS; Azure/Azure DevOps; Own governance, data contracts, semantic layer strategy; lead Databricks migration"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4502753056/",
+      "image": "images/2026-12-15-pm/job-care-continuity-director-data-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "FXI",
+      "summary": "Director, Data Governance and Analytics, FXI · Radnor, PA · Hybrid (Mon, Tue, Thu on-site) · Posted 22 hours ago as of Dec 15 PM · Salary: Not shown · Seniority: Not shown (Director; reports to CIO; leads ~9 people across Master Data, BI, AI teams) · Industry: Manufacturing (foam products) · Years: 8+ (3+ leadership)",
+      "bullets": [
+        "Tools: SAP; AecorSoft; Azure data lake; Microsoft Fabric (planned); Power BI / Copilot in Power BI (preferred)",
+        "Requirements: 8+ yrs data management incl. 3+ yrs leading data governance or master data teams; Hands-on master data governance in manufacturing ERP, ideally SAP; Working knowledge of DAMA-DMBOK; stood up governance program; Data quality rules, business glossary, data catalog, metadata mgmt; Strong understanding of reporting layer (data models, semantic models, self-service BI); Executive and plant/office communication; Bachelor's in IS, business, supply chain, engineering or equivalent; Preferred: AI data readiness (Copilot, retrieval, agent projects); Preferred: Azure data services, Power BI, Microsoft Fabric; Preferred: data classification, row/column security, retention; multi-plant manufacturing; No visa sponsorship"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4502284403/",
+      "image": "images/2026-12-15-pm/job-fxi-director-data-governance-analytics.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
