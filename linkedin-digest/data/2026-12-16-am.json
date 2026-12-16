@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-16-am",
+  "label": "Dec 16, 2026 (morning)",
+  "title": "LinkedIn digest — Wed Dec 16, 2026 (AM)",
+  "source": "Tableau Data Apps moved from launch to practice: Neil Richards and Steve Adams are packaging Data Apps adoption as a consulting offer, Steve published his sketch-to-app write-up, and Paul Morgan built PARALLEL, a playable business digital twin. Wiiisdom launched evals for analytics agents, and two polished builds show the dashboard-to-data-app shift outside Tableau (Power BI and Databricks). Five new Director-to-VP data and analytics jobs round it out.",
+  "categoryNotes": {
+    "Jobs": "Five new Director-to-VP data, analytics and AI roles."
+  },
+  "items": [
+    {
+      "author": "Neil Richards (Tableau Visionary Hall of Fame; author, \"Questions in Dataviz\"), Dec 16",
+      "summary": "Neil and Steve Adams (The Insights Collective) are taking Tableau Data Apps on the road as a consulting and workshop offer, looking for Q1 2027 pilots. The reshared post shows a dark, polished Tableau Public data app built on synthetic car-dealer data (service absorption KPIs, store ranking, trend and map). 1 reaction, 1 comment.",
+      "url": "https://www.linkedin.com/posts/neilrichards1_steve-adams-and-i-are-taking-our-skills-and-share-7538948791807283200-SsyA/",
+      "image": "images/2026-12-16-am/neil-richards-data-apps-consulting.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Steve Adams (AI Enablement Trainer & Consultant, VizDJ), Dec 16",
+      "summary": "Tableau Bites #365 writes up his sketch-to-data-app build: what a Tableau data app is, the four things you need, the exact prompt he used, and the open questions. He notes Data Apps are moving to general availability on Cloud and Server. The same issue also covers what design.md changes in Data Apps and Tableau MCP agent best practices. 4 reactions.",
+      "url": "https://www.linkedin.com/posts/steveadamstableautrainer_tableaubites-theinsightscollective-tableaudataapp-ugcPost-7538585741459914752-TRAV/",
+      "image": "images/2026-12-16-am/steve-adams-sketch-to-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Paul Morgan (Tableau Solution Engineer, Salesforce), Dec 15",
+      "summary": "Built PARALLEL, a Tableau Data App that works as a playable digital twin of a business: find $20M of savings, watch a simulated city's routes and capacity react, then rewind and compare two alternative futures side by side. The first of a series of \"art of the possible\" Data App experiments. 6 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/posts/paulmorgan_tableau-tableau-dataapps-share-7538818553156890624-HJIH/",
+      "image": "images/2026-12-16-am/paul-morgan-parallel-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Matt Huff (AI, Data & Decision Science Leader; Tableau Ambassador), Dec 15",
+      "summary": "Used this week's #MakeoverMonday (New Year's resolutions on Twitter) to test the new Data Apps capabilities through Tableau MCP; AI helped craft the story and the sentiment analysis. The \"Midnight Resolutions\" clock-face design is a standout. Viz link in the comments. 10 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/posts/mhuff04_makeovermonday-dataviz-datafam-share-7538746723981070337-8m-0/",
+      "image": "images/2026-12-16-am/matt-huff-makeovermonday-tableau-mcp.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Nurudeen Abolarinwa (Data Analyst & Analytics Engineer; Tableau Ambassador), Dec 15",
+      "summary": "Recap of Tableau Uncharted London and the Learning Fest: Tableau Studio (build by chatting with Tableau Agent), Skills, Data Apps, Tableau Knowledge for agent context, and Headless Analytics. 17 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/posts/nurudeen-abolarinwa-079060182_datafam-tableau-datafam-ugcPost-7538800107438260224-ppkm/",
+      "image": "images/2026-12-16-am/nurudeen-tableau-uncharted-london.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "BigxData (Korean Tableau consultancy), Dec 15",
+      "summary": "Four industry scenarios for Tableau AI: manufacturing standardizes metric definitions in Tableau Knowledge, retail gives store managers a one-screen Data App for today's orders with row-level security, finance lets external agents build apps through Tableau MCP inside Tableau's permissions, and public sector uses Studio and Skills to cut repetitive reports. In Korean. 4 reactions, 1 comment, 1 repost.",
+      "url": "https://www.linkedin.com/posts/tableau-tomrzorxgai-tomrzorxgupqsqbsmcrxe-share-7538762246064254976-xB4u/",
+      "image": "images/2026-12-16-am/bigxdata-tableau-ai-industry-scenarios.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Emiliano Varrasi (Cloud Enterprise Account Executive, Salesforce), Dec 16",
+      "summary": "Reshares the Data Apps GA post with an adoption angle: the best analytics is the one people use, and Data Apps in Tableau Next, embedded in Agentforce, are the most convenient way to turn insight into action. 1 reaction.",
+      "url": "https://www.linkedin.com/posts/emilianovarrasi_most-conversations-about-agentic-analytics-ugcPost-7538883636964794368-Xgub/",
+      "image": "images/2026-12-16-am/emiliano-varrasi-data-apps-adoption.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Sebastien Goiffon (CEO & Founder, Wiiisdom), Dec 16",
+      "summary": "Launched Wiiisdom for Fabric Data Agents: \"evals for analytics agents,\" where the business defines key questions and correct answers and Wiiisdom keeps checking the agent still gets them right as data and models change. 5 reactions.",
+      "url": "https://www.linkedin.com/posts/goiffon-analytics-governance_im-excited-to-announce-wiiisdoms-latest-share-7538914783975178241-XEnP/",
+      "image": "images/2026-12-16-am/sebastien-goiffon-wiiisdom-agent-evals.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Jan Meskens (Data & AI Strategy Consultant, Sievax), Dec 16",
+      "summary": "Before connecting an agent to company documents, answer three ownership questions: which version counts, who decides, and who removes the rest. The agent will always answer, so make sure there is only one version to find. 25 reactions, 3 comments, 4 reposts.",
+      "url": "https://www.linkedin.com/posts/janmeskens_an-ai-agent-does-not-know-which-document-share-7538871898181529600-0KkP/",
+      "image": "images/2026-12-16-am/jan-meskens-agent-document-versions.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Chao Cai (Engineering, Databricks), Dec 13",
+      "summary": "Non-obvious uses of Databricks Genie One beyond ad hoc questions: drafting the next QBR from the last one, prepping for customer meetings from your calendar, and summarizing Slack or Teams channels, all schedulable as recurring jobs. 250 reactions, 16 comments, 24 reposts.",
+      "url": "https://www.linkedin.com/posts/chaocai_if-youre-only-using-genie-one-to-ask-data-share-7537872153812291584-3Fof/",
+      "image": "images/2026-12-16-am/chao-cai-genie-workflows.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Devin Solkov (Founder, Radiant Data Solutions), Dec 15",
+      "summary": "Power BI play-axis technique: an animated bubble chart that shows each store country moving from 2020 to 2025, with click-to-trace paths, on a clean Contoso store-performance report. Links to the MSSQLTips how-to and a live demo. 1 reaction.",
+      "url": "https://www.linkedin.com/posts/dsolkov1994_power-bi-play-axis-a-bubble-chart-that-lets-ugcPost-7538746430904152064-FG9e/",
+      "image": "images/2026-12-16-am/devin-solkov-powerbi-play-axis.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Ahmed Abouelnaga (Manager, Data Analytics & Reporting), Dec 15",
+      "summary": "\"From dashboard to data app\" in Power BI: a 4D construction-progress tower that fills zone by zone each month, plus S-curve, Gantt, SPI and an Action Center of late materials. The animation runs as DAX-generated CSS in an HTML Content visual to avoid re-querying. Live link in the post. 9 reactions, 3 comments.",
+      "url": "https://www.linkedin.com/posts/ahmed-abouelnaga-3a89b6199_powerbi-projectcontrols-4d-ugcPost-7538683909765566464-mKbS/",
+      "image": "images/2026-12-16-am/ahmed-abouelnaga-powerbi-tower-data-app.png",
+      "category": "Polished dashboards",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Sachin Makaram (Field Engineering, Databricks), Dec 14",
+      "summary": "Bay Area Home Market Explorer: a free public tool over 230 ZIP codes built end to end on Databricks (Lakeflow pipelines, Unity Catalog metric views as the semantic layer, an AI/BI dashboard with Genie), exported weekly to a public site. 41 reactions, 12 comments, 1 repost.",
+      "url": "https://www.linkedin.com/posts/sachinmakaram_databricks-bayarea-housingmarket-share-7538086606683938816-IF8X/",
+      "image": "images/2026-12-16-am/sachin-makaram-bay-area-housing-explorer.png",
+      "category": "Polished dashboards",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Deepali K. (Data Visualization Specialist), Dec 16",
+      "summary": "#TidyTuesday: \"Only Eight Women in a Century of Time Covers,\" a clean dot timeline of Time Person of the Year honorees by category, built in R. 7 reactions.",
+      "url": "https://www.linkedin.com/posts/deepali-kank_tidytuesday-rstats-dataviz-share-7538823156363567104-uKQn/",
+      "image": "images/2026-12-16-am/deepali-k-tidytuesday-time-covers.png",
+      "category": "Polished dashboards",
+      "tags": []
+    },
+    {
+      "author": "Careismatic Brands",
+      "summary": "VP, Enterprise Data, Analytics and AI, Careismatic Brands · United States (HQ Sherman Oaks, CA) · Remote (remote or hybrid at Sherman Oaks HQ; hybrid preferred) · posted 14 hours ago (as of Dec 16 AM) · Salary: $200,000-$230,000",
+      "bullets": [
+        "Seniority: not shown · Industry: not shown · Experience: 12+ years (5+ leading teams)",
+        "Tools: Azure Data Lakehouse; Azure Synapse; Microsoft Fabric; Power BI; Azure Logic Apps; Microsoft Dynamics D365 F&SCM (plus)",
+        "Requirements: Owns enterprise BI & analytics strategy, data platform & governance, and AI roadmap; Architect reference architecture/guardrails for agentic AI (orchestration, human-in-the-loop, security, observability); Modernize reporting and self-service analytics via Power BI and certified datasets; Lead lean internal team plus vendor-supported delivery (partner selection, SOWs, performance); Data governance, quality, privacy, responsible AI; own budget and ROI; Bachelor's required, Master's preferred; 12+ years in BI/data/analytics/AI incl. 5+ years leading teams and vendor delivery; Deep Microsoft data ecosystem architecture; data modeling/ETL/pipeline architecture; Production GenAI/agentic AI delivery; executive/C-suite communication"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4500794384/",
+      "image": "images/2026-12-16-am/job-careismatic.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Sedgwick",
+      "summary": "VP Data Analytics and Engineering, Sedgwick · Texas, United States · Remote · posted Reposted 20 hours ago (as of Dec 16 AM) · Salary not listed",
+      "bullets": [
+        "Seniority: not shown · Industry: not shown · Experience: 10 years",
+        "Tools: none named",
+        "Requirements: Set long-term vision/strategy/roadmap for Data Analytics; advisor to exec leadership on analytics, AI; Oversee enterprise analytics, BI, ML and AI solutions; predictive analytics, forecasting, operational reporting; Data governance standards; enterprise reporting accuracy; Client-facing: RFPs, executive reviews, industry representation; Lead directors, managers, data scientists, analysts, BI professionals; budgets and vendor evaluation; Bachelor's required; MBA/Master's strongly preferred; certs preferred; P&C insurance domain experience a must; Data science, forensic accounting and claims knowledge"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499536191/",
+      "image": "images/2026-12-16-am/job-sedgwick.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "CenExel",
+      "summary": "Head of Data & AI, CenExel · United States · Remote · posted 23 hours ago (as of Dec 16 AM) · Salary not listed",
+      "bullets": [
+        "Seniority: not shown · Industry: not shown · Experience: not stated",
+        "Tools: Microsoft Dynamics CRM; Dataverse; Power BI (familiarity helpful)",
+        "Requirements: Reports to CTO; build initial offshore team of 8-10; Own enterprise data platform roadmap/architecture; pipelines from Dynamics CRM/Dataverse; Lead applied AI lifecycle (Recruiter AI patient matching first); Oversee enterprise reporting standards and dashboards across recruitment, operations, Finance; Hands-on data architecture/engineering on Microsoft data platform; Led a technical team and taken an ML/AI solution to production; Preferred: offshore leadership; healthcare/regulated industry; FDA/ICH/GCP adherence"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4500355420/",
+      "image": "images/2026-12-16-am/job-cenexel.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Industrial Applied Technologies",
+      "summary": "Vice-President of Data Analysis, Industrial Applied Technologies · United States · Remote · posted 15 hours ago (as of Dec 16 AM) · Salary not listed",
+      "bullets": [
+        "Seniority: not shown · Industry: not shown · Experience: several years",
+        "Tools: none named",
+        "Requirements: Strategic and operational ownership of data analytics function; KPIs; Lead multidisciplinary team; prioritize analytics projects; Reporting systems and dashboard structures; advise senior management; Operational/safety data from cleaning, maintenance, emergency response ops; Statistics, data modeling & architecture, BI/reporting experience; Bachelor's or advanced degree in Data Science/Statistics/CS/IE; several years experience"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4502777684/",
+      "image": "images/2026-12-16-am/job-industrial-applied.png",
+      "category": "Jobs",
+      "tags": []
+    },
+    {
+      "author": "Jobgether (for a healthcare-tech client)",
+      "summary": "Director of Data & Analytics, Jobgether (for a healthcare-tech client) · United States · Remote · posted 21 hours ago (as of Dec 16 AM) · Salary: $150,000 to $190,000",
+      "bullets": [
+        "Seniority: not shown · Industry: not shown · Experience: 8+ years (3+ leading)",
+        "Tools: SQL; Python; Databricks (Delta Live Tables, Unity Catalog); Power BI / Microsoft Fabric (nice to have); Azure / Azure DevOps",
+        "Requirements: Lead analytics engineering, BI and data engineering teams; own data platform technical direction; Databricks lakehouse migration; governance and semantic layer; self-service analytics; 8+ years in data/analytics engineering/BI; 3+ years leading technical teams; Hands-on SQL, Python, data modeling; AI-assisted dev tools; Preferred: healthcare data (ADT, HL7, claims), HIPAA"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4501489728/",
+      "image": "images/2026-12-16-am/job-jobgether.png",
+      "category": "Jobs",
+      "tags": [
+        "Power BI",
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
