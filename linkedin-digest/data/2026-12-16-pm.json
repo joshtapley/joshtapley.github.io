@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-16-pm",
+  "label": "Dec 16, 2026 (evening)",
+  "title": "LinkedIn digest — Wed Dec 16, 2026 (PM)",
+  "source": "Tableau Data Apps builders are now measuring the work: Will Sutton built an AI harness that critiques and rebuilds a viz as a Data App and published the time and token cost, Maureen Schley built the same bike-commute story as a native dashboard and as a data app, Eric Summers' Omni-Search skill is now listed on the Tableau Exchange, and Johan de Groot warns about \"satisficing\" with AI-built apps. On the AI and BI side: Ellie Fields argues governed data apps beat warehouse data agents, Ryan Dolley makes the case for analytics-as-code, Shubham Srivastava lists the data engineering that text-to-SQL agents need, and Oleg Agapov names three analytics engineering skills for 2027. Three new Director-to-VP data and analytics jobs round it out.",
+  "categoryNotes": {
+    "Jobs": "Three new Director-to-VP data, analytics and AI roles."
+  },
+  "items": [
+    {
+      "author": "Will Sutton (Iron Viz Champion 2022; Tableau Visionary and AI Consultant), Dec 16",
+      "summary": "For #FirstVizRedo he built an AI harness that runs a Tableau Public viz through VizCritiquePro, has an AI sub-agent rebuild it as a Data App, then runs 3 critique-and-improve loops. Result: a score of 86 vs 72 for his original, in 2h 59m and about $30.50 of Claude tokens (his targets were 1h and $10). He says the harness still lacks domain expertise. 26 reactions, 5 comments, 2 reposts.",
+      "url": "https://www.linkedin.com/posts/will-sutton-14711627_firstvizredo-datafam-ugcPost-7538788001703829505-1p9c/",
+      "image": "images/2026-12-16-pm/will-sutton-data-app-harness.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Maureen Schley (Lead Solutions Engineer, Tableau), Dec 16",
+      "summary": "Same data, two builds: 555 logged bike rides shown as a native six-dashboard Tableau workbook (written by Claude inside Desktop through a third-party connection, \"puppet mode\") and as a custom animated data app designed and coded in Claude, then embedded in a workbook. Both are linked on Tableau Public. 14 reactions, 2 comments.",
+      "url": "https://www.linkedin.com/posts/maureenschley_tableau-tableaupublic-dataviz-ugcPost-7539020833789288450-_YqN/",
+      "image": "images/2026-12-16-pm/maureen-schley-native-vs-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Eric Summers (rebuilds Tableau dashboards as data apps; 2x Tableau Ambassador), Dec 16",
+      "summary": "Follow-up to his Dec 6 Omni-Search post: Tableau listed his Omni-Search skill among its new partner skills on the Exchange. It replaces the filter sidebar in a data app with one search box (typing \"west phones\" picks Region and Sub-Category at once; tolerant of case, accents and typos), and ships inside the workbook with no new permissions or network calls. Demo: Superstore rebuilt as a data app (https://www.tableauops.com/data-apps/superstore-overview/index.html); Exchange listing https://exchange.tableau.com/products/1246. 26 reactions, 3 comments.",
+      "url": "https://www.linkedin.com/posts/ericsummers_got-data-app-skills-yes-i-do-tableau-share-7538862618573422592-o3lc/",
+      "image": "images/2026-12-16-pm/eric-summers-omnisearch-skill.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Johan de Groot (Data & Visualisation Consultant; Tableau Visionary), Dec 16",
+      "summary": "\"Satisficing\" with AI-built Data Apps: they look finished in minutes, but the calculations sit in code instead of readable pills, and a wrong number can look very convincing. Expertise shifts to understanding the data, good viz practice and critically checking the result. Links to his explainer on what Data Apps are and what you give up. 4 reactions, 1 comment.",
+      "url": "https://www.linkedin.com/posts/johandegroot_tableau-datavisualization-ai-share-7539055493282029568-6Iob/",
+      "image": "images/2026-12-16-pm/johan-de-groot-satisficing.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Ellie Fields (Ridge AI; AI-native data apps), Dec 16",
+      "summary": "Argues that a data agent on a warehouse is a bad strategy for most business users (people don't trust the answers), and that Claude Dashboards drop too much data to drill into. Governed data apps that are deep and wide but limited to one domain (dashboard + data agent + row-level data) are how to deploy AI analytics at scale. 11 reactions, 10 comments, 1 repost.",
+      "url": "https://www.linkedin.com/posts/elliefields_a-data-agent-on-a-data-warehouse-is-a-bad-share-7539024853115355136-W9Lw/",
+      "image": "images/2026-12-16-pm/ellie-fields-data-apps-vs-agents.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Ryan Dolley (Solo Data & Analytics Advisor; host, Super Data Brothers), Dec 16",
+      "summary": "Analytics-as-code (versioned in git, like Evidence) is now the easiest way to build data apps with AI: agents can copy, diff and revert it, one reusable header, filter bar and KPI snippet can feed any number of reports, and custom visuals are just more code. Shows a dark \"Super Data Store\" sales dashboard. 40 reactions, 3 comments, 3 reposts.",
+      "url": "https://www.linkedin.com/posts/ryandolley_analytics-as-code-has-gone-from-a-cool-niche-share-7538617662550167553-fMBb/",
+      "image": "images/2026-12-16-pm/ryan-dolley-analytics-as-code.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Shubham Srivastava (Principal Data Engineer, Microsoft CoreAI), Dec 16",
+      "summary": "Text-to-SQL agents fail on old data problems, not SQL. His five fixes: certified tables, one definition per metric in a semantic layer, column descriptions, freshness metadata, and an eval set of 50 business questions with known answers. 135 reactions, 10 comments, 4 reposts.",
+      "url": "https://www.linkedin.com/posts/shubham-srivstv_senior-csv-mover-is-now-leading-the-ai-transformation-share-7538997800785686528-VjmB/",
+      "image": "images/2026-12-16-pm/shubham-srivastava-text-to-sql.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Oleg Agapov (Senior Analytics Engineer, Clarity), Dec 16",
+      "summary": "With AI doing the SQL and docs, analytics engineering in 2027 needs three skills: problem framing and system design, verification and auditing, and agentic orchestration (multi-step workflows, autonomous agents, worktrees, CLIs). 231 reactions, 16 comments, 7 reposts.",
+      "url": "https://www.linkedin.com/posts/oleg-agapov_analytics-engineering-in-2027-will-be-different-share-7538824901571461120-zQp0/",
+      "image": "images/2026-12-16-pm/oleg-agapov-analytics-engineering-2027.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Sunita Jangid (Data Analyst), Dec 16",
+      "summary": "Switched from .pbix to .pbip so Claude Code (with the Power BI MCP server, in VS Code) can read and edit the semantic model and report pages as text files; benefits are Git history, bulk measure edits and AI help on visuals, with honest notes that results depend on prompt quality. 60 reactions, 9 comments, 3 reposts.",
+      "url": "https://www.linkedin.com/posts/sunita-jangid-7a238b216_powerbi-dataanalytics-claudecode-share-7538355909916278784-46XH/",
+      "image": "images/2026-12-16-pm/sunita-jangid-pbip-ai.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Amal BEN REBAI (Microsoft Data Platform MVP), Dec 16",
+      "summary": "New Power BI Desktop button: Home > Open in VS Code > Open with GitHub Copilot and the Power BI authoring plugin, and reloading external PBIP changes is now generally available. 27 reactions.",
+      "url": "https://www.linkedin.com/posts/amal-ben-rebai-9b529a159_powerbi-githubcopilot-vscode-share-7538981263609716736-C5N0/",
+      "image": "images/2026-12-16-pm/amal-ben-rebai-pbip-copilot-launcher.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Jasmin Simader (Microsoft MVP, Power BI and Fabric), Dec 16",
+      "summary": "After testing Power BI Apps on a website analytics dashboard, she missed the checks Power BI gives you (filter context, DAX queries, model relationships) and asks whether BI is getting easier to build but harder to trust. Her article adds an \"AI-Assisted BI Decision Matrix\" for choosing between Power BI, Fabric Apps or a hybrid (English and German). 20 reactions, 2 comments, 1 repost.",
+      "url": "https://www.linkedin.com/posts/jasmin-simader_power-bi-is-built-the-way-it-is-for-a-reason-share-7539009674533113856-cVro/",
+      "image": "images/2026-12-16-pm/jasmin-simader-ai-bi-decision-matrix.png",
+      "category": "AI and BI techniques",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Jobgether (for an unnamed talent-acquisition-tech partner)",
+      "summary": "Senior Director - Client Data Solutions, Jobgether (for an unnamed talent-acquisition-tech partner) · United States · Remote · posted 8 hours ago (as of Dec 16 PM) · Salary not listed",
+      "bullets": [
+        "Seniority: Director · Industry: Staffing and Recruiting / HR tech · Experience: 8+ years (5+ leading teams, managing managers)",
+        "Tools: AWS; Microsoft Azure; Apache Airflow; Docker; Python (Pandas); Snowflake; PostgreSQL; Redis; DynamoDB; Smartsheet; Lucidchart",
+        "Requirements: Lead, mentor and scale Data Engineering, Integration Engineering and Client Reporting teams; lead leaders (managing managers); Define and execute client data and integration strategy (platforms, integrations, reporting enablement); Establish KPIs for platform performance, reporting adoption, data quality, reliability, business impact; Partner with Product, AI Engineering, Client Services executives; Set technical direction for data architecture, integration patterns, platform design; engineering governance; Oversee integration pipelines connecting client systems to internal platforms; engineering best practices (testing, deployment, observability, docs); Data quality/monitoring/reliability frameworks; governance, security, regulatory compliance; Own client-facing data products: dashboards, reporting layers, embedded analytics; standardized reusable reporting; Semantic layers, standardized metrics, governed definitions; Partner with AI Engineering so data infra supports AI/ML; Manage budgets and vendor relationships; 8+ years in data engineering, data platforms or integration; 5+ years leading technical teams including managing managers; Bachelor's in CS, IS, Data Science preferred; Data architecture, ETL/ELT, data modeling, API design experience; Talent acquisition tech / HR systems industry preferred"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4502139172/",
+      "image": "images/2026-12-16-pm/job-jobgether.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Trace3",
+      "summary": "Vice President, Data & AI, Trace3 · Irvine, CA · Remote · posted Reposted 8 hours ago (as of Dec 16 PM) · Salary not listed",
+      "bullets": [
+        "Seniority: Executive · Industry: IT Services and IT Consulting (1,201-5,000 employees) · Experience: 10+ years leadership",
+        "Tools: Snowflake; Databricks; NVIDIA; Splunk; Microsoft; Generative AI; Agentic AI",
+        "Requirements: Lead Data & AI domain in Trace3 Solutions Group: GTM strategy, partner ecosystem, gross profit; Domain spans data strategy/governance, platforms/engineering, analytics, data observability, AI; Lead Practice Directors and Domain Architects; set strategy, offerings, standards; Executive relationships with client CxOs and partners (NVIDIA, Snowflake, Databricks, Splunk, Microsoft); Own domain revenue, gross profit, contribution margin; forecasts and operating rhythm; Commercialize offerings incl. AI governance and agentic AI; 10+ years progressive leadership in data, analytics, AI, consulting/SI/professional services incl. solution sales; Bachelor's or equivalent; advanced degree/certs valued; P&L ownership; commercialization of complex solutions; Deep enterprise data & analytics expertise; generative/agentic AI knowledge"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4494742752/",
+      "image": "images/2026-12-16-pm/job-trace3.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Terrain (URBN / Anthropologie Group)",
+      "summary": "Sr. Director, Global Digital Analytics, Testing & Personalization, Terrain (URBN / Anthropologie Group) · On-site/hybrid not specified · posted 4 hours ago (as of Dec 16 PM) · Salary not listed",
+      "bullets": [
+        "Seniority: Director · Industry: Retail Apparel and Fashion · Experience: 15-20 years",
+        "Tools: SQL; Digital analytics platforms; Visualization tools; A/B testing; Marketing mix modeling; Multi-touch attribution",
+        "Requirements: Reports to CMO; lead digital, marketing, customer, A/B testing and personalization analytics team; Holistic DTC performance view; executive performance reviews; Paid and Retention analytics partnership; MTA, incrementality, MMM; Site testing and personalization strategy and measurement; privacy/consent; Lead global function across North America and EU; measurement standards; 15-20 years progressive digital analytics, ecommerce, marketing measurement in retail; Translate analysis into revenue/conversion/retention decisions; Experimentation and causal measurement expertise; SQL, visualization tools, customer data fluency; International markets experience; retail/consumer brand preferred"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4502186004/",
+      "image": "images/2026-12-16-pm/job-terrain.png",
+      "category": "Jobs",
+      "tags": []
+    }
+  ]
+}
