@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-17-am",
+  "label": "Dec 17, 2026 (morning)",
+  "title": "LinkedIn digest — Thu Dec 17, 2026 (AM)",
+  "source": "Tableau Data Apps keep multiplying: Adam Mico now has nine on Tableau Public, Merlijn Buit previews a write-back skill that lets Tableau Agent build CRUD data apps, Sarah Burnett finished an 8-year coffee project as a Data App built with Claude and the Tableau MCP, and Infotopics pitches agent-assembled apps from its extensions. On the AI and BI side, the theme is context: Charlotte Ledoux and Sreedeep S. on semantic, ontology and context layers, Surya Jonnavithula on why Text-to-SQL needs a semantic layer, and Microsoft and Databricks shipping agent-authoring features. Six new Director-to-VP data and AI jobs round it out.",
+  "categoryNotes": {
+    "Jobs": "Six new Director-to-VP data and AI jobs."
+  },
+  "items": [
+    {
+      "author": "Adam \"Skillz\" Mico (Product Management Director, Tableau Core Skills), Dec 17",
+      "summary": "Rounds up nine Data Apps now on his Tableau Public profile, from a Lite-Brite music and movies app and a 1984 mall to a Strat-O-Matic baseball sim, a Rosling-style world viz and a TableauQuest career sim. He built most of them with the Tableau plugin for ChatGPT and Tableau Skills, and says three more are coming. Profile: https://public.tableau.com/app/profile/adammico/vizzes 6 reactions, 1 comments",
+      "url": "https://www.linkedin.com/posts/adammico_datafam-makeovermonday-tableau-share-7539315672607080448-23Qy/",
+      "image": "images/2026-12-17-am/adam-mico-nine-data-apps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Merlijn Buit (CTO, Tableau Visionary Hall of Fame), Dec 17",
+      "summary": "Teases WriteBackExtreme as a new skill for Tableau Agent: it builds interactive data apps that add, update and delete data. The demo builds a Superstore customer CRM from one prompt, with a draggable pipeline, notes and audited write-back. 7 reactions, 3 comments, 2 reposts",
+      "url": "https://www.linkedin.com/posts/merlijn-buit_tableau-dataapps-extensions-ugcPost-7539280184236220416-lIom/",
+      "image": "images/2026-12-17-am/merlijn-buit-writeback-skill.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Sarah Burnett (Co-Founder, Dub Dub Data), Dec 17",
+      "summary": "Finished a passion project she started in 2017, \"Coffee Bean to Cup\", as a Tableau Data App after 13 iterations with Claude and the Tableau MCP. It goes from production and Brazil's frosts to prices and per-capita consumption. Viz: https://public.tableau.com/app/profile/sarah.burnett/viz/CoffeeBeantoCupTableauDataAppViz/Dashboard1 10 reactions, 9 comments, 1 reposts",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539206460732510208/",
+      "image": "images/2026-12-17-am/sarah-burnett-coffee-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Infotopics | Apps for Tableau, Dec 16",
+      "summary": "Pitches a different path than vibe coding: describe a use case, and Tableau Agent assembles an interactive data app in minutes from Infotopics' maintained extensions. They offer to co-create apps for finance, sales planning and inventory. 5 reactions, 2 comments, 2 reposts",
+      "url": "https://www.linkedin.com/posts/data-apps-by-infotopics-apps-for-tableau-ugcPost-7538989928727330817-oN-H/",
+      "image": "images/2026-12-17-am/infotopics-data-apps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Michael McCusker (Sr. Tableau Tech Lead, DaVita; Tableau Ambassador), Dec 16",
+      "summary": "Day 16 of the #DataFam advent calendar features a Matt Huff Data App, which he calls out for its real business applications. 9 reactions, 2 comments",
+      "url": "https://www.linkedin.com/posts/michaelmccusker30_datafam-ugcPost-7539010337740701697-Hbkd/",
+      "image": "images/2026-12-17-am/michael-mccusker-advent-data-app.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Robin Conquet (Data & AI strategy writer; post in French), Dec 17",
+      "summary": "Four Data & AI trends for 2027, from an interview with Blef (nao Labs). Prompt-built data apps are arriving in BI tools (Omni, Hex, Nao), while Looker and Tableau get framed as legacy with 50-150K licence bills. Companies building their own data apps will need governance to avoid a \"cemetery of data apps\", and context engineering (a \"company brain\") is next. 49 reactions, 9 comments",
+      "url": "https://www.linkedin.com/posts/robin-conquet-3a510292_quelles-seront-les-4-tendances-data-ia-share-7538999417765281792-QGf8/",
+      "image": "images/2026-12-17-am/robin-conquet-generative-data-apps.png",
+      "category": "Tableau Data Apps",
+      "tags": [
+        "Tableau",
+        "AI"
+      ]
+    },
+    {
+      "author": "Charlotte Ledoux (Data & AI Governance Expert; author), Dec 17",
+      "summary": "Dashboards need a semantic layer, agents need an ontology on top of it, and apps need a context layer around both. She warns that there's no context-layer standard yet, and that rich context on poor definitions still gives wrong numbers. 168 reactions, 14 comments, 10 reposts",
+      "url": "https://www.linkedin.com/posts/charlotteledoux_start-with-a-semantic-layer-grow-towards-share-7539016526386081793-JKmJ/",
+      "image": "images/2026-12-17-am/charlotte-ledoux-semantic-to-context-layer.png",
+      "category": "AI and BI: semantic and context layers, agent authoring",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Surya Jonnavithula (Founder & EVP, enterprise agentic transformation), Dec 16",
+      "summary": "LLMs on raw warehouse schemas hallucinate joins. Production conversational BI needs a governed semantic layer, row- and column-level security enforced at execution, and SQL AST validation plus cost dry-runs. 6 reactions, 2 comments",
+      "url": "https://www.linkedin.com/posts/surya-jonnavithula-241a892_analyticsengineering-semanticlayer-texttosql-share-7538724571965960193-Jak4/",
+      "image": "images/2026-12-17-am/surya-jonnavithula-semantic-layer-texttosql.png",
+      "category": "AI and BI: semantic and context layers, agent authoring",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Sreedeep S. (Associate Director, Tiger Analytics), Dec 16",
+      "summary": "Databricks' Genie Ontology is now Unity Ontology in Unity Catalog, usable by any MCP agent; Ontology Manager is GA and it's open-sourced in Unity Catalog OSS. He's candid that it's a context layer more than a true ontology for now. 92 reactions, 2 comments, 1 reposts",
+      "url": "https://www.linkedin.com/posts/sreedeep-s-a9516b132_when-databricks-launched-genie-ontology-at-share-7538999959094939648-J-9c/",
+      "image": "images/2026-12-17-am/sreedeep-unity-ontology.png",
+      "category": "AI and BI: semantic and context layers, agent authoring",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Chao Cai (Engineering, Databricks), Dec 16",
+      "summary": "Recent Databricks AI/BI dashboard additions: recreate a dashboard from a screenshot, bulk-import dashboards from Power BI and Tableau, plus pivot, tooltip and bookmark improvements. 59 reactions, 2 comments, 7 reposts",
+      "url": "https://www.linkedin.com/posts/chaocai_if-you-havent-checked-out-aibi-dashboards-share-7539108513726500864-COIg/",
+      "image": "images/2026-12-17-am/chao-cai-aibi-dashboards.png",
+      "category": "AI and BI: semantic and context layers, agent authoring",
+      "tags": [
+        "Tableau",
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Sara Lammini Rodríguez (Product Manager, Microsoft Power BI), Dec 16",
+      "summary": "Power BI projects (PBIP) now open in VS Code with GitHub Copilot, together with a Power BI Authoring plugin (skills plus MCP tools) for agent-driven model and report authoring. 343 reactions, 16 comments, 14 reposts",
+      "url": "https://www.linkedin.com/posts/sara-lammini-rodriguez_pbip-vscode-skills-share-7539110523657920512-nh5B/",
+      "image": "images/2026-12-17-am/sara-lammini-powerbi-vscode-copilot.png",
+      "category": "AI and BI: semantic and context layers, agent authoring",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Sunthar Ram (Data analytics trainer), Dec 16",
+      "summary": "Power BI before vs after MCP servers: explains the local authoring MCP server, Desktop Bridge and the remote Power BI MCP server (preview) for agent-built models and DAX Q&A, and stresses a clean star schema with good descriptions. 46 reactions, 2 comments, 6 reposts",
+      "url": "https://www.linkedin.com/posts/sunthar-ram-a38669270_powerbi-mcp-microsoftfabric-share-7538925480201048065-TrLQ/",
+      "image": "images/2026-12-17-am/sunthar-ram-powerbi-mcp.png",
+      "category": "AI and BI: semantic and context layers, agent authoring",
+      "tags": [
+        "Power BI",
+        "AI"
+      ]
+    },
+    {
+      "author": "Naeem Jan (Business Analyst), Dec 17",
+      "summary": "A polished Tableau business dashboard designed like an app: time-range toggle, side-menu page navigation, KPI header, and revenue by month, plan and channel (video walkthrough). 1 reactions, 0 comments",
+      "url": "https://www.linkedin.com/posts/naeemjan98_tableau-datavisualization-dashboarddesign-ugcPost-7539022518276300800-Kunf/",
+      "image": "images/2026-12-17-am/naeem-jan-tableau-business-dashboard.png",
+      "category": "Dashboards and design",
+      "tags": [
+        "Tableau"
+      ]
+    },
+    {
+      "author": "Timothy Osborn (Senior Power BI Developer; creator of binexus.net), Dec 17",
+      "summary": "Walks through Power BI's new native corner shaping for bar, column, waterfall and ribbon charts with a six-variant comparison, and recommends 4px rounded outer corners only. 15 reactions, 3 comments",
+      "url": "https://www.linkedin.com/posts/osborntim_powerbi-pbi-datavisualization-share-7539276068206129152-03WU/",
+      "image": "images/2026-12-17-am/timothy-osborn-rounded-corners.png",
+      "category": "Dashboards and design",
+      "tags": [
+        "Power BI"
+      ]
+    },
+    {
+      "author": "Agilent Technologies",
+      "summary": "VP, Data, Automation & AI Enablement, Agilent Technologies. Santa Clara, CA · Remote (25% travel). Posted 2026-12-17. Pay: $308K–$481.25K + bonus/stock.",
+      "bullets": [
+        "Seniority: VP. Industry: Biotechnology / Life sciences instruments & software. Experience: 15+ years.",
+        "Tools: Cloud data platforms; data products; APIs/events/messaging integration platforms; RPA; workflow orchestration; low-code; AI/ML; agentic workflows; data mesh (preferred)",
+        "Requirements: Own enterprise data platform strategy, architecture, roadmap (ingestion, storage, processing, governance, access); Develop enterprise-wide data products; enable self-service functional data products; Lead analytics & insight capabilities incl. self-service analytics, reporting, advanced analytics; Data quality, governance, security, lifecycle; AI-ready data; Integration strategy across IT landscape; support/evolve 15+ integration platforms; rationalize platforms; Integration governance, standards, design review; Enterprise automation strategy (RPA, orchestration, low-code, intelligent automation); operating model and intake; Own enterprise architecture; reference architectures; build vs buy decisions; AI-native IT strategy with AI Center of Excellence; responsible AI; Build/lead team of architects, engineers, data & integration specialists, analysts; operating model incl. global delivery centers; 15+ years technology experience incl. significant leadership of technical teams in data, integration, automation or architecture; Deep experience with modern data platforms, data products, analytics, cloud data architectures; Proven integration strategy/platform experience; automation program experience; strong enterprise architecture; Working knowledge of AI/ML and moving use cases pilot to production; Preferred: agentic workflows; data mesh; advanced degree, certs; Bachelor's in CS/Engineering/IS"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4503277872/",
+      "image": "images/2026-12-17-am/job-agilent-technologies.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Arch Capital Group Ltd.",
+      "summary": "AVP, Strategic Analytics and AI, Arch Capital Group Ltd.. North Carolina, United States (Remote) · Remote. Posted 2026-12-16. Pay: $200K–$250K.",
+      "bullets": [
+        "Seniority: AVP. Industry: Insurance (P&C). Experience: 7+ years; 3+ years leadership.",
+        "Tools: LLMs; RAG; agentic/multi-agent systems; Python; ML/GLMs; evaluation frameworks",
+        "Requirements: Reports to SVP of AI & Automation; Lead design of multi-agent AI systems for underwriting and claims decisions; End-to-end delivery from experimentation to production; Decision frameworks combining LLMs, retrieval, ML, business rules, human review; Model performance, calibration, confidence measurement; trust/escalation conditions; Mentor data scientists, AI engineers, analysts; Standards for AI evaluation, monitoring, governance in AI & Automation CoE; 7+ years in AI, ML, data science, analytics; 3+ years people leadership; Production-grade AI/ML/agentic systems beyond POC; Supervised learning models with financial impact; strong Python; Desired: P&C insurance; RAG; leading multidisciplinary teams; Bachelor's in data science/CS/stats/math/engineering/analytics"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4493036593/",
+      "image": "images/2026-12-17-am/job-arch-capital.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "SPADTEK Solutions (recruiter; client not named)",
+      "summary": "Head of Data Engineering, Analytics, ML & AI, SPADTEK Solutions (recruiter; client not named). United States (Remote) · Remote. Posted 2026-12-17. Pay: not listed.",
+      "bullets": [
+        "Seniority: Head / Director+ (reports to Chief Digital & Technology Officer). Industry: Staffing (client undisclosed; marketing/lead-gen data). Experience: 15+ years; 7+ years Director+.",
+        "Tools: Databricks Lakehouse; Delta Lake; Medallion; Apache Spark; AWS (S3, Glue, Lambda, Step Functions, EMR, Athena, Redshift, Kinesis, Bedrock); CDP/identity resolution; MLOps; GenAI/LLMs/MCP/Claude; Python; SQL; Scala/Java/C#; PostgreSQL/MySQL/SQL Server; RedPoint; Terraform; CloudFormation",
+        "Requirements: Define enterprise data engineering, analytics, ML, AI strategy; Own Databricks lakehouse architecture; AWS data pipelines and infra; cost management; Customer Data Platform and Golden Record; deterministic/probabilistic identity matching; Production ML models: propensity, lead quality, calibration, drift monitoring, champion/challenger; GenAI/agentic roadmap; MCP servers, Claude-based assistants; AI security/governance; Causal measurement, A/B testing, holdouts, incremental lift; audience activation; Data governance, catalog, lineage, data contracts; CI/CD, IaC; Lead global teams incl. offshore partners; 15+ years in data engineering, analytics, ML, AI; 7+ years senior leadership at Director level or above"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4502341105/",
+      "image": "images/2026-12-17-am/job-spadtek-solutions.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Mutual of Omaha",
+      "summary": "Director, Delivery Enablement Platforms – Workplace Solutions, Mutual of Omaha. United States (Remote; US or Puerto Rico) · Remote. Posted 2026-12-17. Pay: $200K–$225K + bonus.",
+      "bullets": [
+        "Seniority: Director. Industry: Insurance / Financial services. Experience: 8+ years; 5+ years leadership.",
+        "Tools: Data platforms; data products; semantic models; MongoDB; generative AI, agents/skills; GitHub Enterprise/Actions; CI/CD; developer portals; SAFe (preferred)",
+        "Requirements: Define Workplace Solutions data-platform strategy; lead data engineering for trusted operational/analytical data; Reusable data products, pipelines, business-owned semantics, self-service access; AI-ready data: quality, metadata, lineage, governance, security, data contracts; Support Member 360, MongoDB solutions, analytical data, reporting, advanced analytics; Define AI enablement strategy; incubate/scale AI; reusable agents, skills, knowledge solutions; responsible AI; Lead software engineering practice & developer enablement (golden paths, CI/CD, DORA metrics, AI-assisted engineering); Technology innovation model: idea > proof of value > productization; Manage platform portfolio; vendor/tooling/financial decisions; Lead multidisciplinary leaders/teams across data engineering, AI, SWE enablement, innovation; 8+ years progressive experience across SWE, data engineering, AI, platform engineering, architecture; 5+ years people leadership incl. technical leaders; Strong SWE experience plus at least two of: data engineering & analytics, AI/ML enablement, DevOps, cloud, innovation; Preferred: group insurance/regulated industry; SAFe; modern data platforms; genAI; bachelor's degree"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499992975/",
+      "image": "images/2026-12-17-am/job-mutual-of-omaha.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    },
+    {
+      "author": "Huron",
+      "summary": "Senior Director, Revenue Cycle Continuous Improvement, Huron. Chicago, IL (Remote) · Remote. Posted 2026-12-16. Pay: $200K–$276K base ($260K–$358K total comp).",
+      "bullets": [
+        "Seniority: Senior Director. Industry: Healthcare consulting / Managed services. Experience: 10+ years.",
+        "Tools: Microsoft Word/PowerPoint/Excel; AI tools (Copilot, Claude); enterprise BI/analytics/automation platforms (preferred); Lean/Six Sigma/Agile",
+        "Requirements: Lead enterprise Continuous Improvement & Insights function across Huron Managed Services; Strategy for revenue cycle continuous improvement, performance analytics, business insights; KPI frameworks, baselines, targets, benefit realization; Analyze revenue cycle data; root cause; risk assessments; Process standardization, automation, technology enablement; Executive communication: performance updates, business cases, scenario assessments; Lead teams; lead leaders; training/coaching; Partner with technology to implement AI and automation tools; 10+ years healthcare operations leadership/managed services/consulting/continuous improvement/analytics; Extensive people leadership incl. leading leaders; Advanced knowledge of healthcare revenue cycle operations; Quantify financial/operational impact; Preferred: onshore/offshore teams; limited travel; Total comp incl. incentive $260K-$358K"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4501600052/",
+      "image": "images/2026-12-17-am/job-huron.png",
+      "category": "Jobs",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "author": "Incyte",
+      "summary": "Director of Operations, Enterprise Data & AI, Incyte. Wilmington, DE · On-site. Posted 2026-12-17. Pay: not listed.",
+      "bullets": [
+        "Seniority: Director. Industry: Biotechnology / Pharmaceuticals. Experience: Not specified (extensive).",
+        "Tools: Data platforms; governance; ML; generative AI (working knowledge)",
+        "Requirements: Reports to head of Enterprise Data and AI; Strategic leadership and operational planning across Enterprise Data & AI group; Budget forecasting and management; cloud, platform, licensing, vendor spend; Objectives aligned to corporate strategy; performance tracking; Portfolio management and prioritization of data & AI initiatives; stage gating; Roadmaps for data platforms, analytics, AI solutions; Operating models, delivery processes, governance incl. responsible AI, data quality, security, privacy, compliance; Vendor and alliance management; scenario, capacity, workforce planning; Senior management presentations; team offsites and communications; Extensive operations/program/portfolio management experience in data, analytics or AI orgs; life sciences ideal; Bachelor's required; advanced degree preferred"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4503402416/",
+      "image": "images/2026-12-17-am/job-incyte.png",
+      "category": "Jobs",
+      "tags": [
+        "AI",
+        "Data eng"
+      ]
+    }
+  ]
+}
